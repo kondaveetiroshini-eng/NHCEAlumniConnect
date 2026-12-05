@@ -1,0 +1,10 @@
+{% extends "layout.html" %}
+{% from "components/forms.html" import render_form with context %}
+{% set title = "Ask a question" %}
+{% block page %}
+<header class="page-heading">
+  <h1>Ask a question</h1>
+  <p class="page-description">Alumni will see your question and can answer it. Do not share phone numbers or personal details.</p>
+</header>
+{{ render_form(form, prefix='ask') }}
+{% endblock %}

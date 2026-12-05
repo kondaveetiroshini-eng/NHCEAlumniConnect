@@ -1,0 +1,27 @@
+{% extends "layout.html" %}
+{% from "components/forms.html" import render_form with context %}
+{% set title = "Messages with " ~ other.name %}
+{% block page %}
+<p><a href="{{ url_for('connections.index') }}">&larr; Back to connections</a></p>
+<header class="page-heading">
+  <h1>{{ other.name }}</h1>
+  <p class="page-description">Private conversation. Only you and {{ other.name }} can see these messages.</p>
+</header>
+<section class="work-section" aria-label="Messages" id="chat-log" data-connection-id="{{ connection.id }}" data-me="{{ current_user.id }}" aria-live="polite">
+  <article class="record message message-intro">
+    <p class="record-meta">{{ connection.student.name }} &middot; connection request &middot; {{ connection.created_at | local('%d %b %Y, %H:%M') }}</p>
+    <p class="post-body">{{ connection.note }}</p>
+  </article>
+  {% for message in connection.messages %}
+    <article class="record message{{ ' message-mine' if message.sender_id == current_user.id else '' }}" data-message-id="{{ message.id }}"{% if loop.last %} id="latest"{% endif %}>
+      <p class="record-meta">{{ 'You' if message.sender_id == current_user.id else message.sender.name }} &middot; {{ message.created_at | local('%d %b %Y, %H:%M') }}</p>
+      <p class="post-body">{{ message.body }}</p>
+    </article>
+  {% else %}
+    <div class="empty-state" data-chat-empty><p>You are connected. Say hello!</p></div>
+  {% endfor %}
+</section>
+<section class="work-section" aria-label="Send a message" data-chat-form>
+  {{ render_form(form, action=url_for('connections.send_message', connection_id=connection.id), prefix='message') }}
+</section>
+{% endblock %}

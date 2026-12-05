@@ -1,0 +1,7 @@
+student_id,department,graduation_year,cgpa,internships,projects,certifications,skills,batch
+app-2,,2026,,0,0,0,pYTHON,app
+app-21,Computer Science and Engineering,2027,,0,0,0,"Python, Web development, Git",app
+app-22,Information Science and Engineering,2026,,0,0,0,"SQL, Data analysis, Excel",app
+app-23,Electronics and Communication Engineering,2027,,0,0,0,"Embedded C, Arduino, Circuit design",app
+app-26,,2028,,0,0,0,"Python,Machine Learning, SQL",app
+app-29,Aritificial intelligence and Machine Learning,2028,9.0,2,3,1,"Python,Machine Learning, SQL,SAP",app

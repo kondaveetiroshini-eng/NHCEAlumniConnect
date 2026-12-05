@@ -1,0 +1,69 @@
+{% macro dog(class_name) %}
+<svg class="{{ class_name }}" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="{{ class_name }}-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#db2777"/>
+    </linearGradient>
+  </defs>
+  <g class="dog-antenna"><line x1="32" y1="12" x2="32" y2="5" stroke="#1c1a22" stroke-width="2.5" stroke-linecap="round"/><circle cx="32" cy="4.5" r="3" fill="#f97316"/></g>
+  <path class="dog-ear dog-ear-left" d="M17 18C7 19 5 36 11 43c5-1 8-11 9-19z" fill="url(#{{ class_name }}-ear)"/>
+  <path class="dog-ear dog-ear-right" d="M47 18c10 1 12 18 6 25-5-1-8-11-9-19z" fill="url(#{{ class_name }}-ear)"/>
+  <rect x="14" y="12" width="36" height="35" rx="14" fill="#ffffff" stroke="#1c1a22" stroke-width="2.5"/>
+  <rect x="19" y="19" width="26" height="14" rx="7" fill="#1c1a22"/>
+  <g class="dog-eyes" fill="#f9a8d4"><circle cx="26" cy="26" r="3"/><circle cx="38" cy="26" r="3"/></g>
+  <ellipse cx="32" cy="40" rx="7.5" ry="5" fill="#f5f3ff" stroke="#1c1a22" stroke-width="2"/>
+  <ellipse cx="32" cy="38.2" rx="2.8" ry="1.9" fill="#1c1a22"/>
+  <path class="dog-tongue" d="M29.5 42.5h5c0 3.5-5 3.5-5 0z" fill="#db2777"/>
+  <rect x="21" y="47" width="22" height="5" rx="2.5" fill="#1c1a22"/>
+  <circle cx="32" cy="53.5" r="3" fill="#fdba74" stroke="#1c1a22" stroke-width="1.5"/>
+</svg>
+{% endmacro %}
+{% if not current_user.is_authenticated %}
+  {% set buddy_chips = ["How does this site work?", "How do I join as a student?", "Can alumni join too?"] %}
+{% elif current_user.role == "admin" %}
+  {% set buddy_chips = ["Who is waiting for approval?", "What can I do as admin?", "Find alumni who know Python"] %}
+{% elif not current_user.is_approved %}
+  {% set buddy_chips = ["Why can't I see the forum yet?", "Review my profile"] %}
+{% elif current_user.role == "student" %}
+  {% set buddy_chips = ["Match me with similar alumni", "What career fits my profile?", "Find me a mentor", "How can I improve my profile?"] %}
+{% else %}
+  {% set buddy_chips = ["Questions that match my skills", "How can I help students?", "Review my profile"] %}
+{% endif %}
+<div class="buddy" data-chat-url="{{ url_for('assistant.chat') }}"
+     data-user="{{ current_user.id if current_user.is_authenticated else 'guest' }}">
+  <section id="buddy-panel" class="buddy-panel" role="dialog" aria-labelledby="buddy-title" hidden>
+    <header class="buddy-head">
+      {{ dog("buddy-avatar") }}
+      <div>
+        <h2 id="buddy-title">Buddy</h2>
+        <p>AI helper</p>
+      </div>
+      <button type="button" class="buddy-icon-button" data-buddy-clear title="Start over" aria-label="Start a new chat">&#8635;</button>
+      <button type="button" class="buddy-icon-button" data-buddy-close aria-label="Close chat">&times;</button>
+    </header>
+    <div class="buddy-log" role="log" aria-live="polite">
+      <p class="buddy-msg buddy-msg-bot">Woof! I'm Buddy. I can explain how the site works{% if current_user.is_authenticated %}, check your profile{% if current_user.role == "student" %}, match you with similar alumni, predict your career path and sniff out mentors for you{% elif current_user.role == "alumni" %}, and find questions that match your skills{% endif %}{% endif %}. What do you need?</p>
+    </div>
+    <div class="buddy-chips">
+      {% for chip in buddy_chips %}<button type="button" class="buddy-chip">{{ chip }}</button>{% endfor %}
+    </div>
+    <form class="buddy-form">
+      <label class="buddy-sr" for="buddy-input">Message Buddy</label>
+      <textarea id="buddy-input" rows="1" maxlength="1000" placeholder="Ask Buddy anything about the site&hellip;" required></textarea>
+      <button type="submit" class="buddy-send" aria-label="Send">&#10148;</button>
+    </form>
+    {% if buddy_provider in ('openai', 'azure') %}
+    <p class="buddy-note">Messages and the profile details Buddy looks up are sent to OpenAI. Don't share passwords or contact details.</p>
+    {% elif buddy_provider == 'gemini' %}
+    <p class="buddy-note">Messages and the profile details Buddy looks up are sent to Google Gemini. Don't share passwords or contact details.</p>
+    {% elif buddy_provider == 'local' %}
+    <p class="buddy-note">Buddy runs on an AI model on this computer; nothing leaves it. Detailed answers can take up to a minute. Don't share passwords.</p>
+    {% else %}
+    <p class="buddy-note">Buddy answers from the site's built-in help. Don't share passwords or contact details.</p>
+    {% endif %}
+  </section>
+  <button type="button" class="buddy-toggle" aria-expanded="false" aria-controls="buddy-panel" aria-label="Chat with Buddy, the help bot">
+    {{ dog("buddy-dog") }}
+    <span class="buddy-bubble" aria-hidden="true">Need help?</span>
+  </button>
+</div>

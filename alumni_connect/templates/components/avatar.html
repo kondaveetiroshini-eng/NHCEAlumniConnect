@@ -1,0 +1,10 @@
+{% macro avatar(user, size='md') %}
+{%- set profile = user.profile if user else none -%}
+{%- if profile and profile.photo -%}
+<img class="avatar avatar-{{ size }}" src="{{ url_for('photos.avatar', name=profile.photo) }}" alt="" width="80" height="80" loading="lazy">
+{%- else -%}
+{%- set name = profile.full_name if profile else (user.email if user else '?') -%}
+{%- set parts = name.replace('(Sample)', '').split() -%}
+<span class="avatar avatar-{{ size }} avatar-initials" aria-hidden="true">{{ (parts[0][0] ~ (parts[1][0] if parts | length > 1 else '')) | upper if parts else '?' }}</span>
+{%- endif -%}
+{% endmacro %}

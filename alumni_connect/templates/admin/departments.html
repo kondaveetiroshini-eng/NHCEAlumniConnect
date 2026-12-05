@@ -1,0 +1,15 @@
+{% extends "layout.html" %}
+{% from "components/forms.html" import render_form with context %}
+{% set title = "Departments" %}
+{% block page %}
+<header class="page-heading"><h1>Departments</h1></header>
+<section class="work-section" aria-label="Department list">
+  {% if departments %}
+  <ul class="value-list">{% for item in departments %}<li>{{ item.name }}</li>{% endfor %}</ul>
+  {% else %}<div class="empty-state"><h2>No departments yet</h2><p>Add the first one below.</p></div>{% endif %}
+</section>
+<section class="work-section" aria-labelledby="add-title">
+  <h2 id="add-title">Add a department</h2>
+  {{ render_form(form, prefix='department') }}
+</section>
+{% endblock %}

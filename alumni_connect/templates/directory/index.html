@@ -1,0 +1,64 @@
+{% extends "layout.html" %}
+{% set title = "Find alumni" %}
+{% block page %}
+<header class="page-heading">
+  <h1>Find alumni</h1>
+  <p class="page-description">Search approved alumni by name, company, job title or skill. Connect with them on LinkedIn.</p>
+</header>
+<form class="filter-bar" method="get" action="{{ url_for('directory.index') }}">
+  <label for="q">Search</label>
+  <input id="q" name="q" type="search" value="{{ search }}" maxlength="100" placeholder="Name, company or skill">
+  <label for="department">Department</label>
+  <select id="department" name="department">
+    <option value="">All departments</option>
+    {% for item in departments %}<option value="{{ item.id }}"{% if item.id == department %} selected{% endif %}>{{ item.name }}</option>{% endfor %}
+  </select>
+  <label for="year">Graduation year</label>
+  <input id="year" name="year" type="number" min="1990" max="2040" value="{{ year or '' }}">
+  <label class="check-label"><input type="checkbox" name="mentoring" value="1"{% if mentoring %} checked{% endif %}> Open to mentoring</label>
+  <button class="work-button secondary" type="submit">Search</button>
+</form>
+{% if suggestions and suggestions.state != 'no_alumni' %}
+<section class="work-section" aria-labelledby="suggested-title">
+  {% if suggestions.state == 'ok' %}
+    <h2 id="suggested-title">Recommended mentors{% if not suggestions.fallback %} for {{ suggestions.role }}{% endif %}</h2>
+    {% if suggestions.fallback %}<p class="muted">No alumni work as {{ suggestions.role }} yet. These are your best matches overall.</p>{% endif %}
+    {% for item in suggestions.mentors %}
+    <article class="record">
+      <h3><a href="{{ url_for('directory.detail', user_id=item.profile.user_id) }}">{{ item.profile.full_name }}</a></h3>
+      <p class="record-meta">
+        {{ item.profile.job_title or 'Role not added' }}{% if item.profile.company %} at {{ item.profile.company }}{% endif %}
+        <span class="tag {{ item.level[1] }}">{{ (item.probability * 100) | round | int }}% &middot; {{ item.level[0] }}</span>
+      </p>
+      <p class="record-meta">{{ item.reasons | join(' · ') }}</p>
+    </article>
+    {% endfor %}
+    <p class="field-hint">Ranked by how likely each alumni is to accept your request, learned from past connection requests. <a href="{{ url_for('profile.edit') }}">Change your career path on My profile</a>.</p>
+  {% elif suggestions.state == 'needs_skills' %}
+    <h2 id="suggested-title">Recommended mentors</h2>
+    <p class="muted">Add your skills on <a href="{{ url_for('profile.edit') }}">My profile</a> to get mentor recommendations.</p>
+  {% elif suggestions.state == 'unavailable' %}
+    <h2 id="suggested-title">Recommended mentors</h2>
+    <p class="muted">Mentor recommendations are temporarily unavailable. You can still search below.</p>
+  {% endif %}
+</section>
+{% endif %}
+<section class="work-section" aria-label="Alumni">
+  {% for profile in page.items %}
+    <article class="record">
+      <h2><a href="{{ url_for('directory.detail', user_id=profile.user_id) }}">{{ profile.full_name }}</a></h2>
+      <p class="record-meta">
+        {{ profile.job_title or 'Role not added' }}{% if profile.company %} at {{ profile.company }}{% endif %}
+        {% if profile.department %}&middot; {{ profile.department.name }}{% endif %}
+        {% if profile.graduation_year %}&middot; Class of {{ profile.graduation_year }}{% endif %}
+        {% if profile.open_to_mentoring %}<span class="tag">Open to mentoring</span>{% endif %}
+        {% set match = matches.get(profile.user_id) %}
+        {% if match %}<span class="tag {{ match.level[1] }}">{{ (match.probability * 100) | round | int }}% match</span>{% endif %}
+      </p>
+    </article>
+  {% else %}
+    <div class="empty-state"><h2>No alumni match your search</h2><p>Try fewer filters.</p></div>
+  {% endfor %}
+</section>
+{% include "components/pagination.html" %}
+{% endblock %}

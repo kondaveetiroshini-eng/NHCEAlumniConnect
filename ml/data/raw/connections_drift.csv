@@ -1,0 +1,1001 @@
+request_id,student_id,alumni_id,note,status,created_at,responded_at,batch
+3001,87,2011,"Hello, I am a student interested in git. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-01T00:55:36,2026-07-03T21:29:00,drift
+3002,779,686,"Hi, can we connect?",declined,2026-07-01T03:20:34,2026-07-04T21:28:31,drift
+3003,540,502,"Hi, can we connect?",accepted,2026-07-01T06:00:45,2026-07-02T13:21:15,drift
+3004,359,2182,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-01T08:48:51,2026-07-01T12:42:13,drift
+3005,392,2090,"Hi, can we connect?",declined,2026-07-01T11:47:45,2026-07-01T20:04:38,drift
+3006,232,149,"Hi, please accept my request.",declined,2026-07-01T14:50:27,2026-07-06T08:11:41,drift
+3007,464,1674,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-01T18:11:38,2026-07-02T23:47:19,drift
+3008,644,1737,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-01T20:45:16,2026-07-04T23:45:45,drift
+3009,166,1664,"Hello, I would like to connect with you.",declined,2026-07-01T23:30:52,2026-07-03T19:40:50,drift
+3010,708,500,"Hi, please accept my request.",declined,2026-07-02T03:14:15,2026-07-03T03:01:43,drift
+3011,367,852,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-02T05:44:04,2026-07-05T10:10:10,drift
+3012,243,1312,"Hi, please accept my request.",accepted,2026-07-02T09:06:40,2026-07-04T07:38:25,drift
+3013,75,122,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-02T12:07:16,2026-07-03T09:24:48,drift
+3014,70,639,"Hello, I am a student interested in iot. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-02T14:55:28,2026-07-02T19:18:07,drift
+3015,369,2187,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-02T17:57:43,2026-07-03T11:50:06,drift
+3016,234,672,"Hello, I am a student interested in data visualization. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-02T20:14:56,2026-07-02T23:08:04,drift
+3017,277,1856,"Hello, I would like to connect with you.",accepted,2026-07-02T23:43:50,2026-07-04T08:17:05,drift
+3018,338,1928,"Hi, please accept my request.",declined,2026-07-03T02:31:23,2026-07-06T21:05:19,drift
+3019,304,2229,"Hi, can we connect?",declined,2026-07-03T05:04:25,2026-07-08T04:45:07,drift
+3020,420,1971,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-03T08:37:49,2026-07-07T20:19:18,drift
+3021,661,991,"Hi, please accept my request.",declined,2026-07-03T11:11:11,2026-07-06T23:09:47,drift
+3022,387,989,"Hi, can we connect?",declined,2026-07-03T13:53:52,2026-07-05T16:40:35,drift
+3023,474,1731,"Hello, I would like to connect with you.",declined,2026-07-03T16:59:20,2026-07-05T10:02:22,drift
+3024,53,1638,"Hi, please accept my request.",declined,2026-07-03T19:43:35,2026-07-08T04:45:56,drift
+3025,264,1294,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-03T22:42:23,2026-07-05T02:13:21,drift
+3026,322,1931,"Hi, please accept my request.",declined,2026-07-04T01:33:07,2026-07-06T01:19:37,drift
+3027,499,962,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-04T04:16:55,2026-07-04T07:09:43,drift
+3028,516,2397,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-04T07:06:48,2026-07-05T01:40:14,drift
+3029,670,538,"Hi, can we connect?",accepted,2026-07-04T10:21:56,2026-07-05T20:57:30,drift
+3030,3,1690,"Hi, can we connect?",declined,2026-07-04T13:24:39,2026-07-09T08:45:45,drift
+3031,645,1125,"Hi, please accept my request.",declined,2026-07-04T16:42:50,2026-07-07T11:48:10,drift
+3032,588,1683,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-04T19:38:56,2026-07-05T18:24:01,drift
+3033,198,134,"Hi, can we connect?",declined,2026-07-04T21:48:53,2026-07-06T20:50:48,drift
+3034,552,1794,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-05T00:53:50,2026-07-09T13:46:07,drift
+3035,5,595,"Hi, please accept my request.",declined,2026-07-05T04:10:57,2026-07-06T08:09:07,drift
+3036,491,638,"Hello, I am a student interested in system design. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-05T07:15:55,2026-07-08T20:58:39,drift
+3037,664,532,"Hi, can we connect?",declined,2026-07-05T09:26:55,2026-07-06T12:37:38,drift
+3038,237,158,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-05T12:54:18,2026-07-05T16:30:12,drift
+3039,253,1152,"Hello, I am a student interested in pytorch. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-05T15:41:43,2026-07-10T11:38:51,drift
+3040,791,1379,"Hello, I would like to connect with you.",declined,2026-07-05T18:17:28,2026-07-08T14:32:24,drift
+3041,382,1915,"Hello, I would like to connect with you.",accepted,2026-07-05T22:03:25,2026-07-07T14:29:57,drift
+3042,656,2186,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-06T01:02:28,2026-07-06T17:19:59,drift
+3043,302,2124,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-06T03:57:14,2026-07-08T02:44:12,drift
+3044,345,1272,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-06T06:51:32,2026-07-06T13:01:20,drift
+3045,148,510,"Hi, please accept my request.",declined,2026-07-06T09:08:36,2026-07-06T10:11:03,drift
+3046,717,83,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-06T12:29:43,2026-07-10T05:06:59,drift
+3047,200,1755,"Hello, I would like to connect with you.",accepted,2026-07-06T15:28:20,2026-07-08T05:52:40,drift
+3048,112,1481,"Hi, can we connect?",declined,2026-07-06T18:11:09,2026-07-07T17:12:23,drift
+3049,190,766,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-06T21:16:16,2026-07-07T05:39:29,drift
+3050,203,1500,"Hi, can we connect?",declined,2026-07-07T00:21:55,2026-07-08T02:47:53,drift
+3051,739,2151,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-07T03:03:20,2026-07-10T07:09:07,drift
+3052,603,1258,"Hello, I am a student interested in deep learning. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-07T06:02:05,2026-07-11T00:08:27,drift
+3053,230,930,"Hello, I am a student interested in machine learning. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-07T08:29:47,2026-07-07T15:42:54,drift
+3054,587,1540,"Hello, I would like to connect with you.",declined,2026-07-07T11:56:06,2026-07-11T00:27:30,drift
+3055,445,2085,"Hello, I would like to connect with you.",declined,2026-07-07T14:23:33,2026-07-07T22:24:19,drift
+3056,488,1140,"Hello, I would like to connect with you.",declined,2026-07-07T17:22:49,2026-07-09T07:44:26,drift
+3057,652,746,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-07T20:20:56,2026-07-11T04:42:03,drift
+3058,733,32,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-07T23:11:36,2026-07-09T02:17:45,drift
+3059,65,847,"Hi, can we connect?",declined,2026-07-08T01:54:59,2026-07-09T02:55:44,drift
+3060,626,355,"Hi, please accept my request.",accepted,2026-07-08T05:42:09,2026-07-09T21:39:26,drift
+3061,698,43,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-08T08:02:09,2026-07-11T05:59:37,drift
+3062,517,982,"Hi, please accept my request.",declined,2026-07-08T11:16:59,2026-07-12T13:59:46,drift
+3063,431,1298,"Hello, I would like to connect with you.",accepted,2026-07-08T13:40:18,2026-07-09T09:51:50,drift
+3064,19,2061,"Hello, I am a student interested in llm. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-08T17:24:10,2026-07-09T14:02:18,drift
+3065,32,119,"Hi, can we connect?",declined,2026-07-08T20:04:56,2026-07-10T16:38:54,drift
+3066,675,1223,"Hi, can we connect?",accepted,2026-07-08T22:27:05,2026-07-09T07:17:02,drift
+3067,318,466,"Hello, I am a student interested in test automation. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-09T01:33:44,2026-07-09T03:13:36,drift
+3068,550,1503,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-09T04:45:30,2026-07-13T10:59:44,drift
+3069,534,1733,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-09T07:58:59,2026-07-10T19:25:05,drift
+3070,648,1331,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-09T10:09:37,2026-07-09T16:43:18,drift
+3071,211,1017,"Hi, please accept my request.",declined,2026-07-09T13:44:05,2026-07-13T01:38:44,drift
+3072,404,239,"Hello, I would like to connect with you.",declined,2026-07-09T16:11:49,2026-07-13T18:44:32,drift
+3073,172,860,"Hello, I would like to connect with you.",declined,2026-07-09T19:08:36,2026-07-12T14:53:59,drift
+3074,64,1783,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-09T22:43:40,2026-07-13T12:50:18,drift
+3075,689,1660,"Hello, I would like to connect with you.",declined,2026-07-10T01:27:40,2026-07-13T04:56:25,drift
+3076,660,1684,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-10T03:49:32,2026-07-11T01:51:52,drift
+3077,577,2358,"Hello, I am a student interested in six sigma. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-10T06:33:40,2026-07-10T16:27:12,drift
+3078,83,1557,"Hello, I would like to connect with you.",accepted,2026-07-10T09:27:56,2026-07-11T12:13:43,drift
+3079,765,437,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-10T12:34:38,2026-07-15T10:32:15,drift
+3080,101,2165,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-10T15:41:46,2026-07-13T07:38:26,drift
+3081,288,1517,"Hello, I am a student interested in machine learning. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-10T18:32:37,2026-07-13T05:50:04,drift
+3082,620,1984,"Hi, please accept my request.",declined,2026-07-10T21:27:17,2026-07-14T08:13:55,drift
+3083,149,2255,"Hello, I am a student interested in aws. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-11T01:03:57,2026-07-12T02:57:03,drift
+3084,653,1512,"Hi, can we connect?",declined,2026-07-11T03:44:07,2026-07-13T11:37:03,drift
+3085,49,985,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-11T06:43:51,2026-07-15T19:43:50,drift
+3086,457,1525,"Hi, can we connect?",accepted,2026-07-11T09:31:52,2026-07-12T08:30:51,drift
+3087,252,2044,"Hello, I would like to connect with you.",accepted,2026-07-11T12:10:32,2026-07-12T07:37:54,drift
+3088,657,560,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-11T15:04:53,2026-07-15T15:20:31,drift
+3089,256,886,"Hi, can we connect?",accepted,2026-07-11T17:50:47,2026-07-13T03:15:32,drift
+3090,81,1402,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-11T21:14:46,2026-07-14T06:54:01,drift
+3091,450,2332,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-11T23:56:36,2026-07-14T03:49:30,drift
+3092,786,1510,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-12T02:38:12,2026-07-16T22:05:44,drift
+3093,101,1345,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-12T06:03:15,2026-07-13T10:12:04,drift
+3094,420,2234,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-12T09:12:03,2026-07-16T17:00:27,drift
+3095,33,1289,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-12T11:54:54,2026-07-14T01:12:02,drift
+3096,462,1621,"Hello, I would like to connect with you.",declined,2026-07-12T15:02:24,2026-07-14T10:34:30,drift
+3097,494,1135,"Hello, I would like to connect with you.",accepted,2026-07-12T17:12:00,2026-07-14T06:15:29,drift
+3098,153,400,"Hello, I am a student interested in java. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-12T20:09:02,2026-07-17T17:30:33,drift
+3099,20,56,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-12T23:32:39,2026-07-13T03:01:51,drift
+3100,58,1528,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-13T02:29:48,2026-07-18T01:11:16,drift
+3101,332,2149,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-13T05:44:00,2026-07-14T04:28:13,drift
+3102,570,2129,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-13T08:35:33,2026-07-14T04:58:47,drift
+3103,790,1171,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-13T11:20:43,2026-07-17T03:40:05,drift
+3104,631,1823,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-13T14:07:12,2026-07-13T21:12:11,drift
+3105,352,1734,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-13T17:01:59,2026-07-14T07:40:26,drift
+3106,476,1022,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-13T20:17:28,2026-07-16T11:36:08,drift
+3107,53,2166,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-13T23:08:02,2026-07-18T20:11:25,drift
+3108,38,663,"Hello, I would like to connect with you.",declined,2026-07-14T01:57:36,2026-07-17T12:09:46,drift
+3109,443,1428,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-14T05:05:34,2026-07-15T13:03:58,drift
+3110,95,385,"Hello, I am a student interested in machine learning. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-14T07:43:53,2026-07-14T13:26:05,drift
+3111,429,455,"Hi, can we connect?",accepted,2026-07-14T10:43:31,2026-07-14T13:28:47,drift
+3112,418,1281,"Hi, can we connect?",declined,2026-07-14T13:27:24,2026-07-16T06:18:32,drift
+3113,755,385,"Hello, I would like to connect with you.",declined,2026-07-14T16:16:45,2026-07-14T17:20:53,drift
+3114,218,1319,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-14T19:04:56,2026-07-18T23:14:46,drift
+3115,278,586,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-14T22:05:11,2026-07-19T14:21:48,drift
+3116,23,809,"Hello, I would like to connect with you.",declined,2026-07-15T01:29:53,2026-07-18T03:00:47,drift
+3117,735,493,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-15T04:37:51,2026-07-16T20:50:02,drift
+3118,55,784,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-15T07:04:17,2026-07-16T23:16:41,drift
+3119,433,1767,"Hello, I would like to connect with you.",accepted,2026-07-15T09:39:09,2026-07-16T15:15:24,drift
+3120,787,1981,"Hi, please accept my request.",declined,2026-07-15T13:19:20,2026-07-17T16:54:15,drift
+3121,346,460,"Hello, I am a student interested in django. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-15T15:39:57,2026-07-17T18:59:19,drift
+3122,289,1336,"Hi, please accept my request.",declined,2026-07-15T18:45:42,2026-07-20T15:24:15,drift
+3123,597,1425,"Hello, I would like to connect with you.",accepted,2026-07-15T21:45:38,2026-07-17T03:22:26,drift
+3124,432,749,"Hi, can we connect?",declined,2026-07-16T00:31:45,2026-07-19T18:28:59,drift
+3125,96,464,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-16T03:28:42,2026-07-18T13:00:25,drift
+3126,310,2048,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-16T06:20:19,2026-07-17T17:26:39,drift
+3127,618,1729,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-16T09:06:06,2026-07-18T00:24:12,drift
+3128,613,1882,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-16T12:07:37,2026-07-16T21:46:38,drift
+3129,262,511,"Hi, please accept my request.",declined,2026-07-16T15:14:32,2026-07-21T14:31:28,drift
+3130,44,245,"Hi, please accept my request.",declined,2026-07-16T18:02:58,2026-07-19T23:50:07,drift
+3131,602,1052,"Hello, I would like to connect with you.",declined,2026-07-16T21:30:48,2026-07-21T15:13:46,drift
+3132,379,988,"Hi, can we connect?",declined,2026-07-16T23:34:48,2026-07-21T11:06:26,drift
+3133,307,2223,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-17T02:34:31,2026-07-21T07:52:21,drift
+3134,467,1057,"Hi, please accept my request.",declined,2026-07-17T05:40:44,2026-07-18T09:32:43,drift
+3135,357,1726,"Hello, I would like to connect with you.",declined,2026-07-17T09:01:50,2026-07-21T22:00:35,drift
+3136,323,357,"Hi, please accept my request.",accepted,2026-07-17T11:34:07,2026-07-18T00:53:06,drift
+3137,671,1842,"Hi, please accept my request.",declined,2026-07-17T14:41:53,2026-07-21T19:10:07,drift
+3138,777,1269,"Hello, I am a student interested in system design. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-17T17:32:01,2026-07-19T15:45:22,drift
+3139,163,2160,"Hello, I am a student interested in deep learning. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-17T20:39:17,2026-07-18T11:22:40,drift
+3140,18,764,"Hi, please accept my request.",declined,2026-07-17T23:55:40,2026-07-18T19:55:18,drift
+3141,73,919,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-18T02:27:22,2026-07-22T21:33:16,drift
+3142,663,56,"Hi, can we connect?",declined,2026-07-18T05:44:50,2026-07-21T10:28:05,drift
+3143,744,2144,"Hi, can we connect?",declined,2026-07-18T08:06:56,2026-07-22T18:00:58,drift
+3144,783,842,"Hello, I would like to connect with you.",accepted,2026-07-18T11:10:14,2026-07-20T10:07:36,drift
+3145,241,2158,"Hello, I would like to connect with you.",declined,2026-07-18T13:57:07,2026-07-21T19:51:49,drift
+3146,15,2065,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-18T16:53:44,2026-07-22T10:23:18,drift
+3147,219,2308,"Hi, please accept my request.",declined,2026-07-18T20:04:44,2026-07-20T23:23:05,drift
+3148,275,841,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-18T22:40:22,2026-07-22T01:48:27,drift
+3149,234,1706,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-19T02:12:13,2026-07-21T23:26:27,drift
+3150,693,192,"Hello, I am a student interested in manual testing. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-19T04:54:30,2026-07-20T21:17:54,drift
+3151,575,454,"Hi, please accept my request.",declined,2026-07-19T07:31:33,2026-07-20T21:47:43,drift
+3152,133,157,"Hi, please accept my request.",accepted,2026-07-19T10:30:07,2026-07-20T08:22:14,drift
+3153,694,826,"Hello, I would like to connect with you.",declined,2026-07-19T13:48:24,2026-07-24T10:50:54,drift
+3154,177,2031,"Hi, can we connect?",declined,2026-07-19T16:58:46,2026-07-24T00:08:54,drift
+3155,409,1082,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-19T19:04:16,2026-07-20T13:36:44,drift
+3156,546,1940,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-19T22:18:04,2026-07-21T16:42:05,drift
+3157,196,1286,"Hi, can we connect?",accepted,2026-07-20T01:37:47,2026-07-20T22:05:57,drift
+3158,146,1302,"Hi, please accept my request.",declined,2026-07-20T03:53:31,2026-07-23T08:35:20,drift
+3159,91,643,"Hello, I would like to connect with you.",declined,2026-07-20T06:48:44,2026-07-21T09:53:17,drift
+3160,666,1357,"Hi, please accept my request.",accepted,2026-07-20T09:34:17,2026-07-20T13:12:53,drift
+3161,492,861,"Hello, I would like to connect with you.",declined,2026-07-20T13:20:31,2026-07-21T10:48:25,drift
+3162,308,1125,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-20T15:50:58,2026-07-24T20:21:44,drift
+3163,654,270,"Hello, I would like to connect with you.",declined,2026-07-20T18:58:21,2026-07-20T22:25:46,drift
+3164,84,428,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-20T21:41:10,2026-07-24T21:49:08,drift
+3165,766,879,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-21T00:21:37,2026-07-24T15:21:24,drift
+3166,569,1679,"Hello, I am a student interested in sql. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-21T03:09:27,2026-07-22T07:19:23,drift
+3167,701,834,"Hi, can we connect?",accepted,2026-07-21T06:56:07,2026-07-22T13:34:29,drift
+3168,261,2350,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-21T09:17:16,2026-07-25T04:59:40,drift
+3169,431,1468,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-21T12:30:30,2026-07-22T19:32:24,drift
+3170,598,207,"Hi, can we connect?",declined,2026-07-21T15:14:04,2026-07-22T08:45:27,drift
+3171,318,941,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-21T17:53:29,2026-07-22T22:02:40,drift
+3172,133,2148,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-21T20:48:07,2026-07-23T00:16:13,drift
+3173,184,2143,"Hello, I would like to connect with you.",declined,2026-07-22T00:12:33,2026-07-26T03:20:23,drift
+3174,461,1999,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-22T03:20:16,2026-07-26T13:19:49,drift
+3175,327,684,"Hi, please accept my request.",declined,2026-07-22T06:22:43,2026-07-25T22:28:59,drift
+3176,353,492,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-22T08:43:53,2026-07-23T15:58:44,drift
+3177,184,300,"Hello, I am a student interested in pandas. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-22T11:21:09,2026-07-23T11:57:07,drift
+3178,568,1596,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-22T14:33:11,2026-07-26T16:49:43,drift
+3179,482,1580,"Hello, I would like to connect with you.",declined,2026-07-22T17:20:47,2026-07-25T03:29:21,drift
+3180,460,1391,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-22T20:37:05,2026-07-24T09:13:22,drift
+3181,291,2235,"Hello, I would like to connect with you.",declined,2026-07-22T23:35:57,2026-07-26T02:23:27,drift
+3182,110,378,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-23T02:22:50,2026-07-25T15:08:41,drift
+3183,659,1409,"Hi, please accept my request.",declined,2026-07-23T05:33:20,2026-07-23T22:52:19,drift
+3184,550,590,"Hello, I am a student interested in apache spark. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-23T08:21:44,2026-07-25T18:25:31,drift
+3185,692,492,"Hi, can we connect?",declined,2026-07-23T10:55:55,2026-07-28T06:53:43,drift
+3186,356,1873,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-23T14:33:11,2026-07-24T19:29:50,drift
+3187,787,899,"Hello, I would like to connect with you.",declined,2026-07-23T17:22:52,2026-07-25T22:10:10,drift
+3188,154,745,"Hi, please accept my request.",declined,2026-07-23T20:15:43,2026-07-28T18:20:20,drift
+3189,295,1174,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-23T22:40:23,2026-07-25T01:57:00,drift
+3190,109,804,"Hi, please accept my request.",declined,2026-07-24T01:49:46,2026-07-25T07:24:14,drift
+3191,251,1363,"Hi, can we connect?",declined,2026-07-24T04:39:41,2026-07-28T15:17:59,drift
+3192,705,1936,"Hi, please accept my request.",declined,2026-07-24T07:40:10,2026-07-27T10:22:01,drift
+3193,677,29,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-24T10:17:28,2026-07-27T09:45:05,drift
+3194,229,813,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-24T13:21:49,2026-07-24T15:06:17,drift
+3195,773,1106,"Hi, please accept my request.",declined,2026-07-24T16:28:43,2026-07-27T00:38:53,drift
+3196,687,1124,"Hi, please accept my request.",accepted,2026-07-24T19:50:18,2026-07-26T11:48:32,drift
+3197,588,2367,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-24T22:03:42,2026-07-24T23:16:28,drift
+3198,523,1962,"Hi, can we connect?",declined,2026-07-25T01:04:19,2026-07-27T01:12:29,drift
+3199,542,561,"Hi, can we connect?",declined,2026-07-25T03:51:59,2026-07-28T20:55:52,drift
+3200,1,1001,"Hello, I would like to connect with you.",declined,2026-07-25T06:50:59,2026-07-28T02:14:59,drift
+3201,25,1115,"Hello, I would like to connect with you.",declined,2026-07-25T10:23:50,2026-07-28T10:34:08,drift
+3202,136,1248,"Hi, can we connect?",declined,2026-07-25T13:03:50,2026-07-25T18:19:21,drift
+3203,118,1886,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-25T15:54:04,2026-07-29T07:19:47,drift
+3204,595,2141,"Hi, please accept my request.",declined,2026-07-25T19:22:47,2026-07-26T03:41:11,drift
+3205,119,628,"Hello, I would like to connect with you.",declined,2026-07-25T22:12:48,2026-07-29T10:07:39,drift
+3206,524,1555,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-26T00:52:19,2026-07-29T01:10:31,drift
+3207,33,205,"Hello, I am a student interested in sql. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-26T03:26:57,2026-07-31T02:35:53,drift
+3208,204,1559,"Hi, please accept my request.",declined,2026-07-26T06:57:13,2026-07-26T11:28:15,drift
+3209,446,312,"Hi, can we connect?",declined,2026-07-26T09:39:26,2026-07-30T22:37:13,drift
+3210,243,1801,"Hello, I would like to connect with you.",declined,2026-07-26T12:08:45,2026-07-29T20:50:59,drift
+3211,666,959,"Hello, I would like to connect with you.",declined,2026-07-26T15:24:57,2026-07-29T01:40:47,drift
+3212,108,683,"Hi, please accept my request.",declined,2026-07-26T18:35:03,2026-07-28T12:35:14,drift
+3213,510,1563,"Hello, I am a student interested in data visualization. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-26T21:26:16,2026-07-28T04:13:46,drift
+3214,623,742,"Hi, can we connect?",declined,2026-07-26T23:51:50,2026-07-30T03:11:00,drift
+3215,109,1823,"Hello, I would like to connect with you.",declined,2026-07-27T03:32:51,2026-07-30T18:26:31,drift
+3216,36,41,"Hello, I am a student interested in spring boot. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-27T06:02:30,2026-07-29T00:36:00,drift
+3217,308,2310,"Hi, can we connect?",accepted,2026-07-27T08:40:14,2026-07-29T04:48:20,drift
+3218,781,358,"Hello, I would like to connect with you.",declined,2026-07-27T12:17:33,2026-07-27T18:58:21,drift
+3219,125,1550,"Hi, please accept my request.",declined,2026-07-27T14:41:33,2026-07-27T18:48:09,drift
+3220,292,1474,"Hi, can we connect?",declined,2026-07-27T18:01:11,2026-07-31T13:49:53,drift
+3221,370,527,"Hello, I am a student interested in machine learning. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-27T20:25:07,2026-07-28T20:53:00,drift
+3222,520,1469,"Hi, please accept my request.",declined,2026-07-27T23:30:25,2026-07-29T07:40:54,drift
+3223,540,193,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-28T02:25:00,2026-07-31T16:20:45,drift
+3224,575,1586,"Hi, can we connect?",accepted,2026-07-28T05:24:02,2026-07-28T19:28:35,drift
+3225,256,1725,"Hello, I would like to connect with you.",declined,2026-07-28T08:41:43,2026-08-02T02:47:56,drift
+3226,477,1498,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-28T10:49:31,2026-07-30T02:21:07,drift
+3227,359,2005,"Hi, can we connect?",declined,2026-07-28T14:28:45,2026-07-30T23:35:08,drift
+3228,60,1851,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-28T17:11:45,2026-07-31T11:43:10,drift
+3229,390,751,"Hi, can we connect?",declined,2026-07-28T20:23:42,2026-08-02T07:52:32,drift
+3230,404,1648,"Hello, I am a student interested in machine learning. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-28T23:19:29,2026-07-30T10:09:27,drift
+3231,343,1586,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-29T02:09:21,2026-07-30T07:36:12,drift
+3232,508,405,"Hello, I would like to connect with you.",declined,2026-07-29T05:16:51,2026-07-29T06:35:09,drift
+3233,361,1690,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-29T07:48:05,2026-07-31T02:06:48,drift
+3234,391,1455,"Hi, can we connect?",declined,2026-07-29T10:23:05,2026-07-31T16:05:41,drift
+3235,426,153,"Hello, I am a student interested in sql. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-29T13:43:31,2026-08-02T09:28:30,drift
+3236,309,876,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-29T16:55:13,2026-07-31T05:37:50,drift
+3237,246,554,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-29T19:26:26,2026-08-01T04:03:22,drift
+3238,675,1038,"Hi, please accept my request.",declined,2026-07-29T22:06:26,2026-08-02T09:57:52,drift
+3239,1,1103,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-30T01:24:42,2026-07-31T22:08:19,drift
+3240,205,2324,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-30T04:26:08,2026-07-31T05:19:19,drift
+3241,752,488,"Hi, can we connect?",accepted,2026-07-30T07:21:03,2026-07-31T11:51:10,drift
+3242,18,1252,"Hi, can we connect?",declined,2026-07-30T10:05:04,2026-07-30T15:56:04,drift
+3243,67,2380,"Hi, please accept my request.",declined,2026-07-30T12:35:55,2026-08-02T11:07:11,drift
+3244,72,1667,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-30T15:51:15,2026-07-31T13:34:33,drift
+3245,592,1801,"Hello, I would like to connect with you.",declined,2026-07-30T19:11:48,2026-08-01T13:07:23,drift
+3246,793,1304,"Hello, I would like to connect with you.",declined,2026-07-30T22:14:22,2026-08-04T06:00:37,drift
+3247,26,989,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-31T00:20:39,2026-08-02T13:32:20,drift
+3248,709,150,"Hello, I am a student interested in sql. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-31T03:58:15,2026-07-31T15:44:07,drift
+3249,404,866,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-31T06:41:02,2026-08-04T09:52:26,drift
+3250,122,702,"Hi, can we connect?",declined,2026-07-31T09:40:54,2026-08-01T23:39:33,drift
+3251,665,1941,"Hello, I am a student interested in java. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-31T12:05:55,2026-08-04T09:46:59,drift
+3252,416,2237,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-07-31T15:06:25,2026-08-01T08:34:41,drift
+3253,745,2216,"Hi, please accept my request.",declined,2026-07-31T18:06:12,2026-08-05T06:06:16,drift
+3254,753,77,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-07-31T20:47:31,2026-08-01T10:48:13,drift
+3255,334,598,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-01T00:37:23,2026-08-01T06:33:01,drift
+3256,717,648,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-01T03:31:06,2026-08-02T02:35:00,drift
+3257,165,1162,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-01T06:14:08,2026-08-01T23:38:17,drift
+3258,371,1406,"Hi, can we connect?",declined,2026-08-01T09:07:16,2026-08-06T02:14:32,drift
+3259,605,338,"Hello, I am a student interested in ui design. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-01T12:17:12,2026-08-01T14:32:26,drift
+3260,540,1404,"Hi, can we connect?",declined,2026-08-01T14:46:00,2026-08-03T02:07:32,drift
+3261,776,1440,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-01T17:56:28,2026-08-03T11:47:07,drift
+3262,748,346,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-01T20:17:08,2026-08-03T22:52:36,drift
+3263,266,886,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-01T23:24:39,2026-08-02T05:29:00,drift
+3264,575,657,"Hi, please accept my request.",accepted,2026-08-02T02:36:14,2026-08-02T11:23:04,drift
+3265,543,677,"Hello, I am a student interested in aws. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-02T05:17:38,2026-08-04T22:44:31,drift
+3266,598,48,"Hi, please accept my request.",declined,2026-08-02T08:23:12,2026-08-04T11:19:43,drift
+3267,482,1201,"Hello, I would like to connect with you.",declined,2026-08-02T11:11:34,2026-08-06T21:37:03,drift
+3268,207,1912,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-02T14:35:37,2026-08-02T18:45:34,drift
+3269,447,174,"Hello, I am a student interested in aws. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-02T17:07:03,2026-08-03T04:43:38,drift
+3270,790,2286,"Hi, please accept my request.",declined,2026-08-02T20:35:44,2026-08-03T08:19:00,drift
+3271,131,980,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-02T23:30:57,2026-08-03T13:00:37,drift
+3272,665,1243,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-03T01:47:00,2026-08-04T16:33:41,drift
+3273,650,144,"Hello, I am a student interested in deep learning. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-03T05:17:24,2026-08-06T21:20:19,drift
+3274,740,1491,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-03T07:44:35,2026-08-04T14:36:06,drift
+3275,168,667,"Hi, can we connect?",accepted,2026-08-03T10:45:02,2026-08-04T12:13:39,drift
+3276,568,1661,"Hello, I am a student interested in etl. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-03T13:25:03,2026-08-03T16:04:23,drift
+3277,342,277,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-03T16:17:58,2026-08-06T19:31:19,drift
+3278,511,1654,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-03T20:00:52,2026-08-08T12:25:23,drift
+3279,163,2091,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-03T22:10:41,2026-08-04T01:13:08,drift
+3280,732,460,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-04T00:56:31,2026-08-04T17:02:41,drift
+3281,661,1546,"Hello, I would like to connect with you.",declined,2026-08-04T04:44:29,2026-08-04T19:25:03,drift
+3282,471,776,"Hi, please accept my request.",accepted,2026-08-04T07:08:58,2026-08-05T21:50:46,drift
+3283,209,352,"Hi, please accept my request.",accepted,2026-08-04T10:06:12,2026-08-04T13:01:02,drift
+3284,671,2034,"Hello, I am a student interested in ui design. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-04T13:26:03,2026-08-05T06:01:58,drift
+3285,753,1859,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-04T16:30:00,2026-08-05T15:58:41,drift
+3286,181,1135,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-04T18:47:40,2026-08-07T19:47:17,drift
+3287,387,229,"Hi, please accept my request.",declined,2026-08-04T22:11:47,2026-08-05T19:28:08,drift
+3288,111,11,"Hi, can we connect?",declined,2026-08-05T00:26:02,2026-08-06T07:17:18,drift
+3289,83,437,"Hi, can we connect?",declined,2026-08-05T03:35:48,2026-08-07T01:26:20,drift
+3290,202,2047,"Hi, can we connect?",declined,2026-08-05T06:58:00,2026-08-07T19:39:34,drift
+3291,754,1769,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-05T09:22:05,2026-08-06T18:05:06,drift
+3292,185,2018,"Hello, I would like to connect with you.",declined,2026-08-05T12:59:31,2026-08-08T03:55:21,drift
+3293,422,560,"Hello, I am a student interested in cad. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-05T15:06:29,2026-08-06T19:45:33,drift
+3294,336,411,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-05T18:08:51,2026-08-06T15:00:30,drift
+3295,751,2131,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-05T21:26:14,2026-08-05T23:28:30,drift
+3296,613,1717,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-06T00:40:08,2026-08-07T22:25:55,drift
+3297,765,1997,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-06T03:00:15,2026-08-07T12:37:25,drift
+3298,7,1974,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-06T06:06:41,2026-08-09T20:36:37,drift
+3299,352,795,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-06T09:01:53,2026-08-06T22:36:59,drift
+3300,215,150,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-06T11:30:27,2026-08-09T05:32:18,drift
+3301,51,2296,"Hello, I would like to connect with you.",accepted,2026-08-06T15:08:08,2026-08-07T14:20:13,drift
+3302,156,1706,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-06T17:34:17,2026-08-11T05:02:36,drift
+3303,115,79,"Hi, can we connect?",declined,2026-08-06T20:29:39,2026-08-09T11:40:40,drift
+3304,227,2329,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-06T23:50:42,2026-08-07T01:15:53,drift
+3305,445,1800,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-07T02:49:46,2026-08-08T08:04:42,drift
+3306,337,1274,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-07T05:37:02,2026-08-10T08:24:22,drift
+3307,385,236,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-07T08:32:53,2026-08-12T01:16:36,drift
+3308,222,141,"Hi, please accept my request.",declined,2026-08-07T11:16:10,2026-08-09T16:41:17,drift
+3309,32,1348,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-07T14:25:38,2026-08-07T17:40:16,drift
+3310,668,30,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-07T17:30:12,2026-08-12T11:42:03,drift
+3311,204,917,"Hi, can we connect?",accepted,2026-08-07T20:38:46,2026-08-07T22:10:22,drift
+3312,286,1770,"Hi, please accept my request.",declined,2026-08-07T23:11:46,2026-08-11T02:26:52,drift
+3313,172,141,"Hello, I am a student interested in machine learning. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-08T02:09:34,2026-08-09T11:31:28,drift
+3314,485,947,"Hi, please accept my request.",accepted,2026-08-08T05:12:47,2026-08-09T11:07:27,drift
+3315,529,1705,"Hello, I would like to connect with you.",accepted,2026-08-08T08:19:53,2026-08-09T11:08:37,drift
+3316,425,2091,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-08T10:48:57,2026-08-09T10:33:55,drift
+3317,104,830,"Hello, I would like to connect with you.",declined,2026-08-08T14:08:47,2026-08-12T10:32:57,drift
+3318,406,1899,"Hi, please accept my request.",accepted,2026-08-08T17:10:19,2026-08-10T10:06:06,drift
+3319,210,1616,"Hi, please accept my request.",declined,2026-08-08T19:54:44,2026-08-09T12:59:45,drift
+3320,477,163,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-08T22:29:27,2026-08-09T13:04:30,drift
+3321,413,1010,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-09T01:09:20,2026-08-09T09:21:19,drift
+3322,132,671,"Hi, please accept my request.",declined,2026-08-09T04:11:35,2026-08-11T00:48:45,drift
+3323,388,1515,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-09T07:38:51,2026-08-14T00:12:09,drift
+3324,655,2249,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-09T09:52:30,2026-08-11T04:55:53,drift
+3325,746,1667,"Hi, can we connect?",declined,2026-08-09T13:11:19,2026-08-13T07:42:49,drift
+3326,621,1088,"Hi, can we connect?",declined,2026-08-09T15:40:54,2026-08-10T03:26:53,drift
+3327,18,2056,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-09T18:57:26,2026-08-11T10:35:52,drift
+3328,100,1149,"Hi, can we connect?",declined,2026-08-09T21:34:05,2026-08-10T16:30:13,drift
+3329,305,477,"Hello, I would like to connect with you.",declined,2026-08-10T01:17:26,2026-08-10T05:46:37,drift
+3330,762,2102,"Hello, I am a student interested in bash. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-10T03:39:17,2026-08-10T18:22:25,drift
+3331,345,1230,"Hello, I would like to connect with you.",declined,2026-08-10T06:38:06,2026-08-14T19:33:30,drift
+3332,512,810,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-10T09:10:50,2026-08-13T03:51:04,drift
+3333,636,787,"Hi, please accept my request.",declined,2026-08-10T12:40:59,2026-08-11T00:37:10,drift
+3334,78,199,"Hello, I am a student interested in six sigma. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-10T15:42:40,2026-08-12T13:25:35,drift
+3335,567,2025,"Hello, I would like to connect with you.",declined,2026-08-10T18:03:15,2026-08-10T21:45:03,drift
+3336,504,1335,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-10T21:04:54,2026-08-11T12:32:01,drift
+3337,92,30,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-11T00:33:31,2026-08-13T01:49:24,drift
+3338,415,1073,"Hello, I would like to connect with you.",declined,2026-08-11T02:57:16,2026-08-12T19:49:11,drift
+3339,733,1489,"Hello, I am a student interested in selenium. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-11T05:45:49,2026-08-13T00:00:56,drift
+3340,5,1134,"Hi, please accept my request.",declined,2026-08-11T09:07:47,2026-08-13T01:06:32,drift
+3341,234,1107,"Hi, can we connect?",declined,2026-08-11T12:03:17,2026-08-15T00:53:21,drift
+3342,238,211,"Hi, please accept my request.",declined,2026-08-11T14:36:52,2026-08-13T12:35:10,drift
+3343,5,278,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-11T18:02:27,2026-08-11T19:26:41,drift
+3344,607,1691,"Hello, I am a student interested in git. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-11T20:46:44,2026-08-12T05:08:35,drift
+3345,754,141,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-11T23:19:29,2026-08-12T17:17:12,drift
+3346,698,1047,"Hi, can we connect?",accepted,2026-08-12T03:04:02,2026-08-13T23:16:11,drift
+3347,257,1185,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-12T05:34:59,2026-08-14T05:04:28,drift
+3348,546,2176,"Hi, please accept my request.",declined,2026-08-12T08:01:48,2026-08-13T13:49:54,drift
+3349,572,2075,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-12T11:42:00,2026-08-13T03:39:20,drift
+3350,263,443,"Hello, I would like to connect with you.",declined,2026-08-12T14:51:32,2026-08-14T02:08:29,drift
+3351,530,278,"Hello, I am a student interested in linux. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-12T16:50:20,2026-08-13T10:20:25,drift
+3352,733,1927,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-12T19:53:27,2026-08-14T13:09:18,drift
+3353,380,1318,"Hi, please accept my request.",declined,2026-08-12T23:27:27,2026-08-13T19:39:55,drift
+3354,87,1198,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-13T01:40:47,2026-08-16T13:03:41,drift
+3355,62,590,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-13T05:29:43,2026-08-15T17:34:29,drift
+3356,525,1461,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-13T07:52:22,2026-08-16T01:56:41,drift
+3357,265,1010,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-13T10:25:13,2026-08-13T23:46:40,drift
+3358,242,1847,"Hi, please accept my request.",declined,2026-08-13T13:46:26,2026-08-15T16:23:05,drift
+3359,649,40,"Hi, please accept my request.",accepted,2026-08-13T16:47:54,2026-08-14T22:26:37,drift
+3360,119,118,"Hi, can we connect?",accepted,2026-08-13T19:33:22,2026-08-14T18:58:28,drift
+3361,483,2195,"Hello, I would like to connect with you.",accepted,2026-08-13T22:12:22,2026-08-15T21:30:22,drift
+3362,69,1111,"Hi, please accept my request.",declined,2026-08-14T01:09:09,2026-08-16T23:47:39,drift
+3363,244,1352,"Hello, I am a student interested in sql. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-14T04:02:00,2026-08-17T16:53:48,drift
+3364,230,1939,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-14T07:26:27,2026-08-16T02:13:44,drift
+3365,203,890,"Hello, I would like to connect with you.",declined,2026-08-14T10:06:52,2026-08-15T23:24:33,drift
+3366,409,256,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-14T13:20:48,2026-08-17T23:22:11,drift
+3367,740,1470,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-14T15:40:31,2026-08-16T02:26:12,drift
+3368,552,1333,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-14T18:57:50,2026-08-15T20:44:59,drift
+3369,73,1964,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-14T21:42:17,2026-08-14T23:01:48,drift
+3370,585,2111,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-15T01:07:22,2026-08-16T06:51:00,drift
+3371,231,2181,"Hi, can we connect?",accepted,2026-08-15T04:13:37,2026-08-16T02:07:23,drift
+3372,80,1309,"Hello, I am a student interested in data visualization. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-15T06:21:26,2026-08-15T15:18:57,drift
+3373,373,1061,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-15T09:42:02,2026-08-18T06:19:51,drift
+3374,234,1739,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-15T12:15:53,2026-08-19T22:08:19,drift
+3375,436,764,"Hello, I am a student interested in sql. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-15T15:51:29,2026-08-19T20:20:15,drift
+3376,392,291,"Hi, can we connect?",accepted,2026-08-15T18:53:31,2026-08-16T17:39:15,drift
+3377,758,1036,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-15T21:54:29,2026-08-18T01:46:34,drift
+3378,157,2254,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-16T00:35:34,2026-08-16T21:38:42,drift
+3379,286,2104,"Hi, please accept my request.",accepted,2026-08-16T03:01:44,2026-08-17T22:04:25,drift
+3380,65,1345,"Hi, please accept my request.",declined,2026-08-16T06:30:30,2026-08-17T08:08:13,drift
+3381,445,579,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-16T09:17:11,2026-08-18T04:38:52,drift
+3382,45,1284,"Hello, I would like to connect with you.",declined,2026-08-16T12:24:04,2026-08-20T13:03:10,drift
+3383,641,626,"Hi, can we connect?",accepted,2026-08-16T14:52:59,2026-08-17T16:54:26,drift
+3384,326,421,"Hi, can we connect?",accepted,2026-08-16T18:12:24,2026-08-17T23:18:20,drift
+3385,107,1057,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-16T20:51:00,2026-08-21T15:35:06,drift
+3386,737,337,"Hello, I am a student interested in solidworks. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-17T00:00:13,2026-08-19T02:17:58,drift
+3387,53,219,"Hi, can we connect?",accepted,2026-08-17T02:21:35,2026-08-18T01:15:23,drift
+3388,311,694,"Hello, I would like to connect with you.",accepted,2026-08-17T05:16:21,2026-08-18T00:48:12,drift
+3389,11,2349,"Hi, can we connect?",declined,2026-08-17T08:09:29,2026-08-22T07:15:37,drift
+3390,604,526,"Hi, can we connect?",declined,2026-08-17T11:24:28,2026-08-22T06:45:27,drift
+3391,253,1230,"Hello, I would like to connect with you.",declined,2026-08-17T14:36:12,2026-08-18T00:47:11,drift
+3392,683,1804,"Hi, please accept my request.",accepted,2026-08-17T17:44:29,2026-08-19T07:58:34,drift
+3393,216,1325,"Hi, please accept my request.",accepted,2026-08-17T20:10:02,2026-08-19T09:46:32,drift
+3394,624,1539,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-17T23:01:42,2026-08-19T04:04:19,drift
+3395,377,1870,"Hi, please accept my request.",declined,2026-08-18T02:02:20,2026-08-19T22:41:42,drift
+3396,205,1700,"Hello, I would like to connect with you.",declined,2026-08-18T04:57:58,2026-08-18T13:30:43,drift
+3397,282,399,"Hi, please accept my request.",declined,2026-08-18T07:54:12,2026-08-21T04:48:42,drift
+3398,620,1869,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-18T10:40:39,2026-08-21T15:12:43,drift
+3399,69,480,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-18T13:45:14,2026-08-20T21:17:03,drift
+3400,716,695,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-18T16:48:49,2026-08-20T05:44:13,drift
+3401,787,1468,"Hello, I am a student interested in six sigma. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-18T19:37:47,2026-08-18T23:44:41,drift
+3402,151,2198,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-18T22:18:59,2026-08-19T12:51:39,drift
+3403,748,1241,"Hello, I would like to connect with you.",declined,2026-08-19T01:33:24,2026-08-20T18:59:59,drift
+3404,608,441,"Hi, can we connect?",declined,2026-08-19T04:34:27,2026-08-21T08:02:26,drift
+3405,44,511,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-19T07:45:14,2026-08-23T09:45:12,drift
+3406,264,672,"Hello, I am a student interested in data visualization. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-19T10:49:40,2026-08-20T04:22:05,drift
+3407,385,40,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-19T12:52:32,2026-08-23T14:30:48,drift
+3408,196,498,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-19T16:01:33,2026-08-21T07:30:39,drift
+3409,525,1298,"Hi, please accept my request.",accepted,2026-08-19T19:09:34,2026-08-21T17:47:43,drift
+3410,363,1025,"Hi, please accept my request.",declined,2026-08-19T21:42:34,2026-08-21T17:44:10,drift
+3411,655,705,"Hi, can we connect?",declined,2026-08-20T00:53:23,2026-08-21T19:14:13,drift
+3412,110,1978,"Hi, can we connect?",accepted,2026-08-20T03:58:12,2026-08-20T19:11:38,drift
+3413,352,374,"Hi, can we connect?",declined,2026-08-20T06:30:03,2026-08-25T00:57:24,drift
+3414,399,141,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-20T10:09:53,2026-08-20T17:48:49,drift
+3415,269,1106,"Hello, I am a student interested in data visualization. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-20T12:19:48,2026-08-22T03:10:23,drift
+3416,375,799,"Hi, please accept my request.",declined,2026-08-20T16:06:03,2026-08-22T19:46:02,drift
+3417,220,1630,"Hello, I would like to connect with you.",declined,2026-08-20T18:16:22,2026-08-22T16:00:16,drift
+3418,389,1714,"Hello, I would like to connect with you.",declined,2026-08-20T21:04:44,2026-08-21T18:56:59,drift
+3419,252,1684,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-21T00:50:33,2026-08-22T00:07:54,drift
+3420,523,1220,"Hello, I am a student interested in mlops. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-21T03:01:06,2026-08-22T04:41:20,drift
+3421,226,984,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-21T05:57:45,2026-08-22T21:10:16,drift
+3422,62,1417,"Hello, I am a student interested in iot. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-21T09:22:48,2026-08-21T19:11:21,drift
+3423,788,1463,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-21T12:13:21,2026-08-23T14:18:37,drift
+3424,451,986,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-21T15:14:00,2026-08-25T18:59:34,drift
+3425,111,2362,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-21T17:36:43,2026-08-22T11:59:06,drift
+3426,449,1314,"Hello, I am a student interested in iot. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-21T21:23:27,2026-08-26T10:45:23,drift
+3427,49,1870,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-21T23:59:59,2026-08-26T19:30:36,drift
+3428,210,553,"Hello, I am a student interested in css. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-22T02:52:03,2026-08-22T10:58:11,drift
+3429,108,1203,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-22T05:18:33,2026-08-22T17:40:01,drift
+3430,104,2185,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-22T09:06:12,2026-08-25T22:35:27,drift
+3431,48,1142,"Hello, I would like to connect with you.",declined,2026-08-22T11:05:57,2026-08-24T22:39:10,drift
+3432,55,1610,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-22T14:29:06,2026-08-24T01:02:35,drift
+3433,492,885,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-22T17:44:56,2026-08-24T04:06:35,drift
+3434,564,954,"Hi, can we connect?",declined,2026-08-22T20:20:43,2026-08-23T00:58:28,drift
+3435,347,1326,"Hello, I would like to connect with you.",declined,2026-08-22T23:10:48,2026-08-26T18:53:59,drift
+3436,733,1984,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-23T02:34:16,2026-08-25T12:19:31,drift
+3437,263,1505,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-23T04:58:27,2026-08-23T07:45:43,drift
+3438,351,1834,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-23T08:19:03,2026-08-24T18:48:21,drift
+3439,192,1799,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-23T10:54:07,2026-08-23T18:14:56,drift
+3440,494,1991,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-23T14:06:27,2026-08-28T06:08:20,drift
+3441,536,799,"Hi, please accept my request.",declined,2026-08-23T16:55:06,2026-08-24T03:29:28,drift
+3442,220,2133,"Hi, please accept my request.",accepted,2026-08-23T19:27:46,2026-08-25T10:59:59,drift
+3443,402,2390,"Hello, I would like to connect with you.",accepted,2026-08-23T22:43:37,2026-08-25T14:40:38,drift
+3444,122,1504,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-24T01:33:20,2026-08-25T14:04:13,drift
+3445,137,626,"Hi, can we connect?",declined,2026-08-24T04:51:45,2026-08-28T17:11:03,drift
+3446,713,235,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-24T07:27:50,2026-08-28T06:20:45,drift
+3447,614,1943,"Hello, I would like to connect with you.",declined,2026-08-24T10:48:21,2026-08-28T23:14:06,drift
+3448,488,2013,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-24T13:48:54,2026-08-26T13:12:26,drift
+3449,171,1006,"Hello, I would like to connect with you.",declined,2026-08-24T16:21:40,2026-08-26T20:38:11,drift
+3450,793,1914,"Hi, can we connect?",declined,2026-08-24T19:35:48,2026-08-25T14:23:39,drift
+3451,379,1355,"Hi, please accept my request.",declined,2026-08-24T22:08:38,2026-08-28T08:25:24,drift
+3452,78,1109,"Hi, please accept my request.",declined,2026-08-25T01:22:57,2026-08-29T19:43:44,drift
+3453,150,895,"Hi, please accept my request.",declined,2026-08-25T03:44:39,2026-08-26T11:39:41,drift
+3454,183,1186,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-25T06:28:30,2026-08-27T02:10:09,drift
+3455,200,1989,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-25T09:45:55,2026-08-29T07:28:18,drift
+3456,428,2382,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-25T13:05:56,2026-08-29T14:24:07,drift
+3457,630,819,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-25T15:29:38,2026-08-26T21:40:13,drift
+3458,77,560,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-25T18:40:01,2026-08-28T20:32:09,drift
+3459,30,1811,"Hi, can we connect?",declined,2026-08-25T21:07:34,2026-08-26T23:37:32,drift
+3460,213,1117,"Hello, I would like to connect with you.",accepted,2026-08-26T00:00:00,2026-08-27T13:30:55,drift
+3461,251,1223,"Hi, please accept my request.",accepted,2026-08-26T03:51:21,2026-08-26T16:50:20,drift
+3462,121,781,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-26T06:48:01,2026-08-27T03:10:21,drift
+3463,505,800,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-26T09:23:30,2026-08-31T06:51:59,drift
+3464,314,2167,"Hi, please accept my request.",declined,2026-08-26T11:40:23,2026-08-26T19:52:00,drift
+3465,159,604,"Hi, can we connect?",accepted,2026-08-26T15:06:32,2026-08-27T01:01:14,drift
+3466,513,1983,"Hello, I am a student interested in ci/cd. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-26T18:18:12,2026-08-27T20:13:53,drift
+3467,735,700,"Hi, can we connect?",declined,2026-08-26T20:31:52,2026-08-30T08:27:28,drift
+3468,529,1378,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-26T23:54:36,2026-08-29T01:58:37,drift
+3469,195,1097,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-27T02:30:33,2026-08-29T20:01:03,drift
+3470,623,2335,"Hi, please accept my request.",declined,2026-08-27T05:34:14,2026-08-31T05:41:02,drift
+3471,558,1521,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-27T09:09:35,2026-08-30T04:45:12,drift
+3472,623,654,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-27T11:57:02,2026-08-27T13:00:03,drift
+3473,487,1531,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-27T14:49:07,2026-08-29T01:47:43,drift
+3474,423,1471,"Hello, I am a student interested in pcb design. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-27T17:52:16,2026-08-29T10:54:02,drift
+3475,507,169,"Hi, can we connect?",declined,2026-08-27T20:14:15,2026-09-01T16:01:31,drift
+3476,239,219,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-27T23:47:44,2026-08-28T21:53:43,drift
+3477,184,1076,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-28T02:41:46,2026-08-29T01:04:01,drift
+3478,183,1401,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-28T05:06:53,2026-08-29T10:45:33,drift
+3479,440,578,"Hello, I would like to connect with you.",declined,2026-08-28T08:13:45,2026-08-29T18:23:28,drift
+3480,494,1715,"Hello, I am a student interested in manufacturing. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-28T10:38:03,2026-09-01T20:48:21,drift
+3481,625,1542,"Hello, I would like to connect with you.",declined,2026-08-28T13:46:13,2026-08-30T21:56:37,drift
+3482,762,1040,"Hello, I would like to connect with you.",accepted,2026-08-28T16:27:15,2026-08-29T16:15:45,drift
+3483,749,1202,"Hello, I would like to connect with you.",declined,2026-08-28T19:24:15,2026-08-30T20:49:06,drift
+3484,770,1357,"Hello, I would like to connect with you.",declined,2026-08-28T22:22:12,2026-08-30T18:56:30,drift
+3485,101,1550,"Hi, please accept my request.",declined,2026-08-29T01:25:32,2026-09-02T10:04:58,drift
+3486,96,624,"Hi, can we connect?",accepted,2026-08-29T04:07:06,2026-08-30T20:01:37,drift
+3487,708,1748,"Hi, please accept my request.",declined,2026-08-29T07:51:17,2026-09-02T20:37:12,drift
+3488,337,2327,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-29T10:05:58,2026-08-30T16:13:32,drift
+3489,598,1014,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-29T12:56:01,2026-08-29T23:23:14,drift
+3490,650,1435,"Hello, I am a student interested in docker. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-29T16:19:53,2026-08-29T20:17:40,drift
+3491,117,1798,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-29T19:41:43,2026-08-30T19:37:22,drift
+3492,382,1731,"Hi, can we connect?",declined,2026-08-29T22:33:32,2026-09-02T23:47:42,drift
+3493,219,1523,"Hi, please accept my request.",declined,2026-08-30T01:23:25,2026-08-31T19:49:05,drift
+3494,292,2,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-30T03:52:45,2026-08-31T11:29:24,drift
+3495,213,1656,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-30T06:36:35,2026-09-04T03:07:34,drift
+3496,454,45,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-30T10:07:09,2026-08-30T16:36:46,drift
+3497,451,1827,"Hello, I am a student interested in sql. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-30T13:16:25,2026-08-31T02:36:19,drift
+3498,654,1775,"Hi, can we connect?",declined,2026-08-30T15:21:02,2026-09-04T10:26:53,drift
+3499,478,1223,"Hello, I would like to connect with you.",declined,2026-08-30T19:01:25,2026-09-04T01:08:31,drift
+3500,278,796,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-30T21:06:47,2026-08-31T13:59:33,drift
+3501,25,6,"Hi, please accept my request.",declined,2026-08-31T00:51:31,2026-09-01T09:35:15,drift
+3502,118,1076,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-31T03:37:04,2026-09-02T18:30:22,drift
+3503,282,671,"Hello, I would like to connect with you.",declined,2026-08-31T05:55:21,2026-09-03T16:43:43,drift
+3504,149,89,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-31T08:57:36,2026-09-01T15:56:27,drift
+3505,437,152,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-31T11:50:59,2026-09-01T20:49:31,drift
+3506,454,1428,"Hi, can we connect?",declined,2026-08-31T14:55:54,2026-09-04T13:26:59,drift
+3507,426,1202,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-08-31T17:34:52,2026-09-05T04:17:36,drift
+3508,331,553,"Hi, can we connect?",declined,2026-08-31T21:17:31,2026-09-02T21:32:02,drift
+3509,92,1001,"Hello, I am a student interested in api testing. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-08-31T23:59:54,2026-09-01T17:44:09,drift
+3510,284,2105,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-01T02:44:15,2026-09-03T04:57:35,drift
+3511,84,2352,"Hi, please accept my request.",declined,2026-09-01T06:01:20,2026-09-04T02:11:29,drift
+3512,586,126,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-01T08:56:40,2026-09-01T20:56:41,drift
+3513,568,533,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-01T11:24:09,2026-09-05T20:54:46,drift
+3514,23,500,"Hi, please accept my request.",accepted,2026-09-01T14:08:19,2026-09-02T03:00:46,drift
+3515,730,350,"Hi, can we connect?",declined,2026-09-01T17:06:38,2026-09-06T07:13:16,drift
+3516,607,1147,"Hi, please accept my request.",declined,2026-09-01T20:29:38,2026-09-02T17:41:45,drift
+3517,622,50,"Hello, I would like to connect with you.",declined,2026-09-01T23:31:04,2026-09-05T14:55:19,drift
+3518,675,2110,"Hi, can we connect?",accepted,2026-09-02T02:15:01,2026-09-03T05:02:30,drift
+3519,541,311,"Hello, I am a student interested in sql. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-02T05:20:08,2026-09-03T09:19:20,drift
+3520,449,2362,"Hello, I am a student interested in pandas. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-02T07:38:51,2026-09-03T12:06:23,drift
+3521,374,422,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-02T10:49:26,2026-09-03T00:27:41,drift
+3522,369,591,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-02T13:51:57,2026-09-03T02:53:15,drift
+3523,549,929,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-02T16:39:51,2026-09-03T00:01:35,drift
+3524,271,822,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-02T19:50:52,2026-09-04T18:32:36,drift
+3525,436,1758,"Hi, can we connect?",declined,2026-09-02T22:53:27,2026-09-05T12:42:40,drift
+3526,280,1887,"Hello, I am a student interested in sql. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-03T01:52:10,2026-09-04T09:25:45,drift
+3527,274,334,"Hello, I am a student interested in docker. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-03T04:09:07,2026-09-03T12:16:00,drift
+3528,465,2039,"Hello, I am a student interested in java. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-03T07:41:34,2026-09-03T20:46:30,drift
+3529,308,2123,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-03T10:34:13,2026-09-07T03:14:43,drift
+3530,8,1762,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-03T12:58:04,2026-09-06T15:13:08,drift
+3531,538,1517,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-03T16:09:58,2026-09-07T13:46:09,drift
+3532,794,1114,"Hi, please accept my request.",declined,2026-09-03T19:29:46,2026-09-05T00:26:30,drift
+3533,95,1966,"Hello, I am a student interested in rtos. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-03T22:01:49,2026-09-07T17:16:48,drift
+3534,131,1080,"Hi, please accept my request.",declined,2026-09-04T01:37:09,2026-09-06T06:41:12,drift
+3535,366,188,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-04T03:33:25,2026-09-08T02:22:26,drift
+3536,595,2054,"Hi, please accept my request.",accepted,2026-09-04T06:37:00,2026-09-05T15:57:04,drift
+3537,538,489,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-04T09:41:58,2026-09-04T20:26:33,drift
+3538,15,1801,"Hi, please accept my request.",declined,2026-09-04T12:24:27,2026-09-06T01:28:56,drift
+3539,769,397,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-04T16:08:21,2026-09-07T18:41:02,drift
+3540,691,536,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-04T19:01:58,2026-09-04T22:29:05,drift
+3541,578,1159,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-04T21:54:42,2026-09-06T20:41:42,drift
+3542,718,80,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-05T00:56:17,2026-09-08T01:00:05,drift
+3543,599,1830,"Hi, can we connect?",declined,2026-09-05T03:36:32,2026-09-05T12:43:07,drift
+3544,80,329,"Hi, can we connect?",declined,2026-09-05T06:23:35,2026-09-05T15:45:20,drift
+3545,687,474,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-05T09:39:23,2026-09-08T13:33:08,drift
+3546,353,202,"Hi, please accept my request.",declined,2026-09-05T12:11:02,2026-09-05T22:17:03,drift
+3547,271,1186,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-05T15:08:17,2026-09-05T18:01:46,drift
+3548,141,1175,"Hello, I would like to connect with you.",accepted,2026-09-05T18:36:43,2026-09-06T16:52:56,drift
+3549,648,820,"Hi, can we connect?",declined,2026-09-05T21:21:54,2026-09-07T20:53:58,drift
+3550,282,206,"Hi, please accept my request.",declined,2026-09-05T23:59:52,2026-09-06T12:15:34,drift
+3551,622,140,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-06T03:22:40,2026-09-06T06:24:28,drift
+3552,266,576,"Hi, can we connect?",declined,2026-09-06T06:01:16,2026-09-08T11:20:58,drift
+3553,763,1076,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-06T08:49:19,2026-09-06T19:17:10,drift
+3554,526,279,"Hello, I am a student interested in arduino. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-06T11:33:54,2026-09-11T00:42:38,drift
+3555,609,207,"Hi, can we connect?",declined,2026-09-06T14:16:28,2026-09-07T10:03:45,drift
+3556,477,1670,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-06T17:04:51,2026-09-09T14:15:00,drift
+3557,88,1174,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-06T20:53:02,2026-09-08T21:19:18,drift
+3558,110,1847,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-06T23:00:58,2026-09-08T10:36:00,drift
+3559,26,2249,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-07T02:29:54,2026-09-11T08:31:22,drift
+3560,281,1373,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-07T05:40:41,2026-09-08T00:45:39,drift
+3561,232,1863,"Hello, I am a student interested in embedded c. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-07T07:51:59,2026-09-09T06:59:04,drift
+3562,86,1206,"Hello, I would like to connect with you.",accepted,2026-09-07T11:11:11,2026-09-08T18:15:45,drift
+3563,633,1517,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-07T14:29:49,2026-09-08T00:51:35,drift
+3564,267,579,"Hi, please accept my request.",declined,2026-09-07T16:50:46,2026-09-08T15:25:55,drift
+3565,283,456,"Hi, please accept my request.",declined,2026-09-07T20:04:25,2026-09-11T19:23:58,drift
+3566,297,1621,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-07T22:41:04,2026-09-08T10:06:24,drift
+3567,329,1681,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-08T01:40:35,2026-09-08T14:00:58,drift
+3568,24,2009,"Hello, I am a student interested in jira. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-08T04:24:13,2026-09-09T11:50:05,drift
+3569,722,743,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-08T07:59:57,2026-09-09T21:09:38,drift
+3570,322,1794,"Hello, I am a student interested in microcontrollers. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-08T10:48:14,2026-09-09T20:31:21,drift
+3571,252,184,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-08T13:37:18,2026-09-11T18:54:08,drift
+3572,519,2308,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-08T16:47:18,2026-09-10T11:08:02,drift
+3573,640,620,"Hi, can we connect?",accepted,2026-09-08T19:28:21,2026-09-10T08:23:52,drift
+3574,246,1223,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-08T22:39:21,2026-09-13T07:33:13,drift
+3575,463,659,"Hello, I am a student interested in java. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-09T00:57:23,2026-09-10T04:16:02,drift
+3576,353,384,"Hello, I am a student interested in terraform. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-09T03:49:33,2026-09-10T10:51:14,drift
+3577,147,1323,"Hi, can we connect?",declined,2026-09-09T06:54:00,2026-09-10T04:38:37,drift
+3578,246,1899,"Hello, I would like to connect with you.",declined,2026-09-09T09:54:34,2026-09-09T19:55:29,drift
+3579,625,844,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-09T12:37:08,2026-09-12T23:15:32,drift
+3580,274,687,"Hello, I would like to connect with you.",accepted,2026-09-09T15:23:36,2026-09-10T05:12:11,drift
+3581,210,1574,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-09T18:31:15,2026-09-11T00:21:37,drift
+3582,474,1769,"Hi, please accept my request.",declined,2026-09-09T21:26:50,2026-09-11T11:29:42,drift
+3583,631,1052,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-10T00:12:30,2026-09-14T01:53:49,drift
+3584,783,892,"Hello, I would like to connect with you.",declined,2026-09-10T03:03:08,2026-09-12T02:23:02,drift
+3585,486,533,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-10T06:08:58,2026-09-12T01:07:12,drift
+3586,331,102,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-10T09:42:35,2026-09-13T01:40:19,drift
+3587,529,2242,"Hello, I would like to connect with you.",accepted,2026-09-10T12:36:36,2026-09-11T17:26:20,drift
+3588,186,224,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-10T14:50:32,2026-09-10T19:45:26,drift
+3589,227,1078,"Hi, please accept my request.",declined,2026-09-10T17:50:19,2026-09-14T16:35:53,drift
+3590,183,501,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-10T21:06:18,2026-09-11T11:22:38,drift
+3591,759,2149,"Hi, please accept my request.",accepted,2026-09-11T00:10:23,2026-09-11T20:35:37,drift
+3592,497,379,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-11T02:36:09,2026-09-13T11:29:23,drift
+3593,278,1851,"Hello, I would like to connect with you.",accepted,2026-09-11T05:45:41,2026-09-11T20:54:40,drift
+3594,305,2293,"Hi, can we connect?",declined,2026-09-11T08:41:06,2026-09-15T01:04:17,drift
+3595,541,2092,"Hi, please accept my request.",declined,2026-09-11T11:56:41,2026-09-15T23:31:35,drift
+3596,630,1922,"Hi, please accept my request.",declined,2026-09-11T14:26:03,2026-09-15T10:17:43,drift
+3597,610,207,"Hello, I would like to connect with you.",declined,2026-09-11T18:03:05,2026-09-15T09:43:42,drift
+3598,654,1256,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-11T20:58:25,2026-09-11T23:37:37,drift
+3599,505,2076,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-11T23:54:26,2026-09-13T09:54:06,drift
+3600,615,2127,"Hi, can we connect?",declined,2026-09-12T02:03:31,2026-09-14T20:43:36,drift
+3601,716,2126,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-12T05:29:41,2026-09-16T18:04:04,drift
+3602,39,177,"Hello, I am a student interested in rtos. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-12T07:58:38,2026-09-17T01:56:57,drift
+3603,525,30,"Hi, please accept my request.",declined,2026-09-12T11:10:00,2026-09-14T10:57:59,drift
+3604,685,874,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-12T14:29:40,2026-09-15T02:58:40,drift
+3605,597,839,"Hello, I would like to connect with you.",declined,2026-09-12T17:01:46,2026-09-17T12:57:46,drift
+3606,18,461,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-12T20:02:38,2026-09-13T07:44:00,drift
+3607,469,209,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-12T22:33:00,2026-09-14T10:54:09,drift
+3608,797,1605,"Hello, I would like to connect with you.",accepted,2026-09-13T01:38:15,2026-09-14T18:22:50,drift
+3609,766,43,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-13T04:19:35,2026-09-17T12:54:36,drift
+3610,150,639,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-13T08:01:01,2026-09-17T11:44:27,drift
+3611,314,1125,"Hello, I would like to connect with you.",declined,2026-09-13T10:09:35,2026-09-16T09:03:57,drift
+3612,191,721,"Hello, I am a student interested in django. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-13T13:26:48,2026-09-14T19:34:16,drift
+3613,322,1390,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-13T16:05:21,2026-09-14T21:18:09,drift
+3614,579,2386,"Hi, please accept my request.",accepted,2026-09-13T19:05:53,2026-09-14T14:32:12,drift
+3615,5,642,"Hello, I would like to connect with you.",declined,2026-09-13T22:01:31,2026-09-15T01:25:06,drift
+3616,253,1204,"Hi, can we connect?",declined,2026-09-14T00:52:25,2026-09-16T02:11:39,drift
+3617,98,150,"Hello, I would like to connect with you.",declined,2026-09-14T03:39:47,2026-09-16T00:35:30,drift
+3618,80,2335,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-14T06:44:17,2026-09-15T11:18:37,drift
+3619,204,1472,"Hi, please accept my request.",declined,2026-09-14T10:20:22,2026-09-18T01:17:16,drift
+3620,322,2041,"Hi, can we connect?",accepted,2026-09-14T12:30:16,2026-09-15T00:51:22,drift
+3621,265,1150,"Hi, please accept my request.",declined,2026-09-14T16:08:39,2026-09-17T08:58:08,drift
+3622,6,648,"Hello, I am a student interested in etl. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-14T18:49:56,2026-09-15T07:29:47,drift
+3623,725,1534,"Hello, I am a student interested in manual testing. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-14T22:05:03,2026-09-15T18:14:20,drift
+3624,499,196,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-15T01:01:39,2026-09-15T09:10:30,drift
+3625,758,1368,"Hi, please accept my request.",declined,2026-09-15T03:04:51,2026-09-17T16:19:17,drift
+3626,585,2194,"Hi, can we connect?",declined,2026-09-15T06:13:43,2026-09-18T14:26:50,drift
+3627,376,220,"Hello, I am a student interested in linux. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-15T09:48:13,2026-09-15T17:15:01,drift
+3628,385,2208,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-15T12:26:13,2026-09-19T20:52:17,drift
+3629,666,153,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-15T15:14:39,2026-09-16T00:18:15,drift
+3630,184,1557,"Hello, I am a student interested in git. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-15T17:54:58,2026-09-16T00:06:32,drift
+3631,581,1186,"Hello, I would like to connect with you.",declined,2026-09-15T21:11:56,2026-09-16T15:59:27,drift
+3632,191,1293,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-16T00:13:25,2026-09-19T15:39:17,drift
+3633,286,256,"Hi, please accept my request.",declined,2026-09-16T03:07:24,2026-09-19T14:54:10,drift
+3634,430,88,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-16T05:36:07,2026-09-16T14:04:26,drift
+3635,166,878,"Hi, please accept my request.",declined,2026-09-16T09:14:34,2026-09-18T23:03:48,drift
+3636,374,1161,"Hi, please accept my request.",declined,2026-09-16T11:47:52,2026-09-18T01:30:34,drift
+3637,72,1688,"Hi, can we connect?",declined,2026-09-16T15:06:50,2026-09-17T10:40:06,drift
+3638,768,830,"Hi, can we connect?",declined,2026-09-16T17:34:20,2026-09-17T23:59:21,drift
+3639,513,468,"Hello, I would like to connect with you.",accepted,2026-09-16T21:00:44,2026-09-17T01:42:49,drift
+3640,727,1270,"Hi, can we connect?",declined,2026-09-16T23:48:13,2026-09-18T17:28:48,drift
+3641,520,1572,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-17T02:21:24,2026-09-18T20:09:16,drift
+3642,396,615,"Hi, please accept my request.",declined,2026-09-17T05:02:39,2026-09-18T21:49:12,drift
+3643,161,1462,"Hi, can we connect?",accepted,2026-09-17T07:51:35,2026-09-18T14:53:47,drift
+3644,61,1911,"Hi, can we connect?",declined,2026-09-17T11:25:43,2026-09-18T00:50:09,drift
+3645,713,1776,"Hi, please accept my request.",declined,2026-09-17T14:01:33,2026-09-17T22:59:40,drift
+3646,555,379,"Hi, please accept my request.",declined,2026-09-17T17:32:44,2026-09-18T08:55:59,drift
+3647,288,161,"Hello, I would like to connect with you.",declined,2026-09-17T19:45:38,2026-09-22T17:11:38,drift
+3648,740,728,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-17T22:25:29,2026-09-18T21:32:47,drift
+3649,39,1314,"Hello, I am a student interested in microcontrollers. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-18T01:54:20,2026-09-19T10:07:07,drift
+3650,792,2163,"Hi, can we connect?",accepted,2026-09-18T04:21:50,2026-09-19T14:38:12,drift
+3651,119,446,"Hi, please accept my request.",declined,2026-09-18T07:50:05,2026-09-21T07:09:25,drift
+3652,497,999,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-18T10:40:14,2026-09-20T21:22:13,drift
+3653,359,320,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-18T13:37:45,2026-09-20T08:09:44,drift
+3654,403,102,"Hello, I would like to connect with you.",declined,2026-09-18T16:07:05,2026-09-23T02:06:07,drift
+3655,518,2260,"Hi, can we connect?",declined,2026-09-18T19:16:40,2026-09-19T14:02:05,drift
+3656,691,357,"Hi, can we connect?",declined,2026-09-18T22:49:55,2026-09-22T23:45:54,drift
+3657,723,574,"Hello, I would like to connect with you.",declined,2026-09-19T01:23:25,2026-09-21T20:45:52,drift
+3658,449,2311,"Hi, can we connect?",declined,2026-09-19T04:11:26,2026-09-20T22:11:13,drift
+3659,787,2291,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-19T06:48:52,2026-09-23T03:09:03,drift
+3660,322,1597,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-19T09:52:47,2026-09-19T14:05:18,drift
+3661,434,2194,"Hi, please accept my request.",accepted,2026-09-19T12:47:30,2026-09-20T23:21:28,drift
+3662,426,491,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-19T16:23:01,2026-09-24T01:23:14,drift
+3663,799,2355,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-19T18:55:39,2026-09-23T05:44:39,drift
+3664,738,470,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-19T21:22:36,2026-09-21T10:50:37,drift
+3665,629,1533,"Hi, please accept my request.",declined,2026-09-20T01:00:45,2026-09-23T23:16:08,drift
+3666,562,228,"Hello, I would like to connect with you.",declined,2026-09-20T03:57:55,2026-09-24T01:07:18,drift
+3667,572,125,"Hi, please accept my request.",declined,2026-09-20T06:44:50,2026-09-23T18:21:10,drift
+3668,201,277,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-20T09:47:02,2026-09-22T02:12:21,drift
+3669,360,1592,"Hi, please accept my request.",declined,2026-09-20T12:17:23,2026-09-23T03:22:12,drift
+3670,631,1973,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-20T15:40:52,2026-09-24T15:25:30,drift
+3671,605,948,"Hi, please accept my request.",accepted,2026-09-20T18:10:35,2026-09-21T15:23:43,drift
+3672,374,1485,"Hello, I would like to connect with you.",declined,2026-09-20T20:45:15,2026-09-23T13:31:34,drift
+3673,518,2061,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-20T23:59:30,2026-09-21T19:13:22,drift
+3674,624,1453,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-21T03:30:46,2026-09-23T06:45:27,drift
+3675,749,187,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-21T05:52:22,2026-09-22T23:37:34,drift
+3676,568,905,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-21T08:42:42,2026-09-25T03:42:28,drift
+3677,796,1079,"Hello, I would like to connect with you.",declined,2026-09-21T11:39:38,2026-09-25T19:48:27,drift
+3678,314,647,"Hi, can we connect?",declined,2026-09-21T14:25:03,2026-09-23T20:55:28,drift
+3679,269,341,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-21T18:07:26,2026-09-25T07:27:14,drift
+3680,407,1058,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-21T20:30:23,2026-09-22T11:44:11,drift
+3681,372,710,"Hello, I would like to connect with you.",accepted,2026-09-21T23:48:44,2026-09-23T03:37:56,drift
+3682,713,204,"Hi, can we connect?",accepted,2026-09-22T02:20:33,2026-09-23T13:41:18,drift
+3683,737,511,"Hello, I would like to connect with you.",accepted,2026-09-22T05:45:23,2026-09-23T02:08:46,drift
+3684,415,631,"Hi, please accept my request.",accepted,2026-09-22T07:50:11,2026-09-24T05:07:46,drift
+3685,269,1416,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-22T11:08:20,2026-09-22T22:50:15,drift
+3686,137,1108,"Hello, I am a student interested in sql. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-22T14:00:08,2026-09-24T09:11:24,drift
+3687,722,2155,"Hello, I am a student interested in manufacturing. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-22T17:10:56,2026-09-23T08:46:34,drift
+3688,668,659,"Hi, please accept my request.",declined,2026-09-22T19:53:15,2026-09-26T01:35:15,drift
+3689,800,505,"Hi, please accept my request.",declined,2026-09-22T22:50:19,2026-09-26T18:40:29,drift
+3690,312,239,"Hi, can we connect?",declined,2026-09-23T02:22:22,2026-09-24T05:20:51,drift
+3691,351,2175,"Hi, please accept my request.",declined,2026-09-23T04:29:16,2026-09-26T00:35:11,drift
+3692,226,1237,"Hi, please accept my request.",declined,2026-09-23T07:24:21,2026-09-27T13:30:22,drift
+3693,557,524,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-23T10:14:18,2026-09-27T09:54:40,drift
+3694,211,1244,"Hello, I would like to connect with you.",declined,2026-09-23T13:17:48,2026-09-25T10:42:26,drift
+3695,446,270,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-23T16:46:08,2026-09-27T18:29:24,drift
+3696,377,2234,"Hi, can we connect?",accepted,2026-09-23T19:08:52,2026-09-24T07:51:48,drift
+3697,256,1755,"Hi, please accept my request.",accepted,2026-09-23T22:42:27,2026-09-25T16:55:19,drift
+3698,732,2201,"Hi, please accept my request.",declined,2026-09-24T00:55:16,2026-09-27T03:33:10,drift
+3699,691,1020,"Hi, can we connect?",accepted,2026-09-24T04:14:02,2026-09-24T22:12:44,drift
+3700,588,2373,"Hi, please accept my request.",accepted,2026-09-24T07:27:09,2026-09-24T23:11:20,drift
+3701,265,1782,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-24T09:55:25,2026-09-28T13:32:44,drift
+3702,19,27,"Hello, I would like to connect with you.",accepted,2026-09-24T13:12:59,2026-09-25T08:07:15,drift
+3703,755,948,"Hi, can we connect?",accepted,2026-09-24T15:30:34,2026-09-25T00:30:03,drift
+3704,447,654,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-24T18:31:00,2026-09-25T11:16:35,drift
+3705,226,927,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-24T21:36:55,2026-09-28T06:09:15,drift
+3706,438,1718,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-25T01:13:49,2026-09-25T21:59:36,drift
+3707,439,861,"Hello, I am a student interested in iot. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-25T03:51:59,2026-09-27T15:59:01,drift
+3708,151,347,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-25T06:29:18,2026-09-30T03:08:44,drift
+3709,210,683,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-25T09:25:07,2026-09-26T15:33:35,drift
+3710,777,2240,"Hello, I am a student interested in system design. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-25T12:28:36,2026-09-27T12:27:49,drift
+3711,574,645,"Hello, I am a student interested in apache spark. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-25T15:32:51,2026-09-26T19:36:59,drift
+3712,701,559,"Hello, I am a student interested in etl. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-25T18:13:39,2026-09-26T20:18:54,drift
+3713,96,1485,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-25T20:48:05,2026-09-27T21:16:54,drift
+3714,491,466,"Hello, I am a student interested in java. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-26T00:07:14,2026-09-28T03:30:47,drift
+3715,420,550,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-26T02:57:19,2026-09-30T16:52:42,drift
+3716,223,1816,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-26T05:57:45,2026-09-30T12:34:21,drift
+3717,772,828,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-26T09:11:23,2026-09-29T14:12:51,drift
+3718,386,1158,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-26T12:02:54,2026-09-30T08:50:52,drift
+3719,123,1524,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-26T14:59:31,2026-09-29T08:06:58,drift
+3720,461,866,"Hi, can we connect?",declined,2026-09-26T17:14:35,2026-09-28T16:40:47,drift
+3721,608,1389,"Hi, can we connect?",accepted,2026-09-26T20:47:44,2026-09-28T04:10:12,drift
+3722,479,653,"Hi, can we connect?",accepted,2026-09-26T23:22:07,2026-09-28T09:48:40,drift
+3723,471,1459,"Hi, can we connect?",declined,2026-09-27T02:13:51,2026-09-27T10:10:44,drift
+3724,72,1948,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-27T05:39:07,2026-10-01T23:48:41,drift
+3725,650,2229,"Hi, please accept my request.",declined,2026-09-27T08:00:16,2026-09-27T20:37:28,drift
+3726,253,922,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-27T10:49:22,2026-09-27T19:09:15,drift
+3727,8,191,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-27T14:08:35,2026-09-29T00:26:56,drift
+3728,694,1882,"Hi, please accept my request.",declined,2026-09-27T16:43:14,2026-09-30T00:20:44,drift
+3729,107,6,"Hello, I would like to connect with you.",accepted,2026-09-27T19:35:59,2026-09-29T11:47:29,drift
+3730,775,1598,"Hi, can we connect?",accepted,2026-09-27T22:35:08,2026-09-28T03:31:55,drift
+3731,62,1393,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-28T01:38:50,2026-10-01T19:15:28,drift
+3732,10,1807,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-28T04:31:58,2026-09-28T08:27:25,drift
+3733,518,1042,"Hi, please accept my request.",accepted,2026-09-28T08:03:21,2026-09-28T22:16:05,drift
+3734,530,1150,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-28T11:08:39,2026-09-28T15:41:29,drift
+3735,639,591,"Hello, I would like to connect with you.",declined,2026-09-28T13:21:14,2026-09-29T17:34:59,drift
+3736,299,1551,"Hello, I am a student interested in typescript. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-28T16:16:25,2026-09-29T20:44:47,drift
+3737,393,69,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-28T19:06:19,2026-09-29T12:24:10,drift
+3738,344,942,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-28T22:33:30,2026-09-29T01:48:35,drift
+3739,596,1324,"Hi, please accept my request.",declined,2026-09-29T00:56:05,2026-09-29T14:13:30,drift
+3740,732,2383,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-29T04:22:03,2026-09-29T14:27:05,drift
+3741,723,826,"Hi, can we connect?",declined,2026-09-29T06:48:41,2026-10-02T20:45:49,drift
+3742,396,1542,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-29T09:45:22,2026-09-30T14:42:05,drift
+3743,543,536,"Hi, can we connect?",declined,2026-09-29T13:02:04,2026-10-03T10:08:08,drift
+3744,781,2235,"Hello, I would like to connect with you.",declined,2026-09-29T16:03:32,2026-10-02T07:24:12,drift
+3745,715,1641,"Hi, can we connect?",declined,2026-09-29T19:07:36,2026-10-01T21:05:09,drift
+3746,449,2271,"Hi, please accept my request.",declined,2026-09-29T22:16:33,2026-10-03T23:07:37,drift
+3747,46,1929,"Hi, please accept my request.",declined,2026-09-30T01:04:55,2026-10-04T01:53:30,drift
+3748,495,650,"Hi, can we connect?",accepted,2026-09-30T03:29:59,2026-10-01T10:13:28,drift
+3749,176,2247,"Hello, I would like to connect with you.",accepted,2026-09-30T06:54:00,2026-09-30T15:24:21,drift
+3750,95,1972,"Hello, I am a student interested in rtos. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-30T09:14:46,2026-10-02T07:27:36,drift
+3751,285,1980,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-09-30T12:18:57,2026-10-02T00:36:21,drift
+3752,168,1226,"Hi, please accept my request.",accepted,2026-09-30T15:49:13,2026-09-30T17:50:23,drift
+3753,148,1304,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-30T18:32:34,2026-10-02T01:24:16,drift
+3754,520,228,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-09-30T21:03:44,2026-10-04T00:24:01,drift
+3755,59,1885,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-01T00:37:13,2026-10-03T23:04:38,drift
+3756,622,162,"Hi, can we connect?",declined,2026-10-01T03:25:18,2026-10-03T07:35:36,drift
+3757,421,2108,"Hi, please accept my request.",declined,2026-10-01T06:29:00,2026-10-02T09:15:59,drift
+3758,622,1873,"Hello, I am a student interested in ci/cd. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-01T08:49:20,2026-10-01T14:40:28,drift
+3759,59,1501,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-01T12:14:14,2026-10-05T07:47:09,drift
+3760,481,1703,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-01T14:47:16,2026-10-03T09:44:34,drift
+3761,634,2322,"Hello, I would like to connect with you.",declined,2026-10-01T17:55:48,2026-10-01T19:14:11,drift
+3762,390,559,"Hi, can we connect?",declined,2026-10-01T21:04:06,2026-10-02T04:27:09,drift
+3763,594,1113,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-01T23:11:17,2026-10-02T10:03:50,drift
+3764,267,1099,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-02T02:07:15,2026-10-04T07:13:24,drift
+3765,163,2366,"Hello, I would like to connect with you.",declined,2026-10-02T05:25:02,2026-10-06T20:58:06,drift
+3766,404,421,"Hi, can we connect?",declined,2026-10-02T08:10:21,2026-10-02T18:38:35,drift
+3767,300,1903,"Hi, please accept my request.",accepted,2026-10-02T11:34:28,2026-10-04T10:50:38,drift
+3768,625,575,"Hello, I would like to connect with you.",declined,2026-10-02T13:51:33,2026-10-03T10:10:20,drift
+3769,151,1278,"Hi, can we connect?",declined,2026-10-02T17:23:11,2026-10-05T10:07:58,drift
+3770,793,652,"Hi, can we connect?",declined,2026-10-02T20:18:22,2026-10-06T11:47:17,drift
+3771,119,895,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-02T22:49:06,2026-10-04T07:19:42,drift
+3772,569,1430,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-03T02:03:20,2026-10-03T23:51:11,drift
+3773,308,726,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-03T05:20:38,2026-10-03T21:47:11,drift
+3774,332,436,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-03T07:41:02,2026-10-05T04:35:52,drift
+3775,399,1880,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-03T10:40:11,2026-10-05T01:05:39,drift
+3776,16,101,"Hi, please accept my request.",declined,2026-10-03T13:14:48,2026-10-07T02:57:35,drift
+3777,719,385,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-03T16:18:39,2026-10-08T06:28:12,drift
+3778,774,730,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-03T19:52:46,2026-10-05T11:11:25,drift
+3779,539,699,"Hi, please accept my request.",declined,2026-10-03T22:55:57,2026-10-07T00:21:39,drift
+3780,636,1619,"Hi, please accept my request.",declined,2026-10-04T01:44:30,2026-10-06T03:18:22,drift
+3781,372,2012,"Hi, can we connect?",declined,2026-10-04T04:02:52,2026-10-07T06:41:16,drift
+3782,219,1974,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-04T07:07:40,2026-10-05T01:58:47,drift
+3783,793,145,"Hello, I am a student interested in solidworks. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-04T10:40:50,2026-10-05T18:58:25,drift
+3784,463,2109,"Hi, please accept my request.",declined,2026-10-04T13:25:00,2026-10-07T01:57:16,drift
+3785,749,883,"Hello, I would like to connect with you.",declined,2026-10-04T16:13:55,2026-10-08T01:06:43,drift
+3786,365,2103,"Hello, I would like to connect with you.",declined,2026-10-04T18:52:49,2026-10-08T23:12:24,drift
+3787,106,2376,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-04T21:51:29,2026-10-06T13:45:44,drift
+3788,287,93,"Hi, can we connect?",accepted,2026-10-05T00:31:56,2026-10-06T03:11:13,drift
+3789,421,268,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-05T04:14:54,2026-10-06T02:00:47,drift
+3790,578,1596,"Hello, I would like to connect with you.",declined,2026-10-05T06:18:46,2026-10-08T22:23:24,drift
+3791,422,737,"Hello, I am a student interested in cad. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-05T09:44:59,2026-10-06T00:23:46,drift
+3792,372,214,"Hi, can we connect?",accepted,2026-10-05T12:35:05,2026-10-06T06:38:08,drift
+3793,248,597,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-05T15:09:14,2026-10-06T10:49:17,drift
+3794,177,735,"Hi, please accept my request.",accepted,2026-10-05T17:58:09,2026-10-07T07:04:52,drift
+3795,429,1833,"Hi, please accept my request.",declined,2026-10-05T21:26:19,2026-10-09T04:35:45,drift
+3796,345,906,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-05T23:56:38,2026-10-10T13:27:04,drift
+3797,277,619,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-06T03:34:51,2026-10-06T05:53:06,drift
+3798,706,1269,"Hello, I am a student interested in terraform. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-06T06:21:31,2026-10-09T14:28:35,drift
+3799,724,935,"Hi, please accept my request.",accepted,2026-10-06T09:06:09,2026-10-07T18:41:41,drift
+3800,747,1631,"Hi, can we connect?",accepted,2026-10-06T12:02:55,2026-10-07T00:26:28,drift
+3801,508,530,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-06T15:14:47,2026-10-09T04:10:07,drift
+3802,30,1727,"Hello, I am a student interested in system design. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-06T17:52:11,2026-10-07T12:18:31,drift
+3803,742,1474,"Hi, can we connect?",declined,2026-10-06T20:28:58,2026-10-07T06:14:30,drift
+3804,323,2191,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-06T23:50:05,2026-10-08T03:37:59,drift
+3805,224,1428,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-07T02:55:51,2026-10-07T08:53:24,drift
+3806,675,1362,"Hi, please accept my request.",declined,2026-10-07T05:39:49,2026-10-11T16:02:58,drift
+3807,374,921,"Hi, can we connect?",declined,2026-10-07T08:31:03,2026-10-08T10:00:33,drift
+3808,248,1957,"Hi, please accept my request.",declined,2026-10-07T11:09:25,2026-10-08T19:14:33,drift
+3809,525,1416,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-07T14:05:43,2026-10-11T02:26:04,drift
+3810,260,1799,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-07T17:40:24,2026-10-09T11:06:44,drift
+3811,516,1882,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-07T20:31:11,2026-10-10T12:48:23,drift
+3812,230,786,"Hello, I would like to connect with you.",declined,2026-10-07T23:03:20,2026-10-08T19:16:35,drift
+3813,444,778,"Hi, please accept my request.",declined,2026-10-08T01:47:03,2026-10-09T05:31:02,drift
+3814,657,649,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-08T05:15:36,2026-10-12T03:50:08,drift
+3815,285,732,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-08T07:27:35,2026-10-09T19:17:11,drift
+3816,497,762,"Hello, I would like to connect with you.",declined,2026-10-08T10:49:42,2026-10-11T22:07:51,drift
+3817,365,1596,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-08T13:43:17,2026-10-09T17:20:18,drift
+3818,745,231,"Hi, please accept my request.",declined,2026-10-08T16:13:28,2026-10-12T08:01:02,drift
+3819,213,402,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-08T19:57:45,2026-10-09T05:48:08,drift
+3820,581,1997,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-08T22:27:59,2026-10-09T05:06:57,drift
+3821,383,250,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-09T01:10:08,2026-10-13T11:46:26,drift
+3822,509,1512,"Hi, can we connect?",accepted,2026-10-09T04:47:49,2026-10-10T19:10:41,drift
+3823,298,488,"Hello, I am a student interested in pcb design. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-09T07:07:30,2026-10-10T23:06:35,drift
+3824,146,1973,"Hi, can we connect?",declined,2026-10-09T10:03:55,2026-10-13T03:26:27,drift
+3825,584,2220,"Hi, can we connect?",declined,2026-10-09T12:53:13,2026-10-12T02:28:24,drift
+3826,70,829,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-09T16:32:51,2026-10-10T15:26:10,drift
+3827,504,2113,"Hello, I am a student interested in rag. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-09T18:55:53,2026-10-13T12:43:09,drift
+3828,573,495,"Hello, I am a student interested in rest apis. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-09T22:22:13,2026-10-10T16:42:52,drift
+3829,797,579,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-10T00:54:42,2026-10-11T22:26:25,drift
+3830,579,1392,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-10T03:54:00,2026-10-12T00:46:05,drift
+3831,68,259,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-10T06:50:07,2026-10-11T22:02:01,drift
+3832,457,1364,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-10T09:46:25,2026-10-12T18:10:56,drift
+3833,259,757,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-10T12:05:57,2026-10-14T10:23:37,drift
+3834,29,1784,"Hi, can we connect?",declined,2026-10-10T15:09:35,2026-10-14T09:17:57,drift
+3835,355,1821,"Hello, I would like to connect with you.",declined,2026-10-10T18:46:47,2026-10-11T14:14:54,drift
+3836,524,712,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-10T20:57:31,2026-10-12T09:42:27,drift
+3837,655,836,"Hello, I would like to connect with you.",declined,2026-10-11T00:42:57,2026-10-11T12:48:28,drift
+3838,381,733,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-11T03:24:25,2026-10-13T12:55:42,drift
+3839,697,1807,"Hi, please accept my request.",accepted,2026-10-11T05:59:46,2026-10-12T17:26:53,drift
+3840,34,2107,"Hi, please accept my request.",declined,2026-10-11T08:43:51,2026-10-13T20:09:26,drift
+3841,513,786,"Hello, I am a student interested in sql. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-11T12:25:28,2026-10-16T09:12:35,drift
+3842,781,2096,"Hi, please accept my request.",declined,2026-10-11T14:59:50,2026-10-15T11:02:48,drift
+3843,353,840,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-11T18:06:57,2026-10-16T09:29:36,drift
+3844,313,1331,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-11T20:37:41,2026-10-12T19:13:36,drift
+3845,59,907,"Hi, please accept my request.",declined,2026-10-12T00:07:20,2026-10-13T00:54:38,drift
+3846,652,996,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-12T03:02:40,2026-10-13T04:55:01,drift
+3847,617,400,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-12T05:05:28,2026-10-14T20:46:55,drift
+3848,229,786,"Hello, I am a student interested in sql. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-12T08:47:53,2026-10-12T13:36:58,drift
+3849,487,656,"Hi, can we connect?",declined,2026-10-12T11:41:35,2026-10-15T18:30:20,drift
+3850,135,273,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-12T14:37:40,2026-10-17T09:21:18,drift
+3851,485,1796,"Hello, I am a student interested in git. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-12T17:27:38,2026-10-16T11:20:37,drift
+3852,247,1973,"Hi, can we connect?",declined,2026-10-12T20:38:38,2026-10-16T14:31:41,drift
+3853,25,1019,"Hi, can we connect?",accepted,2026-10-12T23:17:15,2026-10-13T16:07:37,drift
+3854,584,2340,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-13T01:36:07,2026-10-16T03:22:55,drift
+3855,698,579,"Hi, please accept my request.",declined,2026-10-13T05:16:31,2026-10-14T08:47:56,drift
+3856,407,517,"Hi, can we connect?",accepted,2026-10-13T08:12:46,2026-10-14T15:56:10,drift
+3857,46,367,"Hi, please accept my request.",accepted,2026-10-13T10:50:35,2026-10-14T14:43:50,drift
+3858,415,359,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-13T14:05:41,2026-10-15T12:51:28,drift
+3859,218,408,"Hello, I would like to connect with you.",declined,2026-10-13T16:38:05,2026-10-16T15:19:14,drift
+3860,702,1923,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-13T20:01:26,2026-10-14T11:44:40,drift
+3861,297,2155,"Hi, please accept my request.",declined,2026-10-13T22:25:41,2026-10-17T03:26:36,drift
+3862,665,1650,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-14T01:35:21,2026-10-18T22:55:17,drift
+3863,495,1112,"Hello, I would like to connect with you.",declined,2026-10-14T04:03:19,2026-10-15T23:38:53,drift
+3864,278,361,"Hi, please accept my request.",accepted,2026-10-14T07:47:09,2026-10-14T12:18:52,drift
+3865,634,2299,"Hello, I would like to connect with you.",accepted,2026-10-14T10:31:01,2026-10-15T05:22:33,drift
+3866,640,1682,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-14T13:22:39,2026-10-15T07:11:50,drift
+3867,540,1853,"Hello, I am a student interested in sql. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-14T16:02:38,2026-10-16T02:04:35,drift
+3868,609,722,"Hi, please accept my request.",accepted,2026-10-14T18:35:09,2026-10-16T00:09:05,drift
+3869,654,1229,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-14T21:56:05,2026-10-16T00:00:05,drift
+3870,402,1583,"Hi, please accept my request.",declined,2026-10-15T01:07:00,2026-10-19T00:26:06,drift
+3871,9,1235,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-15T04:04:35,2026-10-18T00:37:57,drift
+3872,417,1531,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-15T06:23:25,2026-10-18T03:29:33,drift
+3873,404,1519,"Hello, I am a student interested in docker. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-15T10:10:43,2026-10-17T05:46:03,drift
+3874,273,1044,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-15T12:35:20,2026-10-16T11:46:19,drift
+3875,189,821,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-15T15:48:02,2026-10-16T16:22:58,drift
+3876,486,934,"Hi, please accept my request.",declined,2026-10-15T18:52:16,2026-10-17T09:24:54,drift
+3877,362,506,"Hi, please accept my request.",declined,2026-10-15T21:33:41,2026-10-17T05:28:32,drift
+3878,644,2266,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-16T00:05:42,2026-10-18T07:34:16,drift
+3879,415,310,"Hi, can we connect?",declined,2026-10-16T02:48:19,2026-10-16T10:27:26,drift
+3880,720,910,"Hi, please accept my request.",declined,2026-10-16T06:00:43,2026-10-20T17:50:10,drift
+3881,649,734,"Hello, I am a student interested in six sigma. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-16T09:30:44,2026-10-17T11:06:39,drift
+3882,552,370,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-16T11:59:17,2026-10-19T14:07:06,drift
+3883,615,389,"Hello, I would like to connect with you.",declined,2026-10-16T14:35:55,2026-10-20T08:25:09,drift
+3884,592,1679,"Hello, I am a student interested in sql. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-16T17:48:04,2026-10-18T00:48:22,drift
+3885,489,10,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-16T20:37:09,2026-10-17T20:12:42,drift
+3886,363,521,"Hello, I would like to connect with you.",accepted,2026-10-16T23:48:46,2026-10-17T19:20:39,drift
+3887,672,1787,"Hi, can we connect?",declined,2026-10-17T02:25:17,2026-10-21T05:19:12,drift
+3888,605,1830,"Hi, please accept my request.",declined,2026-10-17T05:21:19,2026-10-19T09:01:07,drift
+3889,743,1349,"Hi, please accept my request.",accepted,2026-10-17T09:02:49,2026-10-17T14:06:21,drift
+3890,747,2372,"Hello, I am a student interested in rag. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-17T11:56:00,2026-10-19T06:23:08,drift
+3891,101,1197,"Hello, I am a student interested in rest apis. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-17T13:56:07,2026-10-20T09:18:00,drift
+3892,181,1352,"Hi, can we connect?",declined,2026-10-17T16:53:30,2026-10-17T23:12:37,drift
+3893,432,2177,"Hi, can we connect?",declined,2026-10-17T20:30:45,2026-10-22T15:32:57,drift
+3894,100,2029,"Hi, can we connect?",accepted,2026-10-17T23:41:37,2026-10-19T14:26:53,drift
+3895,164,1916,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-18T02:00:06,2026-10-19T10:48:24,drift
+3896,209,1543,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-18T05:29:57,2026-10-19T17:57:09,drift
+3897,717,898,"Hello, I am a student interested in python. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-18T08:03:52,2026-10-19T13:32:55,drift
+3898,308,754,"Hi, can we connect?",declined,2026-10-18T10:55:02,2026-10-19T16:38:39,drift
+3899,54,1966,"Hi, please accept my request.",declined,2026-10-18T14:14:18,2026-10-23T09:43:25,drift
+3900,534,950,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-18T16:57:03,2026-10-20T18:41:05,drift
+3901,181,806,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-18T20:10:34,2026-10-22T16:01:36,drift
+3902,190,243,"Hi, please accept my request.",declined,2026-10-18T22:17:55,2026-10-20T15:08:43,drift
+3903,531,795,"Hello, I would like to connect with you.",accepted,2026-10-19T01:30:36,2026-10-20T00:54:40,drift
+3904,732,866,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-19T04:38:22,2026-10-19T16:00:03,drift
+3905,654,133,"Hi, can we connect?",declined,2026-10-19T07:29:36,2026-10-23T10:46:01,drift
+3906,795,385,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-19T10:04:14,2026-10-20T12:54:44,drift
+3907,374,195,"Hi, please accept my request.",declined,2026-10-19T13:35:00,2026-10-22T01:17:27,drift
+3908,625,974,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-19T15:58:49,2026-10-20T08:41:12,drift
+3909,475,720,"Hi, can we connect?",declined,2026-10-19T19:28:00,2026-10-21T09:54:09,drift
+3910,189,2383,"Hello, I would like to connect with you.",accepted,2026-10-19T21:40:47,2026-10-20T10:33:58,drift
+3911,184,2207,"Hello, I would like to connect with you.",declined,2026-10-20T01:28:40,2026-10-24T12:24:08,drift
+3912,376,1265,"Hi, please accept my request.",declined,2026-10-20T03:32:00,2026-10-24T20:24:13,drift
+3913,667,739,"Hello, I am a student interested in statistics. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-20T07:19:18,2026-10-20T13:29:30,drift
+3914,82,1933,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-20T10:04:08,2026-10-20T20:38:46,drift
+3915,147,1918,"Hi, can we connect?",declined,2026-10-20T12:59:34,2026-10-22T14:14:44,drift
+3916,682,1786,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-20T15:17:30,2026-10-21T23:42:51,drift
+3917,8,422,"Hi, please accept my request.",accepted,2026-10-20T18:49:28,2026-10-22T00:16:47,drift
+3918,521,1374,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-20T21:48:55,2026-10-23T12:17:02,drift
+3919,93,1478,"Hello, I would like to connect with you.",declined,2026-10-21T00:34:20,2026-10-23T20:26:44,drift
+3920,698,1419,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-21T03:21:55,2026-10-21T18:54:15,drift
+3921,777,2360,"Hi, please accept my request.",declined,2026-10-21T06:28:54,2026-10-26T03:16:27,drift
+3922,782,1051,"Hi, can we connect?",accepted,2026-10-21T09:10:13,2026-10-22T23:49:37,drift
+3923,37,1163,"Hello, I am a student interested in machine learning. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-21T12:15:28,2026-10-23T13:29:21,drift
+3924,497,442,"Hello, I am a student interested in statistics. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-21T14:37:39,2026-10-25T05:55:07,drift
+3925,796,691,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-21T17:33:06,2026-10-22T04:38:36,drift
+3926,300,1852,"Hello, I would like to connect with you.",declined,2026-10-21T20:55:01,2026-10-25T12:00:09,drift
+3927,191,1516,"Hi, please accept my request.",accepted,2026-10-22T00:19:03,2026-10-22T04:29:41,drift
+3928,374,1140,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-22T02:48:52,2026-10-23T05:18:56,drift
+3929,246,1928,"Hi, please accept my request.",declined,2026-10-22T05:57:44,2026-10-26T02:11:16,drift
+3930,715,70,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-22T08:58:39,2026-10-24T06:12:34,drift
+3931,173,1791,"Hello, I would like to connect with you.",declined,2026-10-22T11:51:16,2026-10-23T22:37:25,drift
+3932,50,2338,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-22T14:47:14,2026-10-23T07:26:39,drift
+3933,64,518,"Hello, I am a student interested in sql. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-22T17:43:47,2026-10-23T10:24:42,drift
+3934,230,1279,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-22T20:18:58,2026-10-24T19:57:42,drift
+3935,4,1236,"Hi, please accept my request.",declined,2026-10-22T23:29:43,2026-10-26T13:51:49,drift
+3936,429,2354,"Hi, please accept my request.",declined,2026-10-23T01:43:52,2026-10-24T11:25:27,drift
+3937,79,359,"Hello, I am a student interested in solidworks. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-23T05:13:30,2026-10-27T02:11:42,drift
+3938,602,2061,"Hi, can we connect?",declined,2026-10-23T08:07:13,2026-10-27T18:40:19,drift
+3939,37,1043,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-23T11:22:18,2026-10-27T21:09:37,drift
+3940,448,1835,"Hi, can we connect?",declined,2026-10-23T13:55:27,2026-10-24T06:16:11,drift
+3941,64,1180,"Hello, I am a student interested in aws. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-23T16:52:20,2026-10-25T22:18:56,drift
+3942,422,1047,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-23T19:21:51,2026-10-24T23:19:12,drift
+3943,117,917,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-23T23:00:07,2026-10-24T16:18:08,drift
+3944,720,430,"Hello, I am a student interested in solidworks. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-24T01:46:45,2026-10-27T18:48:38,drift
+3945,520,61,"Hi, please accept my request.",accepted,2026-10-24T04:49:20,2026-10-25T22:08:04,drift
+3946,338,378,"Hi, please accept my request.",accepted,2026-10-24T07:50:40,2026-10-25T02:18:57,drift
+3947,676,1756,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-24T10:52:15,2026-10-26T12:03:43,drift
+3948,462,1665,"Hi, can we connect?",accepted,2026-10-24T12:49:09,2026-10-24T14:26:29,drift
+3949,56,1965,"Hi, please accept my request.",declined,2026-10-24T16:15:43,2026-10-25T01:43:45,drift
+3950,582,967,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-24T18:45:34,2026-10-25T16:59:49,drift
+3951,779,722,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-24T22:19:44,2026-10-29T08:22:35,drift
+3952,608,112,"Hello, I am a student interested in docker. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",accepted,2026-10-25T00:33:40,2026-10-25T18:01:33,drift
+3953,485,790,"Hi, can we connect?",declined,2026-10-25T03:58:03,2026-10-28T18:38:05,drift
+3954,430,74,"Hello, I would like to connect with you.",declined,2026-10-25T06:28:02,2026-10-26T18:54:26,drift
+3955,230,2095,"Hello, I would like to connect with you.",declined,2026-10-25T10:07:17,2026-10-26T19:34:41,drift
+3956,92,1069,"Hi, please accept my request.",declined,2026-10-25T12:32:16,2026-10-25T15:21:52,drift
+3957,134,409,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-25T15:51:54,2026-10-27T01:21:23,drift
+3958,452,1341,"Hello, I am a student interested in aws. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-25T19:01:14,2026-10-25T21:33:37,drift
+3959,161,785,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",declined,2026-10-25T21:51:26,2026-10-29T11:48:26,drift
+3960,263,2032,"Hi, can we connect?",declined,2026-10-26T00:25:41,2026-10-26T16:55:49,drift
+3961,761,518,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",pending,2026-10-26T03:20:12,,drift
+3962,540,2126,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",pending,2026-10-26T06:24:03,,drift
+3963,246,1743,"Hello, I am a student interested in six sigma. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",pending,2026-10-26T09:07:27,,drift
+3964,124,572,"Hi, can we connect?",pending,2026-10-26T12:16:21,,drift
+3965,626,833,"Hi, please accept my request.",pending,2026-10-26T14:40:51,,drift
+3966,495,2217,"Hello, I would like to connect with you.",pending,2026-10-26T18:11:13,,drift
+3967,746,312,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",pending,2026-10-26T21:00:23,,drift
+3968,508,1099,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",pending,2026-10-27T00:00:24,,drift
+3969,204,1840,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",pending,2026-10-27T03:01:33,,drift
+3970,238,971,"Hi, please accept my request.",pending,2026-10-27T06:04:57,,drift
+3971,103,139,"Hi, can we connect?",pending,2026-10-27T09:08:17,,drift
+3972,637,654,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",pending,2026-10-27T11:38:46,,drift
+3973,328,1412,"Hi, can we connect?",pending,2026-10-27T14:35:52,,drift
+3974,532,1422,"Hi, can we connect?",pending,2026-10-27T17:02:20,,drift
+3975,486,1642,"Hi, please accept my request.",pending,2026-10-27T20:43:17,,drift
+3976,626,2384,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",pending,2026-10-27T23:45:57,,drift
+3977,438,1995,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",pending,2026-10-28T01:48:15,,drift
+3978,463,600,"Hello, I would like to connect with you.",pending,2026-10-28T04:46:04,,drift
+3979,738,1427,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",pending,2026-10-28T08:33:41,,drift
+3980,13,2327,"Hi, please accept my request.",pending,2026-10-28T10:41:29,,drift
+3981,716,893,"Hi, can we connect?",pending,2026-10-28T14:26:09,,drift
+3982,608,2368,"Hello, I would like to connect with you.",pending,2026-10-28T16:28:26,,drift
+3983,577,861,"Hi, please accept my request.",pending,2026-10-28T19:32:46,,drift
+3984,7,2114,"Hello, I would like to connect with you.",pending,2026-10-28T22:59:41,,drift
+3985,16,1489,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",pending,2026-10-29T01:34:02,,drift
+3986,320,1410,"Hi, please accept my request.",pending,2026-10-29T05:01:43,,drift
+3987,81,1474,"Hello, I would like to connect with you.",pending,2026-10-29T07:42:59,,drift
+3988,423,294,"Hi, can we connect?",pending,2026-10-29T10:22:49,,drift
+3989,185,260,"Hello, I would like to connect with you.",pending,2026-10-29T13:09:10,,drift
+3990,403,738,"Hi, please accept my request.",pending,2026-10-29T16:33:50,,drift
+3991,192,690,"Hello, I would like to connect with you.",pending,2026-10-29T18:47:15,,drift
+3992,284,2377,"Hi, please accept my request.",pending,2026-10-29T22:16:28,,drift
+3993,550,2312,"Hi, please accept my request.",pending,2026-10-30T01:28:05,,drift
+3994,456,2182,"Hello, I would like to connect with you.",pending,2026-10-30T04:00:56,,drift
+3995,144,1904,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",pending,2026-10-30T07:12:09,,drift
+3996,286,1161,"Hello, I would like to connect with you.",pending,2026-10-30T10:09:26,,drift
+3997,281,335,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",pending,2026-10-30T12:53:32,,drift
+3998,55,514,"Hello, I am a student interested in your field of work. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",pending,2026-10-30T15:52:25,,drift
+3999,232,1475,"Hello, I am a student interested in six sigma. I read your profile and would value your guidance on building the right skills and preparing for interviews in this area.",pending,2026-10-30T19:01:15,,drift
+4000,143,958,"Hi, please accept my request.",pending,2026-10-30T21:13:40,,drift

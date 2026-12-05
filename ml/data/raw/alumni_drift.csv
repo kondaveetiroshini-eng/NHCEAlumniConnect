@@ -1,0 +1,401 @@
+alumni_id,department,graduation_year,cgpa,internships,projects,certifications,skills,job_title,open_to_mentoring,forum_answers,batch
+2001,Computer Science and Engineering,2024,8.6,0,5,3,"python3, pytorch, mlops, docker, Rtos, RAG, Vector Databases, LLMs",AI Engineer,0,0,drift
+2002,Artificial Intelligence and Machine Learning,2024,7.8,1,1,4,"sql, Airflow, aws, terraform, microcontrollers, Langchain",Sr. Data Engineer,0,0,drift
+2003,Computer Science and Engineering,2024,7.5,1,3,3,"machine learning, DL, pytorch, mlops, Docker, langchain",Applied Scientist,0,2,drift
+2004,Information Science and Engineering,2025,7.7,1,1,0,"python, aws",Data Engineer,0,0,drift
+2005,Mechanical Engineering,2026,7.4,0,4,2,"Py, Machine Learning, Pandas, Sql, Data Visualization, Java, vector databases",Mechanical Engineer,0,3,drift
+2006,Information Science and Engineering,2026,6.4,0,1,2,"sql, Data Warehousing, aws",Big Data Engineer,0,2,drift
+2007,Electronics and Communication Engineering,2024,7.6,0,2,0,"Embedded C, microcontrollers, Iot, rtos, pcb design, Arduino, Jira",Firmware Engineer,0,0,drift
+2008,Artificial Intelligence and Machine Learning,2026,7.4,1,3,0,"statistics, Machine Learning, sql, data visualization",Analytics Consultant,0,3,drift
+2009,Electronics and Communication Engineering,2025,7.9,0,5,3,"Manual Testing, test automation, Jira, css",Automation Tester,0,0,drift
+2010,Computer Science and Engineering,2024,6.8,1,6,2,"Java, python3, sql, Spring Boot, Django, system design, Docker, Vector Databases, prompt engineering",SDE-1,0,7,drift
+2011,Artificial Intelligence and Machine Learning,2024,8.9,1,4,0,"JavaScript, html, typescript, ui design, git, Llm, Rag",AI Engineer,0,2,drift
+2012,Mechanical Engineering,2024,6.2,0,3,1,"Java, Python, Rest Apis, Spring Boot, Django, Git",Mechanical Engineer,0,3,drift
+2013,Electronics and Communication Engineering,2024,7.2,1,5,2,"embedded-c, rtos, pcb design, Arduino, typescript, Rag, vector databases, LLMs",Embedded Engineer,0,6,drift
+2014,Computer Science and Engineering,2026,7.6,1,4,2,"manual testing, selenium, Java, Api Testing, Jira, PySpark, Data Visualization, Vector Databases, Prompt Engineering",Automation Tester,0,3,drift
+2015,Artificial Intelligence and Machine Learning,2025,8.1,1,1,1,"selenium, java, Api Testing, Jira",Automation Tester,0,0,drift
+2016,Computer Science and Engineering,2024,7.3,0,4,3,"AWS, ci/cd, terraform, bash, airflow",DevOps Engineer,0,0,drift
+2017,Mechanical Engineering,2024,6.5,1,4,1,"cad, sql, jira",Design Engineer,0,1,drift
+2018,Information Science and Engineering,2026,7.0,0,5,0,"Selenium, jira, Embedded C",SDET,0,3,drift
+2019,Computer Science and Engineering,2025,8.0,1,4,4,"docker, kubernetes, CI/CD, bash",DevOps Engineer,1,1,drift
+2020,Computer Science and Engineering,2024,7.6,1,5,0,"Java, python, Sql, Spring Boot, Django, git, system design",SDE-2,0,3,drift
+2021,Information Science and Engineering,2025,7.9,1,6,2,"Linux, Kubernetes, Terraform, Bash, Apache Spark, Llm, prompt engineering",Platform Engineer,0,0,drift
+2022,Mechanical Engineering,2026,7.3,2,2,2,"Embedded C, Microcontrollers, Iot, Rtos, Pcb Design, ui design, Rag",IoT Developer,0,0,drift
+2023,Computer Science and Engineering,2025,7.5,2,3,3,"python, Pandas, sql, Data Visualization, Vector Databases, llm, Langchain",Data Analyst,0,4,drift
+2024,Information Science and Engineering,2026,7.1,2,3,3,"python, pandas, data visualization, Api Testing, Bash, rag, Langchain",Analytics Consultant,0,1,drift
+2025,Computer Science and Engineering,2026,6.3,0,3,2,"Java, Terraform, Bash",SDE-1,1,2,drift
+2026,Information Science and Engineering,2024,6.8,0,5,2,"java, django, Git, System Design, sql, Vector Databases, Langchain, Llm",Python Developer,0,1,drift
+2027,Computer Science and Engineering,2024,6.3,2,1,1,"java, Python, Spring Boot, Django, git, system design, Spark, Prompt Engineering, Rag",Software Engineer,0,0,drift
+2028,Artificial Intelligence and Machine Learning,2025,6.9,0,3,1,"Statistics, Machine Learning, Sql, Retrieval Augmented Generation",Data Scientist,0,2,drift
+2029,Information Science and Engineering,2026,6.9,0,3,2,"python, machine-learning, Deep Learning, Pytorch, Mlops, Pcb Design",Applied Scientist,0,0,drift
+2030,Computer Science and Engineering,2024,8.0,0,5,1,"javascript, Html, css, ui design, git, system design, React",Web Developer,0,5,drift
+2031,Electronics and Communication Engineering,2024,8.5,1,1,3,"Python, machine learning, Deep Learning, Pytorch, Mlops, Docker, Vector Databases",AI Engineer,0,3,drift
+2032,Electronics and Communication Engineering,2024,8.0,3,1,0,"Iot, Rtos, Pcb Design",IoT Developer,0,4,drift
+2033,Mechanical Engineering,2026,6.4,1,3,3,"Python, sql, rest api, System Design, pcb design",Backend Engineer,1,3,drift
+2034,Information Science and Engineering,2025,8.9,1,2,3,"k8s, aws, bash, Spring Boot, Ui Design, RAG, Vector Databases",React Developer,0,4,drift
+2035,Information Science and Engineering,2026,8.2,3,6,1,"python3, REST API, spring boot, django, Git, typescript",Python Developer,0,1,drift
+2036,Mechanical Engineering,2024,8.1,0,4,1,"python, Rest Apis, git, Cad, Rag, Prompt Engineering, langchain",SDE-1,0,0,drift
+2037,Artificial Intelligence and Machine Learning,2024,,2,2,0,"Python, Statistics, machine learning, ReactJS, Test Automation",Data Scientist,0,6,drift
+2038,Information Science and Engineering,2026,6.8,0,4,2,"statistics, machine learning, sql, Data Visualization, microcontrollers, React.js, rag",Data Analyst,0,4,drift
+2039,Mechanical Engineering,2026,5.7,3,4,0,"selenium, Test Automation, java, Api Testing",SDET,0,1,drift
+2040,Computer Science and Engineering,2025,7.6,1,4,4,"React.js, css, Typescript, Ui Design, Git, Embedded C",Web Developer,0,4,drift
+2041,Electronics and Communication Engineering,2025,6.1,1,6,0,"Docker, Terraform, Bash, pandas, Statistics, rag",Platform Engineer,0,5,drift
+2042,Electronics and Communication Engineering,2025,7.3,1,4,1,"linux, docker, CI-CD, terraform, Bash, Langchain, Prompt Engineering, RAG",DevOps Engineer,0,1,drift
+2043,Mechanical Engineering,2026,7.8,0,3,2,"Cad, solidworks, langchain",Product Design Engineer,0,0,drift
+2044,Artificial Intelligence and Machine Learning,2026,8.1,1,5,2,"Python, sql, airflow, Data Warehousing, AWS, apache spark, Llm, langchain, Prompt Engineering",Data Engineer,0,8,drift
+2045,Computer Science and Engineering,2026,7.7,1,6,3,"python, pandas, sql, Data Visualization, vector databases",Data Scientist,0,0,drift
+2046,Computer Science and Engineering,2025,8.8,0,4,2,"Java, Py, sql, Git, System Design, django, Embedded C",Java Developer,0,2,drift
+2047,Electronics and Communication Engineering,2026,7.7,1,1,2,"Manual Testing, Selenium, test automation, Api Testing, Jira, spring boot",Test Engineer,1,1,drift
+2048,Mechanical Engineering,2033,7.7,0,3,0,"ansys, Six Sigma, Pandas, PySpark",Mechanical Engineer,0,2,drift
+2049,Computer Science and Engineering,2025,7.0,2,3,1,"Linux, aws, Ci/Cd, terraform, bash, Prompt Engineering",Data Analyst,0,2,drift
+2050,Mechanical Engineering,2025,6.4,0,1,2,"Embedded C, Microcontrollers, Rtos, pcb design, arduino",Embedded Engineer,0,0,drift
+2051,Mechanical Engineering,2026,8.1,3,1,1,"solidworks, Manufacturing, api testing",Mechanical Engineer,0,8,drift
+2052,Information Science and Engineering,2024,8.1,3,4,0,"test automation, Api Testing, mlops, Vector Databases, Rag, Llm",Automation Tester,1,1,drift
+2053,Information Science and Engineering,2024,6.8,0,5,1,"Py, Statistics, pandas, Sql, data visualization",Analytics Consultant,0,3,drift
+2054,Mechanical Engineering,2026,,1,1,0,"Solidworks, six sigma, Llm, vector databases, Retrieval Augmented Generation",Product Design Engineer,0,1,drift
+2055,Artificial Intelligence and Machine Learning,2025,7.7,1,6,0,"Python, Statistics, machine-learning, pandas, Langchain",Data Analyst,1,8,drift
+2056,Computer Science and Engineering,2026,7.7,1,4,2,"python, deep learning, Pytorch, Docker, Spring Boot, vector databases, Llm",Applied Scientist,0,5,drift
+2057,Information Science and Engineering,2025,8.5,0,3,2,"python, Deep Learning, Pytorch, docker, Iot, Javascript",Applied Scientist,0,7,drift
+2058,Information Science and Engineering,2024,8.5,2,5,0,"Python, machine-learning, deep learning, pytorch, docker, Llm",Applied Scientist,0,2,drift
+2059,Artificial Intelligence and Machine Learning,2026,8.0,1,4,1,"Py, Statistics, Data Visualization, Cad, LLMs, langchain, Vector Databases",Data Analyst,0,7,drift
+2060,Information Science and Engineering,2025,6.9,2,1,4,"Sql, Spark, data warehousing, Mlops",Big Data Engineer,0,3,drift
+2061,Computer Science and Engineering,2026,5.7,0,2,0,"Java, rest apis, Django, Git, system design, langchain, Llm, Prompt Engineering",Backend Engineer,0,1,drift
+2062,Information Science and Engineering,2024,9.4,0,6,2,"python3, Sql, airflow, Etl, aws, Typescript, system design, Prompt Engineering, Rag",Data Analyst,0,1,drift
+2063,Computer Science and Engineering,2026,7.4,1,4,0,"python, machine learning, Data Visualization, pandas, selenium, LLMs, Langchain, Prompt Engineering",Analytics Consultant,0,4,drift
+2064,Computer Science and Engineering,2026,5.1,0,3,2,"java, Large Language Models",Automation Tester,0,1,drift
+2065,Computer Science and Engineering,2025,7.0,0,4,3,"sql, django, System Design, Pandas, Css, Llm, vector databases, Prompt Engineering",Backend Engineer,0,2,drift
+2066,Mechanical Engineering,2025,7.3,1,2,1,"Statistics, machine learning, sql, Pcb Design, Rtos, langchain, Vector Databases",Analytics Consultant,1,4,drift
+2067,Computer Science and Engineering,2026,7.1,0,6,0,"statistics, Pandas, sql, apache spark, Spring Boot",ML Engineer,0,2,drift
+2068,Electronics and Communication Engineering,2025,7.1,1,4,2,"Machine Learning, Deep Learning, Pytorch, api testing, html, prompt engineering, Large Language Models, RAG",AI Engineer,0,0,drift
+2069,Information Science and Engineering,2026,7.4,2,5,1,"sql, Spark, etl, Data Warehousing, Aws, Langchain, Llm, Vector Databases",Big Data Engineer,0,2,drift
+2070,Computer Science and Engineering,2026,8.0,0,3,1,"Sql, airflow, Etl, AWS, selenium, six sigma",Data Engineer,1,3,drift
+2071,Information Science and Engineering,2026,5.9,1,3,2,"Python, spring boot, git, Prompt Engineering",Java Developer,1,0,drift
+2072,Information Science and Engineering,2025,7.5,2,5,1,"microcontrollers, rtos, pcb design, Machine Learning, RAG, LLMs",Data Scientist,0,9,drift
+2073,Computer Science and Engineering,2025,8.1,1,3,4,"Aws, Six Sigma, data visualization",Sr. Data Engineer,1,4,drift
+2074,Artificial Intelligence and Machine Learning,2026,6.2,1,3,0,"Linux, Kubernetes, Ci/Cd, terraform, machine learning, llm, Prompt Engineering, Rag",Sr. Data Engineer,0,1,drift
+2075,Information Science and Engineering,2024,7.7,0,3,1,"Javascript, react, css, typescript, ui design, Git, bash",React Developer,0,0,drift
+2076,Computer Science and Engineering,2026,6.1,1,4,2,"javascript, css, typescript, Airflow, rest apis, prompt engineering, rag",Web Developer,1,3,drift
+2077,Mechanical Engineering,2025,7.8,2,3,0,"solidworks, Ansys, Etl, embedded c, Llm, Rag, vector databases",Product Design Engineer,1,6,drift
+2078,Information Science and Engineering,2026,7.1,1,6,0,"Python, Machine Learning, Deep Learning, pytorch, Mlops",ML Engineer,0,5,drift
+2079,Electronics and Communication Engineering,2026,8.6,0,5,4,"Pytorch, Mlops, bash, rtos",Machine Learning Engineer,0,0,drift
+2080,Information Science and Engineering,2024,6.9,1,4,3,"sql, spring boot, Django, Git, System Design, Vector Databases, rag",Java Developer,1,0,drift
+2081,Computer Science and Engineering,2026,6.6,1,1,1,"Python, Statistics, ML, pandas, Sql, data visualization, prompt engineering, Retrieval Augmented Generation, Llm",Data Analyst,0,1,drift
+2082,Mechanical Engineering,2026,7.3,0,4,0,"python, Machine Learning, Pandas, Data Visualization, Amazon Web Services, Kubernetes",Data Analyst,0,2,drift
+2083,Information Science and Engineering,2025,7.2,1,5,1,,Web Developer,0,0,drift
+2084,Electronics and Communication Engineering,2024,7.0,1,4,1,"embedded c, iot, etl",IoT Developer,0,0,drift
+2085,Mechanical Engineering,2025,,1,2,1,"Java, python, Sql, spring boot, git, system design, Rag, prompt engineering, LLMs",Java Developer,0,4,drift
+2086,Electronics and Communication Engineering,2026,6.7,0,4,0,"Embedded C, Iot, rtos, pcb design, Arduino",IoT Developer,0,4,drift
+2087,Electronics and Communication Engineering,2024,,0,4,1,"embedded c, Microcontrollers, iot, rtos, Pcb Design",Embedded Software Engineer,0,2,drift
+2088,Artificial Intelligence and Machine Learning,2024,6.7,3,4,0,"Linux, CI/CD, RAG, Prompt Engineering, llm",Site Reliability Engineer,0,2,drift
+2089,Mechanical Engineering,2024,8.1,0,6,0,"Python, Statistics, ML, Pandas, data visualization, Selenium, Vector Databases, Langchain, llm",Analytics Consultant,0,1,drift
+2090,Computer Science and Engineering,2026,7.3,1,5,0,"python, Deep Learning, pytorch, prompt engineering",AI Engineer,0,2,drift
+2091,Information Science and Engineering,2026,,1,4,0,"Data Visualization, Arduino, Statistics",Data Scientist,0,10,drift
+2092,Artificial Intelligence and Machine Learning,2025,7.3,0,5,2,"Python, deep learning, mlops, Docker, Typescript, Langchain, Llm, rag",ML Engineer,0,0,drift
+2093,Mechanical Engineering,2025,7.1,1,6,3,"embedded-c, Pcb Design, arduino, aws",Firmware Engineer,0,6,drift
+2094,Computer Science and Engineering,2025,7.0,1,4,1,"Sql, etl, data warehousing, Aws, data visualization, Kubernetes",Big Data Engineer,0,0,drift
+2095,Artificial Intelligence and Machine Learning,2026,8.2,0,2,3,"machine learning, Deep Learning, mlops, llm, vector databases, rag",Applied Scientist,0,2,drift
+2096,Artificial Intelligence and Machine Learning,2025,7.4,1,1,2,"PySpark, airflow, etl, Data Warehousing, Amazon Web Services, Cad, Linux, Vector Databases",ETL Developer,0,1,drift
+2097,Electronics and Communication Engineering,2024,7.4,1,2,1,"Microcontrollers, Iot, Rtos, System Design, Linux",Embedded Software Engineer,1,2,drift
+2098,Information Science and Engineering,2026,6.9,1,4,0,"Selenium, Test Automation, Java, Api Testing, etl, Terraform",SDET,0,6,drift
+2099,Electronics and Communication Engineering,2026,,2,3,3,"Py, machine learning, Pytorch, Deep Learning, typescript, Prompt Engineering, Rag",Machine Learning Engineer,0,5,drift
+2100,Artificial Intelligence and Machine Learning,2026,8.1,2,3,3,"solidworks, six sigma, Llm",AI Engineer,1,0,drift
+2101,Computer Science and Engineering,2026,,1,6,1,"Java, Py, rest api, Spring Boot, Git, System Design, data warehousing, prompt engineering, Rag, Vector Databases",Software Engineer,0,0,drift
+2102,Electronics and Communication Engineering,2026,7.4,1,2,0,"terraform, bash, jira, Test Automation",Site Reliability Engineer,0,0,drift
+2103,Computer Science and Engineering,2026,6.8,0,6,1,"Spring Boot, git, system design, Ci/Cd, Ui Design",Java Developer,0,1,drift
+2104,Mechanical Engineering,2025,6.6,0,3,0,"Python, Statistics, ML, pandas, Sql, React.js, Large Language Models, Rag, Vector Databases",Data Scientist,0,2,drift
+2105,Computer Science and Engineering,2025,6.8,1,4,4,"docker, ci/cd, terraform, Bash, Javascript, Etl",Platform Engineer,0,1,drift
+2106,Information Science and Engineering,2025,6.7,1,4,3,"Sql, Apache Spark, Data Warehousing, aws, Arduino",Sr. Data Engineer,1,1,drift
+2107,Artificial Intelligence and Machine Learning,2025,6.5,0,1,1,"python, pytorch, Docker, terraform, langchain, LLMs, Retrieval Augmented Generation",Applied Scientist,0,3,drift
+2108,Artificial Intelligence and Machine Learning,2026,6.3,1,6,4,"python, spring boot, django, Vector Databases",Java Developer,0,2,drift
+2109,Computer Science and Engineering,2024,7.2,1,1,1,"java, rest apis, spring boot, django, System Design, Rtos, langchain, Rag, LLMs",Python Developer,0,5,drift
+2110,Mechanical Engineering,2024,6.6,0,3,2,"Six Sigma, Solidworks",Design Engineer,1,0,drift
+2111,Computer Science and Engineering,2026,,0,2,3,"python, mlops, microcontrollers, Pcb Design",Applied Scientist,1,0,drift
+2112,Electronics and Communication Engineering,2024,6.5,3,5,2,"Selenium, Api Testing, Jira, microcontrollers, cad",QA Engineer,0,2,drift
+2113,Computer Science and Engineering,2024,6.5,0,4,0,"Java, python3, Sql, REST API, git, Vector Databases, LLMs, Retrieval Augmented Generation",Backend Engineer,0,1,drift
+2114,Electronics and Communication Engineering,2024,6.2,1,1,0,"Java, python, Sql, rest apis, spring boot, git",Backend Engineer,1,5,drift
+2115,Electronics and Communication Engineering,2026,7.1,2,3,0,"Python, Statistics, Pandas, data visualization",Data Analyst,0,3,drift
+2116,Computer Science and Engineering,2024,8.1,2,3,2,"linux, k8s, aws, terraform, Bash, Selenium, Sql, prompt engineering, Retrieval Augmented Generation, vector databases",Cloud Engineer,0,0,drift
+2117,Information Science and Engineering,2024,7.4,0,2,3,"Python, Machine Learning, Pytorch, docker, Prompt Engineering, Large Language Models",ML Engineer,0,5,drift
+2118,Computer Science and Engineering,2024,7.6,2,6,2,"python3, Pandas, Data Visualization, Docker, Langchain, Prompt Engineering",Analytics Consultant,1,1,drift
+2119,Computer Science and Engineering,2026,7.1,2,2,0,"sql, PySpark, airflow, Data Warehousing, Aws, Html, Api Testing",ETL Developer,0,4,drift
+2120,Information Science and Engineering,2026,7.1,1,4,1,"Cad, Ansys, Six Sigma",ETL Developer,0,0,drift
+2121,Information Science and Engineering,2024,7.1,0,2,1,"sql, spring boot, django, Git, System Design, Llm, Langchain",SDE-2,1,0,drift
+2122,Artificial Intelligence and Machine Learning,2024,5.6,0,5,1,"spring boot, Django, git, Vector Databases, langchain",Backend Engineer,0,1,drift
+2123,Computer Science and Engineering,2024,7.9,1,6,0,"Py, apache spark, Airflow, Data Warehousing, Kubernetes, solidworks",Sr. Data Engineer,0,0,drift
+2124,Mechanical Engineering,2025,8.3,1,5,1,"manual testing, test automation, api testing, Jira, Ansys",Big Data Engineer,0,0,drift
+2125,Computer Science and Engineering,2026,,1,5,2,"Py, Statistics, pandas",Analytics Consultant,0,1,drift
+2126,Artificial Intelligence and Machine Learning,2024,,1,3,1,"Python, machine learning, deep learning, Mlops, Six Sigma, system design, Langchain, Vector Databases",AI Engineer,0,0,drift
+2127,Artificial Intelligence and Machine Learning,2025,7.9,1,3,1,"Python, statistics, Machine Learning, sql",Data Scientist,0,3,drift
+2128,Computer Science and Engineering,2026,8.1,1,5,1,"Embedded C, Iot, Pcb Design, arduino, Statistics, Prompt Engineering, langchain",Python Developer,0,3,drift
+2129,Mechanical Engineering,2025,7.5,0,3,3,"Cad, solidworks, ansys, Llm, prompt engineering, Langchain",Product Design Engineer,0,7,drift
+2130,Electronics and Communication Engineering,2025,6.4,2,3,1,"iot, pcb design, Arduino, typescript, Java",IoT Developer,0,3,drift
+2131,Computer Science and Engineering,2025,7.3,0,1,0,"Py, Pytorch, docker, Vector Databases",Applied Scientist,0,4,drift
+2132,Electronics and Communication Engineering,2024,6.7,1,1,0,microcontrollers,Firmware Engineer,0,0,drift
+2133,Electronics and Communication Engineering,2024,7.5,0,5,0,"react, Typescript, Git, test automation",React Developer,1,1,drift
+2134,Artificial Intelligence and Machine Learning,2024,8.4,0,5,0,"Python, Large Language Models",ML Engineer,0,2,drift
+2135,Computer Science and Engineering,2025,7.0,1,2,2,"python, Machine Learning, pytorch, mlops, Docker, prompt engineering, Large Language Models",AI Engineer,0,0,drift
+2136,Computer Science and Engineering,2025,8.2,1,2,4,"rest apis, Git, System Design, Statistics, Sql",Python Developer,0,7,drift
+2137,Artificial Intelligence and Machine Learning,2025,7.8,3,5,1,"Python, Sql, PySpark, Etl, Data Warehousing, Aws",Data Engineer,0,2,drift
+2138,Mechanical Engineering,2026,6.4,2,5,1,"Cad, Manufacturing, Ansys, deep learning, pcb design",Product Design Engineer,1,1,drift
+2139,Computer Science and Engineering,2025,7.3,1,6,4,"Java, rest apis, Spring Boot, System Design, vector databases",SDE-2,1,2,drift
+2140,Computer Science and Engineering,2024,8.2,2,6,2,"Python, machine learning, deep learning, Pytorch, Docker, Prompt Engineering, vector databases",Machine Learning Engineer,0,0,drift
+2141,Computer Science and Engineering,2024,8.5,3,1,2,"manual testing, Selenium, java, Api Testing, JavaScript, Langchain, prompt engineering, Vector Databases",SDET,0,5,drift
+2142,Computer Science and Engineering,2025,9.0,0,4,1,"ML, Deep Learning, mlops, docker, React, vector databases",AI Engineer,0,5,drift
+2143,Mechanical Engineering,2024,8.1,1,3,1,"pandas, sql, html, Llm, langchain, vector databases",Analytics Consultant,0,5,drift
+2144,Electronics and Communication Engineering,2026,8.0,2,4,0,"Embedded C, Microcontrollers, iot, Rtos, linux",Embedded Software Engineer,0,1,drift
+2145,Computer Science and Engineering,2025,7.1,1,1,2,"manual testing, selenium, Test Automation, Html",UI Developer,0,4,drift
+2146,Information Science and Engineering,2024,9.0,2,6,1,"Manual Testing, Java, Api Testing, machine learning",SDET,0,2,drift
+2147,Information Science and Engineering,2024,7.6,0,2,1,"JS, html, Css, typescript, manufacturing",Frontend Engineer,0,4,drift
+2148,Mechanical Engineering,2024,,3,4,0,"Cad, Solidworks, ansys, Six Sigma, Html, langchain",Design Engineer,0,3,drift
+2149,Artificial Intelligence and Machine Learning,2025,6.2,2,3,4,"python, machine learning, deep learning, Pytorch, docker, Typescript, Bash, Vector Databases",AI Engineer,1,4,drift
+2150,Information Science and Engineering,2025,6.4,2,2,1,"docker, aws, Bash",Site Reliability Engineer,0,0,drift
+2151,Artificial Intelligence and Machine Learning,2024,,0,4,0,"Py, DL, mlops, docker",Machine Learning Engineer,0,0,drift
+2152,Computer Science and Engineering,2024,7.2,2,1,1,"manual testing, Selenium, Java, api testing, Vector Databases, Llm, prompt engineering",Frontend Engineer,0,1,drift
+2153,Artificial Intelligence and Machine Learning,2026,8.1,2,2,1,"python, sql, apache spark, airflow, Etl, Amazon Web Services, Machine Learning, Vector Databases, langchain, Llm",ETL Developer,1,0,drift
+2154,Information Science and Engineering,2024,6.9,1,3,2,"Statistics, machine learning, data visualization",Analytics Consultant,0,19,drift
+2155,Mechanical Engineering,2026,7.8,0,6,2,"Manufacturing, Six Sigma, Iot, Prompt Engineering",Data Analyst,0,4,drift
+2156,Computer Science and Engineering,2026,7.2,3,2,3,"Java, spring boot, git, system design",Java Developer,0,0,drift
+2157,Electronics and Communication Engineering,2026,6.8,0,4,1,"ReactJS, Html, Css, Git, Iot, Retrieval Augmented Generation, langchain, prompt engineering",Frontend Engineer,0,0,drift
+2158,Electronics and Communication Engineering,2024,7.3,1,6,0,"Microcontrollers, iot, rtos, bash",Embedded Software Engineer,1,0,drift
+2159,Artificial Intelligence and Machine Learning,2025,8.4,3,3,2,"python, statistics, machine learning, Pandas, Aws, terraform",Data Scientist,0,2,drift
+2160,Computer Science and Engineering,2026,7.5,3,1,1,"Machine Learning, deep learning, Docker, Large Language Models, Langchain",AI Engineer,0,0,drift
+2161,Electronics and Communication Engineering,2024,6.8,0,5,1,"Pcb Design, arduino",Firmware Engineer,0,0,drift
+2162,Information Science and Engineering,2030,,1,2,0,"manual testing, Selenium, test automation, Java, api testing",Automation Tester,0,1,drift
+2163,Electronics and Communication Engineering,2025,8.4,0,1,1,"ReactJS, Css, Ui Design, Git, sql",React Developer,0,3,drift
+2164,Computer Science and Engineering,2025,8.1,2,2,3,"rest apis, git, system design, manual testing",Backend Engineer,1,2,drift
+2165,Computer Science and Engineering,2026,7.4,0,5,2,"python, machine learning, sql, data visualization, prompt engineering, Retrieval Augmented Generation, Langchain",Data Analyst,0,2,drift
+2166,Information Science and Engineering,2024,,3,2,3,"Java, Python, Sql, git, vector databases",Python Developer,0,5,drift
+2167,Computer Science and Engineering,2025,,0,6,4,"React, Html, ui design, Git, six sigma, Rag, Langchain",Web Developer,0,2,drift
+2168,Artificial Intelligence and Machine Learning,2024,7.2,0,3,0,"linux, docker, Kubernetes, Ci/Cd, Terraform, Bash, Six Sigma, Iot, Vector Databases, prompt engineering",Data Analyst,0,1,drift
+2169,Electronics and Communication Engineering,2024,6.0,1,5,3,"embedded c, Microcontrollers, Iot, pcb design, Arduino, javascript",IoT Developer,0,2,drift
+2170,Mechanical Engineering,2034,6.9,1,4,1,"cad, Solidworks, Manufacturing",CAD Engineer,0,1,drift
+2171,Artificial Intelligence and Machine Learning,2024,5.3,3,5,0,"Statistics, Pandas, vector databases, Rag",Data Scientist,0,5,drift
+2172,Computer Science and Engineering,2024,6.0,1,2,1,"statistics, machine-learning, Pandas, terraform",Analytics Consultant,0,1,drift
+2173,Computer Science and Engineering,2025,7.3,1,2,1,"java, Spring Boot, django",Backend Engineer,0,6,drift
+2174,Information Science and Engineering,2026,7.8,1,1,0,"python3, statistics, pandas, sql, api testing, Test Automation, Vector Databases",Data Scientist,0,4,drift
+2175,Mechanical Engineering,2024,7.7,1,6,1,"Microcontrollers, Iot, api testing, JS",Embedded Software Engineer,0,1,drift
+2176,Computer Science and Engineering,2025,7.4,0,3,0,"java, Py, Rest Apis, Git, system design, vector databases, Rag",Java Developer,0,0,drift
+2177,Computer Science and Engineering,2025,7.6,2,4,1,"Apache Spark, data warehousing, Django, cad",Sr. Data Engineer,0,3,drift
+2178,Electronics and Communication Engineering,2026,7.0,1,1,1,"manual testing, Test Automation, Api Testing, jira, DL, Git",QA Engineer,0,3,drift
+2179,Artificial Intelligence and Machine Learning,2026,7.9,3,2,0,"machine learning, deep learning, pytorch, docker, Manufacturing, iot",ML Engineer,0,1,drift
+2180,Computer Science and Engineering,2026,7.6,3,5,0,"python, statistics, ML, pandas, Retrieval Augmented Generation, llm, Prompt Engineering",Analytics Consultant,1,3,drift
+2181,Artificial Intelligence and Machine Learning,2025,7.2,3,5,2,"python3, machine-learning, pytorch, css, manual testing, prompt engineering",Applied Scientist,0,2,drift
+2182,Computer Science and Engineering,2025,,1,1,3,"Java, Python, Sql, rest apis, system design, Rag, vector databases",SDE-2,0,0,drift
+2183,Computer Science and Engineering,2025,8.7,1,2,0,"statistics, Machine Learning, pandas, Sql, Vector Databases, Langchain, Rag",Data Analyst,0,2,drift
+2184,Computer Science and Engineering,2025,7.1,0,4,2,"python, statistics, pandas, Sql, data warehousing",Data Scientist,1,0,drift
+2185,Electronics and Communication Engineering,2026,7.5,3,1,0,"Statistics, machine learning, Pandas, sql, Data Warehousing, arduino, rag",Data Scientist,0,0,drift
+2186,Computer Science and Engineering,2025,7.8,0,3,2,"python3, DL, Pytorch, mlops, docker, system design, prompt engineering",Applied Scientist,1,1,drift
+2187,Computer Science and Engineering,2025,7.8,1,5,2,"Javascript, React, typescript, Ui Design, git, Css",Web Developer,0,4,drift
+2188,Computer Science and Engineering,2024,9.3,0,5,4,"Statistics, machine learning, Sql, Data Visualization, Git, etl, llm, rag, prompt engineering",Analytics Consultant,0,0,drift
+2189,Artificial Intelligence and Machine Learning,2026,6.5,2,6,4,"Python, ML, Sql, data visualization",Analytics Consultant,1,1,drift
+2190,Mechanical Engineering,2026,7.4,3,1,1,jira,SDET,0,5,drift
+2191,Electronics and Communication Engineering,2026,8.2,1,1,1,"Python, ML, Pandas, Data Visualization, pytorch, deep learning, langchain, vector databases, llm",Data Analyst,0,1,drift
+2192,Electronics and Communication Engineering,2026,7.3,0,6,2,"Sql, Airflow, etl, data warehousing",Sr. Data Engineer,0,6,drift
+2193,Computer Science and Engineering,2026,8.7,1,1,3,,Web Developer,0,9,drift
+2194,Computer Science and Engineering,2025,8.3,0,2,4,"Machine Learning, pytorch, Mlops, git, Langchain, vector databases",Machine Learning Engineer,0,2,drift
+2195,Artificial Intelligence and Machine Learning,2024,8.4,2,6,0,"Python, Statistics, Machine Learning, pandas, sql, Css, django, Prompt Engineering",Data Scientist,0,2,drift
+2196,Information Science and Engineering,2026,7.2,2,1,3,"java, Python, sql, rest apis, Rag",Java Developer,0,1,drift
+2197,Computer Science and Engineering,2024,7.0,0,5,3,"Docker, k8s, cicd, bash, Microcontrollers",Site Reliability Engineer,0,2,drift
+2198,Artificial Intelligence and Machine Learning,2024,8.3,0,5,0,"Py, machine learning, pytorch, mlops, docker",Applied Scientist,0,0,drift
+2199,Electronics and Communication Engineering,2024,8.4,0,5,0,"Embedded C, Iot, pcb design, arduino, CI-CD",Embedded Engineer,1,2,drift
+2200,Computer Science and Engineering,2026,8.5,0,5,1,"java, Python, Sql, django, Statistics, Langchain",Python Developer,0,1,drift
+2201,Computer Science and Engineering,2025,6.4,0,2,0,"Manual Testing, test automation, Etl",Automation Tester,0,0,drift
+2202,Artificial Intelligence and Machine Learning,2024,8.2,0,4,1,"Python, statistics, Pandas, Sql, iot, Linux, Retrieval Augmented Generation, Vector Databases",Analytics Consultant,0,0,drift
+2203,Computer Science and Engineering,2024,7.2,3,1,0,"manual testing, test automation, api testing, Pandas, system design",DevOps Engineer,0,0,drift
+2204,Electronics and Communication Engineering,2026,8.0,1,5,0,"embedded c, Rtos, Pcb Design, System Design, prompt engineering, rag, llm",Embedded Software Engineer,0,2,drift
+2205,Artificial Intelligence and Machine Learning,2025,8.3,1,2,0,"Py, machine learning, deep learning, mlops, Docker, Langchain, Llm",ML Engineer,0,0,drift
+2206,Computer Science and Engineering,2024,7.0,0,3,0,"Python, Deep Learning, Pytorch, Mlops, docker, rag, prompt engineering",Machine Learning Engineer,0,1,drift
+2207,Mechanical Engineering,2024,7.1,2,2,1,"Cad, manufacturing, Six Sigma, typescript",CAD Engineer,1,1,drift
+2208,Computer Science and Engineering,2024,8.3,1,2,0,"Linux, docker, Javascript, Airflow, Langchain, Vector Databases",Cloud Engineer,0,4,drift
+2209,Information Science and Engineering,2025,7.2,1,2,1,"Css, typescript, ui design",React Developer,0,2,drift
+2210,Information Science and Engineering,2026,8.8,0,3,1,"Test Automation, java, Api Testing, jira, Statistics, spring boot, LLMs, vector databases",QA Engineer,0,5,drift
+2211,Mechanical Engineering,2026,7.7,0,1,2,"Manual Testing, Selenium, Test Automation, jira",Test Engineer,0,3,drift
+2212,Computer Science and Engineering,2026,8.2,0,5,0,"linux, docker, kubernetes, AWS, terraform, api testing",Site Reliability Engineer,0,3,drift
+2213,Computer Science and Engineering,2024,7.5,0,1,1,"Java, Python, sql, Rest Apis, Django, Git, System Design, llm, Vector Databases",Backend Engineer,0,2,drift
+2214,Electronics and Communication Engineering,2025,,0,5,0,"machine learning, Pytorch, Mlops, docker, prompt engineering, Langchain, Vector Databases",AI Engineer,0,5,drift
+2215,Mechanical Engineering,2025,6.6,0,6,0,"Java, python3, Sql, REST API, spring boot, Git, embedded c, pcb design",Java Developer,1,2,drift
+2216,Computer Science and Engineering,2024,5.7,0,6,1,"java, rest apis, Spring Boot, system design, arduino, Vector Databases, Langchain, prompt engineering",SDE-2,0,0,drift
+2217,Information Science and Engineering,2025,7.2,1,5,0,"Javascript, react, Html, css, Ui Design",React Developer,1,2,drift
+2218,Electronics and Communication Engineering,2024,8.2,2,2,1,"Javascript, html, css, typescript, git, jira, Llm, RAG",React Developer,1,1,drift
+2219,Mechanical Engineering,2026,7.6,1,4,2,"Statistics, machine learning, sql",Analytics Consultant,1,3,drift
+2220,Computer Science and Engineering,2025,7.1,0,3,1,"Sql, Apache Spark, Etl, data warehousing, aws, Html",Sr. Data Engineer,0,1,drift
+2221,Electronics and Communication Engineering,2026,6.9,1,3,2,"Statistics, pandas, sql, selenium, Css, Rag, Vector Databases, Prompt Engineering",Data Analyst,0,2,drift
+2222,Electronics and Communication Engineering,2025,6.8,2,3,0,"selenium, Test Automation, Java, api testing, jira",QA Engineer,0,0,drift
+2223,Information Science and Engineering,2026,7.8,0,6,2,"docker, k8s, Ci/Cd",Platform Engineer,1,7,drift
+2224,Information Science and Engineering,2024,6.6,1,3,4,"python3, Apache Spark, airflow, Data Warehousing",Sr. Data Engineer,0,1,drift
+2225,Information Science and Engineering,2026,7.7,0,6,1,"Java, Sql, rest apis, Django, Git, system design, prompt engineering, Large Language Models",SDE-1,0,1,drift
+2226,Computer Science and Engineering,2026,7.2,2,1,1,"docker, Bash, Jira, Django",Platform Engineer,0,0,drift
+2227,Mechanical Engineering,2025,7.3,1,4,0,"Ansys, Six Sigma, Deep Learning",Mechanical Engineer,1,0,drift
+2228,Computer Science and Engineering,2024,7.4,0,3,0,"Java, python, rest api, Spring Boot",SDE-1,0,0,drift
+2229,Information Science and Engineering,2024,8.2,2,5,1,"python, Sql, Django, data visualization, terraform",Software Engineer,0,0,drift
+2230,Electronics and Communication Engineering,2024,6.3,0,5,1,"sql, airflow",Frontend Engineer,0,1,drift
+2231,Computer Science and Engineering,2025,8.0,1,4,4,"python3, statistics, Machine Learning, pandas, data visualization, embedded c, solidworks, prompt engineering",Data Analyst,0,0,drift
+2232,Artificial Intelligence and Machine Learning,2026,7.4,1,5,4,"python, Machine Learning, Deep Learning, mlops, Docker, Llm",Machine Learning Engineer,1,0,drift
+2233,Artificial Intelligence and Machine Learning,2025,6.4,0,5,3,"Python, deep learning, pytorch, Mlops, docker",Machine Learning Engineer,0,3,drift
+2234,Electronics and Communication Engineering,2025,7.2,2,3,1,"Docker, Kubernetes, AWS, Ci/Cd, Terraform, Bash, Pandas",DevOps Engineer,1,8,drift
+2235,Artificial Intelligence and Machine Learning,2025,7.1,1,2,4,"sql, apache spark, etl, Data Warehousing, AWS, Manual Testing",Big Data Engineer,0,5,drift
+2236,Computer Science and Engineering,2026,7.2,0,3,1,"Java, REST, Git, system design, Airflow, Solidworks, RAG",Backend Engineer,0,12,drift
+2237,Computer Science and Engineering,2024,6.6,1,4,0,"python3, Etl, Data Warehousing, AWS, Pandas",ETL Developer,0,0,drift
+2238,Electronics and Communication Engineering,2024,8.5,0,3,1,"Javascript, html, typescript, ui design, Git, llm, Prompt Engineering",React Developer,0,4,drift
+2239,Electronics and Communication Engineering,2024,9.0,0,2,2,"DL, Pytorch, Mlops, Kubernetes, Prompt Engineering",AI Engineer,0,5,drift
+2240,Mechanical Engineering,2025,7.8,2,3,0,"statistics, machine learning, Pandas, data visualization, system design, prompt engineering, llm, rag",Data Scientist,1,7,drift
+2241,Information Science and Engineering,2025,9.5,3,3,3,"Python, Statistics, rag",Data Analyst,0,1,drift
+2242,Information Science and Engineering,2026,6.1,1,3,1,"Python, statistics, machine-learning, data visualization, jira",Analytics Consultant,0,2,drift
+2243,Information Science and Engineering,2024,8.0,3,2,0,"python3, Django, Git, System Design, Langchain",SDE-2,0,3,drift
+2244,Artificial Intelligence and Machine Learning,2025,7.8,0,4,0,"k8s, Amazon Web Services, Ci/Cd, Terraform, Rtos, prompt engineering, Vector Databases",Site Reliability Engineer,0,3,drift
+2245,Electronics and Communication Engineering,2025,8.4,2,3,0,"statistics, Machine Learning, pandas, Data Visualization",Data Scientist,0,1,drift
+2246,Mechanical Engineering,2025,5.2,1,2,1,"cad, Solidworks, manufacturing, Ansys, Six Sigma",Design Engineer,0,2,drift
+2247,Electronics and Communication Engineering,2024,7.1,1,5,3,"Manual Testing, selenium, java, Api Testing, jira, Pytorch, prompt engineering",SDET,0,3,drift
+2248,Information Science and Engineering,2025,7.7,0,3,1,"React.js, html, Typescript, Ui Design, git, Css, Python, Langchain",React Developer,0,1,drift
+2249,Information Science and Engineering,2026,6.2,1,1,0,"selenium, Test Automation, java, Api Testing, Jira",QA Engineer,0,0,drift
+2250,Computer Science and Engineering,2025,7.9,0,3,0,"Python, statistics, Machine Learning, pandas, Data Visualization, ansys, Manual Testing, Vector Databases",Data Scientist,1,0,drift
+2251,Mechanical Engineering,2026,7.4,0,2,3,"Python, Machine Learning, pandas, data visualization, Java, Retrieval Augmented Generation, vector databases",Analytics Consultant,0,2,drift
+2252,Electronics and Communication Engineering,2024,,0,3,1,"python3, Spark, Airflow, Etl, Data Warehousing, Amazon Web Services, Cad, vector databases, Retrieval Augmented Generation, prompt engineering",Big Data Engineer,0,10,drift
+2253,Mechanical Engineering,2026,8.6,1,2,0,"Python, machine-learning, pandas, Sql, Data Visualization, iot, langchain, Prompt Engineering",Data Analyst,0,1,drift
+2254,Information Science and Engineering,2026,5.4,0,4,1,"javascript, React.js, css, typescript, Git, Ui Design, langchain, Prompt Engineering",UI Developer,0,0,drift
+2255,Computer Science and Engineering,2026,7.3,1,2,0,"apache spark, etl, data warehousing, aws, Statistics, Ci/Cd",Data Engineer,0,1,drift
+2256,Mechanical Engineering,2025,6.8,0,2,2,"Solidworks, ansys, Six Sigma, Pytorch, Machine Learning",Mechanical Engineer,0,5,drift
+2257,Computer Science and Engineering,2024,6.4,1,1,0,"Statistics, Machine Learning, pandas, Sql, Data Visualization, Embedded C, Microcontrollers, Llm",Analytics Consultant,0,6,drift
+2258,Computer Science and Engineering,2025,9.1,0,6,3,"statistics, Pandas, sql, Data Visualization, Microcontrollers, Arduino",Data Scientist,1,0,drift
+2259,Information Science and Engineering,2025,7.3,1,5,0,"machine learning, Pytorch, Docker, ui design",Applied Scientist,0,3,drift
+2260,Electronics and Communication Engineering,2024,9.4,0,1,0,"ML, Deep Learning, pytorch, mlops, Docker, Rag, Llm",AI Engineer,0,3,drift
+2261,Computer Science and Engineering,2025,8.1,0,4,1,"Python, Deep Learning, Pytorch, Docker, pandas, api testing, Vector Databases, Rag",Machine Learning Engineer,1,3,drift
+2262,Artificial Intelligence and Machine Learning,2024,7.2,0,3,1,"deep learning, Mlops, docker, Html, Aws, prompt engineering",Data Analyst,0,1,drift
+2263,Mechanical Engineering,2025,7.3,1,6,0,"Solidworks, six sigma, Rtos, Apache Spark, Large Language Models, Vector Databases, rag",Mechanical Engineer,1,3,drift
+2264,Artificial Intelligence and Machine Learning,2024,7.2,0,4,4,"python, Deep Learning, Pytorch, Mlops, Iot, prompt engineering, Vector Databases",Applied Scientist,1,1,drift
+2265,Mechanical Engineering,2024,7.2,2,5,0,"solidworks, Manufacturing, Ansys, Spark, vector databases",Mechanical Engineer,0,0,drift
+2266,Mechanical Engineering,2025,6.7,1,3,1,"cad, Manufacturing, six sigma, CI/CD, iot",CAD Engineer,0,2,drift
+2267,Computer Science and Engineering,2025,7.4,0,3,3,"html, css, git, Data Visualization",React Developer,0,3,drift
+2268,Computer Science and Engineering,2025,,0,5,0,"statistics, Sql, Data Visualization, Pytorch, Aws",Analytics Consultant,1,2,drift
+2269,Information Science and Engineering,2026,7.4,0,6,0,"java, python, sql, rest apis, Git, Django, Prompt Engineering",SDE-2,0,0,drift
+2270,Mechanical Engineering,2024,8.6,0,4,3,"Manual Testing, selenium, test automation, Java, api testing, Jira, six sigma, data visualization, LLMs",SDET,0,4,drift
+2271,Information Science and Engineering,2024,7.9,1,1,1,"Sql, REST, django, Git, System Design, Mlops, CI/CD, Prompt Engineering, langchain, Rag",Python Developer,0,4,drift
+2272,Information Science and Engineering,2025,6.4,0,6,0,"Manual Testing, selenium, test automation, api testing, jira, prompt engineering, Vector Databases, RAG",Automation Tester,0,0,drift
+2273,Information Science and Engineering,2026,8.1,2,4,1,"test automation, java, Jira, pytorch, Llm",QA Engineer,0,2,drift
+2274,Artificial Intelligence and Machine Learning,2025,7.9,1,3,2,"pandas, Data Visualization, Html, rtos, langchain, rag, Vector Databases",Analytics Consultant,1,2,drift
+2275,Artificial Intelligence and Machine Learning,2025,7.2,0,1,0,"python, ML, pytorch, Mlops, Large Language Models, Langchain",Applied Scientist,0,0,drift
+2276,Computer Science and Engineering,2024,7.2,1,3,2,"python, Machine Learning, Deep Learning, pytorch, mlops, cicd, arduino",Applied Scientist,0,0,drift
+2277,Mechanical Engineering,2031,7.8,0,3,0,"statistics, Machine Learning, Pandas, sql, Data Visualization, test automation, Cad, Prompt Engineering",Data Scientist,1,2,drift
+2278,Artificial Intelligence and Machine Learning,2026,7.4,3,6,3,"python, sql, data visualization, Large Language Models, Vector Databases, RAG",Data Analyst,0,5,drift
+2279,Computer Science and Engineering,2026,6.2,0,1,0,"sql, rest api, django, linux, jira, RAG, Prompt Engineering, Vector Databases",SDE-2,1,1,drift
+2280,Artificial Intelligence and Machine Learning,2024,9.7,1,2,2,"Apache Spark, Data Warehousing, aws",Machine Learning Engineer,0,8,drift
+2281,Artificial Intelligence and Machine Learning,2024,8.3,1,6,1,"machine learning, Deep Learning, Pytorch, Mlops, docker, aws",ML Engineer,0,1,drift
+2282,Electronics and Communication Engineering,2024,8.7,1,1,0,"Python, Spark, Airflow, etl, AWS, JavaScript, solidworks, Langchain",ETL Developer,0,0,drift
+2283,Computer Science and Engineering,2026,,2,4,2,"linux, aws, ci/cd, system design, Prompt Engineering, Vector Databases, rag",Cloud Engineer,0,4,drift
+2284,Computer Science and Engineering,2025,6.4,0,6,1,"Java, python, sql, spring boot, Django, git, mlops, vector databases, langchain",Software Engineer,0,3,drift
+2285,Electronics and Communication Engineering,2024,7.7,1,4,2,"Embedded C, Microcontrollers, iot, arduino",Embedded Engineer,1,1,drift
+2286,Electronics and Communication Engineering,2024,8.2,1,1,1,"python3, Docker, vector databases, rag, Prompt Engineering",AI Engineer,0,7,drift
+2287,Computer Science and Engineering,2026,9.2,1,1,0,"machine learning, deep learning, mlops, rag",Machine Learning Engineer,1,11,drift
+2288,Artificial Intelligence and Machine Learning,2026,7.4,1,5,0,"python, pandas, Sql, data visualization, kubernetes, Terraform, LLMs",Data Analyst,0,1,drift
+2289,Computer Science and Engineering,2026,7.1,0,6,1,"statistics, machine learning, sql",Data Analyst,0,6,drift
+2290,Artificial Intelligence and Machine Learning,2026,7.8,1,6,3,"python, machine learning, Pandas, sql, pytorch, Manufacturing, Langchain, Prompt Engineering, Retrieval Augmented Generation",Analytics Consultant,1,2,drift
+2291,Mechanical Engineering,2024,7.2,1,6,1,"python, statistics, ML, sql, data visualization, deep learning, pcb design",Data Analyst,0,2,drift
+2292,Computer Science and Engineering,2024,7.4,1,5,0,"Statistics, Pandas, Sql, data visualization, Javascript, apache spark, prompt engineering",Data Analyst,0,1,drift
+2293,Computer Science and Engineering,2024,7.2,1,5,2,"Sql, PySpark, etl, aws",Sr. Data Engineer,0,2,drift
+2294,Computer Science and Engineering,2025,,1,6,1,"sql, etl, html, Manufacturing",Sr. Data Engineer,0,1,drift
+2295,Information Science and Engineering,2026,7.4,1,6,3,"Machine Learning, DL, Pytorch, Mlops, Selenium, Typescript, Prompt Engineering, Retrieval Augmented Generation",AI Engineer,1,1,drift
+2296,Electronics and Communication Engineering,2024,7.2,0,2,1,"Apache Spark, Data Warehousing, Aws",ETL Developer,0,1,drift
+2297,Mechanical Engineering,2026,9.1,0,3,1,"Python, Statistics, Machine Learning, sql, Manufacturing, Vector Databases",Data Scientist,0,0,drift
+2298,Artificial Intelligence and Machine Learning,2024,7.1,1,6,4,"Py, Sql, Apache Spark, Airflow, data warehousing, AWS",Sr. Data Engineer,0,8,drift
+2299,Computer Science and Engineering,2024,6.8,1,2,0,"python3, Statistics, machine learning, Sql",Analytics Consultant,0,1,drift
+2300,Electronics and Communication Engineering,2025,6.8,0,4,1,"embedded c, iot, Rtos",Firmware Engineer,0,0,drift
+2301,Computer Science and Engineering,2025,6.8,0,3,0,"docker, AWS, Ci/Cd, bash, microcontrollers, linux",Site Reliability Engineer,0,0,drift
+2302,Artificial Intelligence and Machine Learning,2025,6.5,1,3,1,"Py, Machine Learning, sql, data visualization, Airflow, Six Sigma, llm, prompt engineering",Analytics Consultant,0,0,drift
+2303,Mechanical Engineering,2025,7.8,3,6,1,"Python, statistics, ML, sql, Ansys, LLMs",Analytics Consultant,0,4,drift
+2304,Computer Science and Engineering,2026,6.7,1,2,2,"Py, Airflow, etl, Aws, arduino, git",Big Data Engineer,0,1,drift
+2305,Artificial Intelligence and Machine Learning,2024,7.5,1,3,1,"statistics, Machine Learning, data visualization, manual testing, Data Warehousing, prompt engineering, langchain, Vector Databases",Analytics Consultant,0,1,drift
+2306,Information Science and Engineering,2024,6.7,2,1,0,"Java, rest apis, spring boot, git, linux, microcontrollers",Python Developer,0,3,drift
+2307,Information Science and Engineering,2025,8.5,0,1,0,"sql, Spark, Airflow, Etl, AWS, ui design, Mlops",Sr. Data Engineer,1,1,drift
+2308,Electronics and Communication Engineering,2024,6.7,0,6,1,"rest api, system design, RAG",Backend Engineer,0,0,drift
+2309,Artificial Intelligence and Machine Learning,2026,7.4,0,5,3,"python3, machine learning, docker, System Design",ML Engineer,0,2,drift
+2310,Computer Science and Engineering,2026,7.5,0,4,4,pandas,UI Developer,1,0,drift
+2311,Electronics and Communication Engineering,2025,7.7,0,2,0,"Machine Learning, deep learning, mlops, llm, Rag",Machine Learning Engineer,0,0,drift
+2312,Computer Science and Engineering,2025,,3,2,1,"java, Python, rest apis, vector databases",SDE-1,1,2,drift
+2313,Artificial Intelligence and Machine Learning,2024,6.9,1,4,1,"sql, airflow, etl, data warehousing, AWS, embedded c, Solidworks",Big Data Engineer,0,1,drift
+2314,Mechanical Engineering,2026,6.4,0,5,0,"Solidworks, manufacturing, Ansys, six sigma",Mechanical Engineer,1,1,drift
+2315,Electronics and Communication Engineering,2024,7.9,0,4,0,"Python, machine learning, deep learning, pytorch, Docker, Llm, Vector Databases, Langchain",Applied Scientist,0,1,drift
+2316,Electronics and Communication Engineering,2024,9.1,2,4,1,"Python, machine-learning, Deep Learning, Pytorch, mlops, Docker, manual testing, prompt engineering",AI Engineer,0,2,drift
+2317,Information Science and Engineering,2026,8.9,0,2,1,"Linux, docker, Kubernetes, Ci/Cd, Data Warehousing, Etl",Platform Engineer,0,1,drift
+2318,Electronics and Communication Engineering,2024,7.6,2,3,0,"python, Spark, Etl, AWS, Deep Learning",Sr. Data Engineer,1,0,drift
+2319,Electronics and Communication Engineering,2026,,1,5,4,"Python, Mlops, kubernetes",ML Engineer,0,5,drift
+2320,Electronics and Communication Engineering,2024,7.5,1,2,1,"embedded-c, microcontrollers, Iot, Pcb Design, arduino, Apache Spark, six sigma",Embedded Software Engineer,0,3,drift
+2321,Mechanical Engineering,2026,6.8,0,2,0,"manual testing, Selenium, Test Automation, java, Api Testing, Prompt Engineering, Large Language Models",SDET,0,3,drift
+2322,Information Science and Engineering,2025,6.9,3,3,0,"python, statistics, Sql, data visualization, Etl, django",Analytics Consultant,0,3,drift
+2323,Mechanical Engineering,2024,6.3,1,1,0,"Cad, Manufacturing, ansys, Vector Databases, Prompt Engineering",Mechanical Engineer,1,2,drift
+2324,Artificial Intelligence and Machine Learning,2026,6.8,3,2,2,"Sql, etl, Amazon Web Services, rtos, ui design",Big Data Engineer,1,0,drift
+2325,Computer Science and Engineering,2026,8.4,0,6,0,"python, Sql, Apache Spark, Etl, data warehousing, Amazon Web Services, Mlops, rag, Vector Databases, Langchain",Sr. Data Engineer,0,0,drift
+2326,Computer Science and Engineering,2025,7.1,2,5,2,"javascript, Css, typescript, ui design",Web Developer,0,14,drift
+2327,Artificial Intelligence and Machine Learning,2026,8.2,2,2,4,"Python, Machine Learning, Deep Learning, pytorch, Docker, vector databases",AI Engineer,0,3,drift
+2328,Information Science and Engineering,2026,7.7,0,6,4,"Javascript, Html, Css, Typescript, Ui Design, bash",UI Developer,1,3,drift
+2329,Artificial Intelligence and Machine Learning,2025,7.3,1,5,1,"Java, Sql, REST API, Django, Git, system design, selenium, pytorch, Prompt Engineering, langchain",SDE-2,0,3,drift
+2330,Computer Science and Engineering,2025,,0,3,1,"deep learning, pytorch, mlops, docker, Terraform, vector databases",ML Engineer,1,0,drift
+2331,Electronics and Communication Engineering,2024,7.9,0,5,1,"machine learning, pytorch, docker, Langchain, RAG",Applied Scientist,0,0,drift
+2332,Computer Science and Engineering,2025,7.1,0,5,3,"Java, python3, REST, spring boot, django, Git, System Design, Deep Learning, pytorch, Vector Databases, prompt engineering, langchain",SDE-2,0,2,drift
+2333,Information Science and Engineering,2025,7.6,3,1,1,"javascript, React, css, Typescript, Ui Design",UI Developer,0,4,drift
+2334,Computer Science and Engineering,2024,7.6,2,6,1,"Linux, docker, Amazon Web Services, CI-CD, terraform, bash, cad, rest apis",DevOps Engineer,0,8,drift
+2335,Artificial Intelligence and Machine Learning,2026,9.2,1,6,0,"Python, machine learning, deep learning, pytorch, Api Testing, llm",Applied Scientist,0,1,drift
+2336,Mechanical Engineering,2024,6.6,0,5,0,"six sigma, Django, Etl",CAD Engineer,0,3,drift
+2337,Mechanical Engineering,2024,8.5,0,4,0,"cad, Manufacturing, pcb design, React",Product Design Engineer,0,0,drift
+2338,Computer Science and Engineering,2025,6.9,2,5,1,"python, statistics, pandas, Sql, data visualization, System Design",Data Analyst,0,2,drift
+2339,Information Science and Engineering,2024,8.9,1,1,0,"python3, deep learning, Docker, Django, prompt engineering",ML Engineer,0,0,drift
+2340,Computer Science and Engineering,2024,8.7,0,4,0,"Selenium, test automation, java, api testing",Automation Tester,0,2,drift
+2341,Electronics and Communication Engineering,2024,7.5,1,1,0,"mlops, docker, jira, java, Langchain",Applied Scientist,1,4,drift
+2342,Artificial Intelligence and Machine Learning,2025,7.5,0,2,4,"Deep Learning, pytorch, mlops",Machine Learning Engineer,0,5,drift
+2343,Computer Science and Engineering,2024,7.9,1,1,1,"pandas, Data Visualization, iot, pcb design, rag",Data Analyst,0,4,drift
+2344,Computer Science and Engineering,2024,7.4,0,6,1,"sql, Rest Apis, spring boot, django, system design, rag, Vector Databases, prompt engineering",Software Engineer,0,0,drift
+2345,Electronics and Communication Engineering,2024,7.7,2,5,4,"Microcontrollers, mlops, django",Embedded Software Engineer,0,1,drift
+2346,Mechanical Engineering,2025,7.4,1,3,2,"Solidworks, manufacturing, Ansys, six sigma, data visualization, Iot",Product Design Engineer,0,2,drift
+2347,Mechanical Engineering,2026,8.1,1,2,2,"python, Statistics, Sql, Data Visualization, Rag, Vector Databases",Data Analyst,0,2,drift
+2348,Electronics and Communication Engineering,2025,6.5,1,1,2,"embedded c, Microcontrollers, iot, Rtos, Arduino, Langchain, Vector Databases, RAG",IoT Developer,0,1,drift
+2349,Computer Science and Engineering,2026,8.4,2,4,2,"linux, Docker, Kubernetes, aws, Ci/Cd, rtos",Cloud Engineer,0,3,drift
+2350,Artificial Intelligence and Machine Learning,2025,7.6,0,5,4,"Java, spring boot, Django, git, System Design, Rag, langchain",Software Engineer,1,0,drift
+2351,Electronics and Communication Engineering,2025,8.2,0,4,4,"selenium, test automation, Api Testing, Jira, bash, react, rag, langchain, Prompt Engineering",Backend Engineer,1,0,drift
+2352,Computer Science and Engineering,2026,7.0,2,3,1,"Sql, Spring Boot, system design, Api Testing, Ui Design, Langchain, vector databases, Prompt Engineering",SDE-1,0,6,drift
+2353,Computer Science and Engineering,2025,7.5,2,4,0,"Java, sql, rest apis, spring boot, django, git, System Design, Prompt Engineering",Java Developer,0,1,drift
+2354,Computer Science and Engineering,2024,,0,4,0,"python, sql, PySpark, Airflow, etl, Data Warehousing, Aws",ETL Developer,0,0,drift
+2355,Electronics and Communication Engineering,2026,8.0,2,4,1,"Selenium, test automation, api testing, Jira, bash, Statistics",Test Engineer,0,3,drift
+2356,Artificial Intelligence and Machine Learning,2024,7.8,2,2,1,"Statistics, machine learning, pandas, sql, terraform, linux, Vector Databases, Llm, langchain",Analytics Consultant,0,8,drift
+2357,Mechanical Engineering,2026,6.2,2,6,2,"cad, ansys, six sigma",Product Design Engineer,0,0,drift
+2358,Computer Science and Engineering,2026,8.8,1,3,2,"Deep Learning, Pytorch, Mlops, Docker, sql, six sigma",Applied Scientist,0,3,drift
+2359,Electronics and Communication Engineering,2026,7.0,2,3,0,"linux, kubernetes, ci/cd, Terraform, bash",DevOps Engineer,0,0,drift
+2360,Electronics and Communication Engineering,2024,5.9,3,3,1,"Java, api testing, jira, Aws, React.js",Test Engineer,0,0,drift
+2361,Artificial Intelligence and Machine Learning,2026,8.9,1,1,2,"machine learning, deep learning, pytorch, mlops, Kubernetes, Apache Spark, Vector Databases, rag, LLMs",Machine Learning Engineer,1,2,drift
+2362,Mechanical Engineering,2024,5.9,1,4,2,"Sql, git, Pandas, Six Sigma, prompt engineering",SDE-2,1,1,drift
+2363,Computer Science and Engineering,2024,7.1,1,4,2,"javascript, react, Html, css, git, vector databases",Frontend Engineer,0,4,drift
+2364,Artificial Intelligence and Machine Learning,2025,7.1,1,2,1,"python, sql, git, system design, mlops, Retrieval Augmented Generation",Python Developer,0,2,drift
+2365,Electronics and Communication Engineering,2025,8.7,1,6,2,"python, Statistics, pandas, Html, Deep Learning, llm",Data Scientist,0,0,drift
+2366,Artificial Intelligence and Machine Learning,2024,8.0,1,3,1,"Python, ML, llm, rag, Vector Databases",Machine Learning Engineer,0,3,drift
+2367,Mechanical Engineering,2026,7.8,2,6,1,"Embedded C, Microcontrollers, iot, Rtos, Arduino, Statistics, Javascript, langchain",Embedded Software Engineer,0,2,drift
+2368,Information Science and Engineering,2024,7.2,1,2,4,"linux, kubernetes, terraform",Cloud Engineer,0,2,drift
+2369,Computer Science and Engineering,2025,7.0,0,3,0,"Python, Statistics, sql, JavaScript, vector databases",Data Analyst,0,3,drift
+2370,Artificial Intelligence and Machine Learning,2024,,1,5,2,"Python, Statistics, Machine Learning, data visualization, Airflow, Selenium, Vector Databases, Langchain",Data Analyst,0,0,drift
+2371,Mechanical Engineering,2025,8.8,1,5,2,"cad, Solidworks, Manufacturing, Six Sigma",Product Design Engineer,0,7,drift
+2372,Information Science and Engineering,2026,7.3,1,3,2,"linux, Docker, kubernetes, aws, CI-CD, terraform, bash, System Design, typescript, Rag, Langchain, LLMs",Site Reliability Engineer,0,2,drift
+2373,Computer Science and Engineering,2025,6.4,1,5,3,"Embedded C, microcontrollers, Rtos, Mlops, Sql",Firmware Engineer,1,1,drift
+2374,Information Science and Engineering,2024,7.4,0,5,3,"Python, Machine Learning, Pandas, sql, data visualization, Kubernetes, Vector Databases, Langchain",Data Scientist,0,2,drift
+2375,Electronics and Communication Engineering,2026,,1,1,1,"Python, machine learning, Pandas, sql, data visualization, airflow, manufacturing, Large Language Models, langchain",Data Scientist,0,0,drift
+2376,Computer Science and Engineering,2025,5.8,0,2,1,"Linux, Kubernetes, AWS, ci/cd, terraform, Cad, rag, Vector Databases, Prompt Engineering",Platform Engineer,0,4,drift
+2377,Computer Science and Engineering,2024,7.5,0,3,0,"docker, Kubernetes, Terraform, Bash, pandas, Typescript",Site Reliability Engineer,0,0,drift
+2378,Artificial Intelligence and Machine Learning,2026,7.6,1,4,0,"python3, deep learning, mlops, docker, Embedded C, Prompt Engineering",ML Engineer,0,0,drift
+2379,Mechanical Engineering,2024,7.6,1,1,0,"Rest Apis, django, git, system design, terraform, Vector Databases, Prompt Engineering, LLMs",Python Developer,0,3,drift
+2380,Mechanical Engineering,2024,7.9,1,5,0,"python, Statistics, sql, manual testing, Java, langchain, Llm",Data Scientist,0,1,drift
+2381,Computer Science and Engineering,2033,7.1,0,3,1,"java, python, Sql, rest api, Django, System Design, pandas, Prompt Engineering, Large Language Models, langchain",Java Developer,1,1,drift
+2382,Computer Science and Engineering,2025,6.4,1,1,3,"Java, Sql, rest apis, spring boot, Django, git, system design, css, typescript, LLMs, Prompt Engineering",Software Engineer,0,0,drift
+2383,Electronics and Communication Engineering,2030,6.8,0,4,1,"JavaScript, css, typescript, ui design, llm, Langchain, Vector Databases",Web Developer,0,0,drift
+2384,Information Science and Engineering,2024,8.7,2,5,0,"Sql, apache spark, data warehousing, Amazon Web Services, selenium",Big Data Engineer,0,4,drift
+2385,Mechanical Engineering,2026,7.3,3,3,0,"solidworks, manufacturing, six sigma, system design, Machine Learning",Product Design Engineer,0,0,drift
+2386,Electronics and Communication Engineering,2025,8.0,1,6,0,"Embedded C, microcontrollers, Iot, rtos, llm, Prompt Engineering, RAG",Embedded Engineer,0,0,drift
+2387,Computer Science and Engineering,2024,7.5,1,1,0,"python, Machine Learning, data visualization",Data Scientist,0,7,drift
+2388,Electronics and Communication Engineering,2026,,1,6,0,"microcontrollers, Iot, Rtos, Pcb Design, arduino",Firmware Engineer,1,6,drift
+2389,Artificial Intelligence and Machine Learning,2024,8.9,3,4,1,"Python, Machine Learning, Docker",AI Engineer,1,1,drift
+2390,Computer Science and Engineering,2026,9.0,0,6,2,"linux, docker, Kubernetes, aws, Terraform, Bash, ui design, Pytorch",Platform Engineer,0,0,drift
+2391,Mechanical Engineering,2024,8.2,0,3,0,"Cad, Solidworks, six sigma, Spring Boot",CAD Engineer,0,0,drift
+2392,Mechanical Engineering,2026,7.8,2,1,1,"iot, rtos, Arduino",Embedded Software Engineer,0,0,drift
+2393,Computer Science and Engineering,2024,7.9,0,2,0,"test automation, api testing, docker, Iot",Automation Tester,0,3,drift
+2394,Mechanical Engineering,2025,7.4,1,2,1,"Cad, solidworks, manufacturing, ansys, Bash, html",CAD Engineer,0,5,drift
+2395,Computer Science and Engineering,2026,8.9,3,6,0,"Java, Py, sql, Git, System Design, RAG, vector databases",Backend Engineer,1,0,drift
+2396,Information Science and Engineering,2025,8.6,0,5,1,"Python, Machine Learning, DL, pytorch, docker, Git, Rag, vector databases, langchain",ML Engineer,0,0,drift
+2397,Computer Science and Engineering,2024,7.8,0,1,0,"Py, etl, data warehousing, Deep Learning",Big Data Engineer,1,0,drift
+2398,Computer Science and Engineering,2025,8.0,2,6,3,"Python, Machine Learning, Deep Learning, Pytorch, llm, vector databases",Applied Scientist,0,1,drift
+2399,Mechanical Engineering,2024,6.6,0,4,0,"Cad, Solidworks, manufacturing, ansys, linux",Mechanical Engineer,0,5,drift
+2400,Artificial Intelligence and Machine Learning,2024,6.9,1,5,2,"Sql, data warehousing, langchain",Sr. Data Engineer,0,6,drift

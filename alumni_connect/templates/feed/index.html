@@ -1,0 +1,60 @@
+{% extends "layout.html" %}
+{% from "components/avatar.html" import avatar %}
+{% set title = "Home" %}
+{% set icons = {'question': '?', 'answer': '&#10003;', 'job': '&#9733;', 'event': '&#9673;', 'member': '+'} %}
+{% block page %}
+<header class="page-heading feed-hero">
+  <div class="feed-hello">
+    {{ avatar(current_user, 'lg') }}
+    <div>
+      <h1>Hi {{ current_user.name.replace('(Sample)', '').split()[0] }}!</h1>
+      <p class="page-description">Here's what's happening. {% if unread_notifications %}You have <a href="{{ url_for('notifications.index') }}">{{ unread_notifications }} unread notification{{ 's' if unread_notifications != 1 else '' }}</a>.{% endif %}</p>
+    </div>
+  </div>
+</header>
+<div class="feed-grid">
+  <section class="work-section feed-stream" aria-labelledby="activity-title">
+    <h2 id="activity-title">Latest activity</h2>
+    {% for item in activity %}
+      <a class="feed-item feed-{{ item.kind }}" href="{{ item.url }}">
+        <span class="feed-icon" aria-hidden="true">{{ icons[item.kind] | safe }}</span>
+        <span><span class="feed-text">{{ item.text }}</span><span class="record-meta">{{ item.when | local('%d %b, %H:%M') }}</span></span>
+      </a>
+    {% else %}
+      <div class="empty-state"><p>It's quiet so far. Ask a question or share an opening to get things going.</p></div>
+    {% endfor %}
+  </section>
+  <aside class="feed-side" aria-label="For you">
+    {% if current_user.role == 'student' %}
+      <section class="record">
+        <h2>Your top matches</h2>
+        {% for result, alumnus in mine.matches or [] %}
+          <p class="feed-person">{{ avatar(alumnus.user, 'sm') }}<a href="{{ url_for('directory.detail', user_id=alumnus.user_id) }}">{{ alumnus.full_name }}</a> <span class="tag">{{ (result.score * 100) | round | int }}% similar</span></p>
+        {% else %}
+          <p class="muted">{% if not current_user.profile.skills.strip() %}Add skills on <a href="{{ url_for('profile.edit') }}">My profile</a> to get matches.{% else %}No strong matches yet.{% endif %}</p>
+        {% endfor %}
+      </section>
+      <section class="record">
+        <h2>Jobs that fit you</h2>
+        {% for fit, job in mine.jobs or [] %}
+          <p><a href="{{ url_for('jobs.detail', job_id=job.id) }}">{{ job.title }}</a> <span class="tag">{{ (fit[0] * 100) | round | int }}% fit</span></p>
+        {% else %}<p class="muted">Nothing matches your skills yet. <a href="{{ url_for('jobs.index') }}">Browse all jobs</a>.</p>{% endfor %}
+      </section>
+    {% else %}
+      <section class="record">
+        <h2>Questions for you</h2>
+        {% for score, hits, question in mine.questions %}
+          <p><a href="{{ url_for('forum.question', question_id=question.id) }}">{{ question.title }}</a></p>
+        {% else %}<p class="muted">No unanswered questions match your skills right now.</p>{% endfor %}
+      </section>
+      {% if mine.requests %}<section class="record"><h2>Connection requests</h2><p><a href="{{ url_for('connections.index') }}">{{ mine.requests }} waiting for your reply</a></p></section>{% endif %}
+    {% endif %}
+    <section class="record">
+      <h2>Upcoming sessions</h2>
+      {% for slot in mine.sessions %}
+        <p>{{ slot.starts_at | local('%a %d %b, %H:%M') }} with {{ (slot.alumni if current_user.role == 'student' else slot.student).name }}</p>
+      {% else %}<p class="muted">None booked. <a href="{{ url_for('sessions.index') }}">{{ 'Book a mentor' if current_user.role == 'student' else 'Offer a time' }}</a>.</p>{% endfor %}
+    </section>
+  </aside>
+</div>
+{% endblock %}

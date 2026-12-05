@@ -1,0 +1,69 @@
+{% extends "layout.html" %}
+{% from "components/forms.html" import render_form with context %}
+{% set title = question.title %}
+{% macro hide_button(action, hidden) %}
+<form class="inline-form" method="post" action="{{ action }}">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <button class="work-button secondary" type="submit">{{ 'Show again' if hidden else 'Hide' }}</button>
+</form>
+{% endmacro %}
+{% set my_votes = my_votes | default([]) %}
+{% set accepted = accepted | default(none) %}
+{% block page %}
+<p><a href="{{ url_for('forum.index') }}">&larr; Back to forum</a></p>
+<header class="page-heading">
+  <h1>{{ question.title }}</h1>
+  <p class="record-meta"><span class="tag">{{ question.topic }}</span> Asked by {{ question.author.name }} &middot; {{ question.created_at | local }}
+    {% if question.is_hidden %}<span class="tag tag-warning">Hidden</span>{% endif %}</p>
+  <p class="post-body">{{ question.body }}</p>
+  {% if current_user.role == 'admin' %}{{ hide_button(url_for('forum.toggle_question', question_id=question.id), question.is_hidden) }}{% endif %}
+</header>
+<section class="work-section" aria-labelledby="answers-title">
+  <h2 id="answers-title">Conversation ({{ answers | length }} repl{{ 'y' if answers | length == 1 else 'ies' }})</h2>
+  {% if accepted %}<p class="notice" role="status">&#10003; The student marked <a href="#answer-{{ accepted.id }}">{{ accepted.author.name }}'s reply</a> as the answer that helped.</p>{% endif %}
+  {% for answer in answers %}
+    <article class="record{% if answer.author.role == 'student' %} reply-student{% endif %}{% if answer.is_accepted %} answer-accepted{% endif %}" id="answer-{{ answer.id }}">
+      <p class="record-meta">
+        {% if answer.author.role == 'alumni' %}
+          <a href="{{ url_for('directory.detail', user_id=answer.author_id) }}">{{ answer.author.name }}</a>
+          <span class="tag tag-alumni">Alumni</span>
+          {% if answer.author.profile and answer.author.profile.job_title %}&middot; {{ answer.author.profile.job_title }}{% endif %}
+        {% else %}
+          {{ answer.author.name }} <span class="tag tag-student">Student who asked</span>
+        {% endif %}
+        &middot; {{ answer.created_at | local }}
+        {% if answer.is_accepted %}<span class="tag match-strong">&#10003; Answer that helped</span>{% endif %}
+        {% if answer.is_hidden %}<span class="tag tag-warning">Hidden</span>{% endif %}
+      </p>
+      <p class="post-body">{{ answer.body }}</p>
+      {% if answer.author.role == 'alumni' %}
+      <div class="action-row answer-actions">
+        {% set votes = answer.votes | length %}
+        {% if current_user.role in ('student', 'alumni') and answer.author_id != current_user.id and not answer.is_hidden %}
+        <form class="inline-form" method="post" action="{{ url_for('forum.vote', answer_id=answer.id) }}">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+          <button class="vote-button{{ ' is-voted' if answer.id in my_votes else '' }}" type="submit" aria-pressed="{{ 'true' if answer.id in my_votes else 'false' }}">&#9650; Helpful &middot; {{ votes }}</button>
+        </form>
+        {% else %}<span class="muted">&#9650; {{ votes }} found this helpful</span>{% endif %}
+        {% if current_user.id == question.author_id and current_user.role == 'student' and not answer.is_hidden %}
+        <form class="inline-form" method="post" action="{{ url_for('forum.accept', answer_id=answer.id) }}">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+          <button class="work-button secondary" type="submit">{{ 'Unmark answer' if answer.is_accepted else '&#10003; Mark as the answer that helped' | safe }}</button>
+        </form>
+        {% endif %}
+      </div>
+      {% endif %}
+      {% if current_user.role == 'admin' %}{{ hide_button(url_for('forum.toggle_answer', answer_id=answer.id), answer.is_hidden) }}{% endif %}
+    </article>
+  {% else %}
+    <div class="empty-state"><h2>No replies yet</h2><p>{% if current_user.role == 'alumni' %}Share your experience below.{% else %}Alumni will be able to answer soon.{% endif %}</p></div>
+  {% endfor %}
+</section>
+{% if form %}
+<section class="work-section" aria-labelledby="answer-title">
+  <h2 id="answer-title">{{ 'Answer this question' if current_user.role == 'alumni' else 'Reply to the alumni' }}</h2>
+  {% if current_user.role == 'student' %}<p class="muted">Ask a follow-up or say thanks. To talk privately, open the alumni's profile and click Connect.</p>{% endif %}
+  {{ render_form(form, action=url_for('forum.answer', question_id=question.id), prefix='answer') }}
+</section>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,41 @@
+{% extends "layout.html" %}
+{% set title = "Jobs & internships" %}
+{% block page %}
+<header class="page-heading">
+  <h1>Jobs &amp; internships</h1>
+  <p class="page-description">Openings shared by alumni.{% if current_user.role == 'student' %} Your skill fit is shown on each one.{% endif %}</p>
+  {% if can_post %}<p><a class="work-button" href="{{ url_for('jobs.create') }}">Post a job or internship</a></p>{% endif %}
+</header>
+<form class="filter-bar" method="get" action="{{ url_for('jobs.index') }}">
+  <label for="q">Search</label>
+  <input id="q" name="q" type="search" value="{{ search }}" placeholder="Role, company, skill or city">
+  <label for="kind">Type</label>
+  <select id="kind" name="kind">
+    <option value="">All</option>
+    {% for item in kinds %}<option value="{{ item }}"{% if item == kind %} selected{% endif %}>{{ item }}s</option>{% endfor %}
+  </select>
+  <label class="check-label"><input type="checkbox" name="closed" value="1"{% if show_closed %} checked{% endif %}> Include closed</label>
+  <button class="work-button secondary" type="submit">Apply</button>
+</form>
+<section class="work-section" aria-label="Openings">
+  {% for job in page.items %}
+    <article class="record">
+      <h2><a href="{{ url_for('jobs.detail', job_id=job.id) }}">{{ job.title }}</a></h2>
+      <p class="record-meta">
+        <span class="tag">{{ job.kind }}</span> {{ job.company }}{% if job.location %} &middot; {{ job.location }}{% endif %}
+        &middot; posted {{ job.created_at | local }}{% if job.deadline %} &middot; apply by {{ job.deadline.strftime('%d %b %Y') }}{% endif %}
+        {% if not job.is_open %}<span class="tag tag-warning">Closed</span>{% endif %}
+        {% if job.is_hidden %}<span class="tag tag-warning">Hidden</span>{% endif %}
+        {% if job.id in fits and job.skills %}
+          {% set fit = fits[job.id] %}
+          <span class="tag {{ 'match-strong' if fit[0] >= 0.7 else 'match-moderate' if fit[0] >= 0.4 else 'match-low' }}">Your fit: {{ (fit[0] * 100) | round | int }}%</span>
+        {% endif %}
+      </p>
+      {% if job.skills %}<p class="muted">Skills: {{ job.skills }}</p>{% endif %}
+    </article>
+  {% else %}
+    <div class="empty-state"><h2>No openings right now</h2><p>{% if can_post %}Be the first to share one.{% else %}Check back soon, or ask Buddy to notify you about jobs that fit your skills by keeping your profile skills up to date.{% endif %}</p></div>
+  {% endfor %}
+</section>
+{% include "components/pagination.html" %}
+{% endblock %}

@@ -1,0 +1,47 @@
+{% extends "layout.html" %}
+{% from "components/forms.html" import render_form with context %}
+{% from "components/avatar.html" import avatar %}
+{% set title = "My profile" %}
+{% block page %}
+<header class="page-heading">
+  <h1>My profile</h1>
+  {% if not current_user.is_approved %}
+  <p class="notice" role="status">Your account is waiting for admin approval. The Forum and Find alumni open once an admin approves you. Meanwhile you can complete your profile, or use Sign out at the top.</p>
+  {% elif current_user.role == 'alumni' %}
+  <p class="page-description">Students see this profile in Find alumni. Add your LinkedIn link and tick "Let students connect with me on LinkedIn" if you want them to reach you there.</p>
+  {% else %}
+  <p class="page-description">Your profile is visible only to admins.</p>
+  {% endif %}
+</header>
+<section class="work-section photo-section" aria-labelledby="photo-title">
+  <h2 id="photo-title">Profile photo</h2>
+  <div class="photo-row">
+    {{ avatar(current_user, 'xl') }}
+    <div>
+      <form method="post" action="{{ url_for('photos.upload') }}" enctype="multipart/form-data" class="photo-form">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <label for="photo">Choose a JPG, PNG or WebP (max 2 MB)</label>
+        <input id="photo" name="photo" type="file" accept="image/jpeg,image/png,image/webp" required>
+        <button class="work-button" type="submit">Upload photo</button>
+      </form>
+      {% if current_user.profile.photo %}
+      <form method="post" action="{{ url_for('photos.remove') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <button class="work-button secondary" type="submit">Remove photo</button>
+      </form>
+      {% endif %}
+      <p class="field-hint">Your photo is cropped to a square and location data is removed. Only signed-in members can see it.</p>
+    </div>
+  </div>
+</section>
+{{ render_form(form, prefix='profile') }}
+{% if career is not none %}
+<section class="work-section" aria-labelledby="career-title">
+  <h2 id="career-title">Your career path</h2>
+  <div id="career-card" aria-live="polite" data-preview-url="{{ url_for('profile.career_preview') }}">
+    {% include "components/career_card.html" %}
+  </div>
+</section>
+<script src="{{ url_for('static', filename='js/career.js') }}" defer></script>
+{% endif %}
+{% endblock %}

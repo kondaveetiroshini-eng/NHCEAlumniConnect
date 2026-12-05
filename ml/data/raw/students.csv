@@ -1,0 +1,501 @@
+student_id,department,graduation_year,cgpa,internships,projects,certifications,skills,batch
+1,Electronics and Communication Engineering,2026,7.8,1,4,1,"Java, django, Git, Airflow",base
+2,Computer Science and Engineering,2028,7.0,1,2,0,"python, statistics, Machine Learning, Data Visualization, Iot",base
+3,Mechanical Engineering,2026,7.9,0,3,0,"cad, solidworks, Six Sigma, Jira, React",base
+4,Electronics and Communication Engineering,2028,8.9,0,0,3,"embedded c, Microcontrollers, Iot, Pcb Design, Arduino",base
+5,Computer Science and Engineering,2026,7.4,0,2,2,"Java, python, sql, Cad, microcontrollers",base
+6,Information Science and Engineering,2026,6.8,1,3,2,"Test Automation, Api Testing, jira, linux, Etl",base
+7,Electronics and Communication Engineering,2027,7.7,1,2,2,"Kubernetes, aws, Ci/Cd, terraform",base
+8,Computer Science and Engineering,2028,7.1,1,0,0,"REST API, Spring Boot, git, selenium",base
+9,Information Science and Engineering,2027,7.1,1,3,1,"python, Mlops",base
+10,Information Science and Engineering,2027,7.5,0,5,0,"Java, rest api, django",base
+11,Electronics and Communication Engineering,2025,6.7,1,3,2,"Iot, Pcb Design, Deep Learning",base
+12,Electronics and Communication Engineering,2028,7.1,0,0,3,"embedded c, microcontrollers, Rtos, Linux, rest api",base
+13,Artificial Intelligence and Machine Learning,2026,8.5,1,3,3,"Statistics, Machine Learning, sql, data visualization, React",base
+14,Artificial Intelligence and Machine Learning,2027,7.7,1,1,1,"JS, Typescript, Ui Design, git",base
+15,Artificial Intelligence and Machine Learning,2025,8.9,0,3,1,"python3, apache spark, airflow, Kubernetes",base
+16,Information Science and Engineering,2025,,1,3,0,"Py, data visualization",base
+17,Electronics and Communication Engineering,2027,6.5,0,2,0,"Pandas, data visualization",base
+18,Computer Science and Engineering,2026,5.7,0,5,2,Statistics,base
+19,Computer Science and Engineering,2026,8.9,0,0,2,"Python, Pandas, Data Visualization, deep learning, llm, langchain",base
+20,Computer Science and Engineering,2026,6.0,0,2,0,"Manual Testing, Java, Jira",base
+21,Information Science and Engineering,2028,7.1,0,0,0,"java, api testing, React.js, iot",base
+22,Artificial Intelligence and Machine Learning,2026,7.5,1,3,0,"Java, Sql, REST API, Django, System Design, typescript, Data Visualization",base
+23,Computer Science and Engineering,2028,7.4,1,3,3,"Machine Learning, pandas, Sql, html",base
+24,Electronics and Communication Engineering,2025,6.0,1,1,0,"Microcontrollers, iot, Rtos, pcb design, Jira, Pandas",base
+25,Electronics and Communication Engineering,2026,7.8,1,1,2,"python3, Pandas",base
+26,Electronics and Communication Engineering,2027,6.8,0,4,3,"microcontrollers, Rtos, Pcb Design",base
+27,Computer Science and Engineering,2025,7.7,0,1,0,"java, Spring Boot, django, git",base
+28,Electronics and Communication Engineering,2025,7.0,1,0,0,"linux, docker, Kubernetes, AWS, Bash, Etl",base
+29,Computer Science and Engineering,2028,7.5,0,4,0,"Embedded C, microcontrollers, pcb design, Spring Boot, ci/cd",base
+30,Information Science and Engineering,2026,7.5,0,4,0,"python, spring boot, System Design, mlops",base
+31,Computer Science and Engineering,2026,7.3,0,2,0,"ReactJS, Html, css, typescript, Ui Design, data warehousing",base
+32,Information Science and Engineering,2027,7.2,1,3,2,"Statistics, Sql",base
+33,Electronics and Communication Engineering,2027,8.8,0,1,2,"Python, Pandas, sql, arduino",base
+34,Artificial Intelligence and Machine Learning,2028,,0,1,1,"Machine Learning, Docker",base
+35,Computer Science and Engineering,2026,7.1,0,3,0,"react, css, ui design, git",base
+36,Computer Science and Engineering,2027,8.0,0,1,1,"Java, Sql, rest apis, spring boot, git, System Design, Vector Databases, langchain, Retrieval Augmented Generation",base
+37,Artificial Intelligence and Machine Learning,2027,7.3,1,3,0,"machine-learning, Mlops, docker, react",base
+38,Computer Science and Engineering,2026,8.9,0,1,0,"linux, kubernetes",base
+39,Mechanical Engineering,2027,7.9,1,1,2,"embedded-c, Microcontrollers, Rtos, Arduino",base
+40,Mechanical Engineering,2026,8.7,0,2,1,"jira, Linux, airflow",base
+41,Computer Science and Engineering,2027,7.5,0,4,0,"typescript, git",base
+42,Mechanical Engineering,2027,6.5,1,4,1,"Manual Testing, Selenium, Test Automation, Java, jira, cad, Six Sigma",base
+43,Computer Science and Engineering,2026,6.7,2,4,2,"sql, Spring Boot, Pytorch",base
+44,Mechanical Engineering,2028,6.8,1,0,1,"cad, six sigma, Docker, machine learning",base
+45,Information Science and Engineering,2026,7.0,2,1,3,"deep learning, mlops",base
+46,Computer Science and Engineering,2028,6.4,1,5,3,"react, html, git",base
+47,Mechanical Engineering,2026,8.4,0,0,0,"cad, Six Sigma",base
+48,Artificial Intelligence and Machine Learning,2028,6.2,1,2,0,"Mlops, Pytorch, statistics, Javascript",base
+49,Electronics and Communication Engineering,2026,,0,4,2,Mlops,base
+50,Electronics and Communication Engineering,2025,6.7,0,5,2,"Embedded C, Microcontrollers, Iot, rtos, Pcb Design, Data Warehousing",base
+51,Electronics and Communication Engineering,2028,7.6,0,0,0,"Python, Statistics, Pandas, jira",base
+52,Information Science and Engineering,2028,6.8,0,3,1,"Docker, Kubernetes, CI-CD, Terraform, bash",base
+53,Information Science and Engineering,2028,7.8,0,2,0,"manual testing, test automation, api testing, pandas, linux",base
+54,Information Science and Engineering,2025,8.0,0,2,3,"linux, Amazon Web Services, bash",base
+55,Computer Science and Engineering,2026,8.5,0,0,0,"Java, REST, spring boot, system design",base
+56,Artificial Intelligence and Machine Learning,2026,7.0,1,1,0,"Python, statistics, Machine Learning",base
+57,Mechanical Engineering,2028,8.2,1,2,0,"Cad, manufacturing, Mlops, Llm, Rag, Vector Databases",base
+58,Computer Science and Engineering,2027,7.7,0,5,0,"Py, sql, Data Warehousing, Aws, deep learning",base
+59,Computer Science and Engineering,2028,7.7,1,3,3,"sql, Airflow, data warehousing, embedded c",base
+60,Information Science and Engineering,2026,6.3,0,2,2,"jira, bash, data warehousing",base
+61,Electronics and Communication Engineering,2026,7.6,1,0,2,"iot, arduino, typescript, api testing",base
+62,Computer Science and Engineering,2025,6.8,1,4,2,"iot, rtos, pcb design, Arduino, Solidworks",base
+63,Computer Science and Engineering,2026,8.8,1,2,0,"Javascript, Html, typescript, ui design, cicd, jira",base
+64,Electronics and Communication Engineering,2028,8.3,1,2,0,"Python, Sql, apache spark, Etl, aws, Vector Databases, Rag, Langchain",base
+65,Computer Science and Engineering,2025,7.6,0,0,2,"pandas, Sql, arduino, selenium",base
+66,Artificial Intelligence and Machine Learning,2027,,0,2,3,"machine learning, Deep Learning, mlops, arduino, spring boot",base
+67,Electronics and Communication Engineering,2027,8.3,1,0,0,"javascript, html, Ui Design, git, apache spark, Java",base
+68,Information Science and Engineering,2025,6.7,0,1,0,"javascript, react, Typescript, ci/cd",base
+69,Electronics and Communication Engineering,2027,7.3,0,5,1,"Python, statistics, machine learning, sql",base
+70,Electronics and Communication Engineering,2028,6.7,2,2,3,"sql, PySpark, data warehousing, Aws, Iot",base
+71,Computer Science and Engineering,2028,7.5,0,0,0,"Linux, Amazon Web Services, Terraform, Bash, Typescript",base
+72,Artificial Intelligence and Machine Learning,2025,6.7,1,5,1,"statistics, machine-learning, java, Manual Testing",base
+73,Computer Science and Engineering,2026,7.3,1,3,3,"Java, Python, Sql, Django, system design, manufacturing, machine learning",base
+74,Electronics and Communication Engineering,2025,8.2,0,3,0,"embedded c, rtos, pcb design, arduino, Six Sigma, Java",base
+75,Computer Science and Engineering,2028,7.7,0,0,0,"etl, Data Warehousing, Aws",base
+76,Information Science and Engineering,2028,8.5,0,2,3,"Test Automation, LLMs, RAG, langchain",base
+77,Mechanical Engineering,2028,,0,0,1,"statistics, deep learning",base
+78,Mechanical Engineering,2025,6.6,2,4,1,"Solidworks, Manufacturing, ansys, Six Sigma, Statistics, test automation",base
+79,Mechanical Engineering,2026,8.1,1,5,0,"Solidworks, Ansys",base
+80,Artificial Intelligence and Machine Learning,2028,5.9,1,4,3,"data visualization, Iot, kubernetes",base
+81,Electronics and Communication Engineering,2026,7.8,1,2,2,"embedded-c, microcontrollers, css",base
+82,Computer Science and Engineering,2026,,0,5,3,"k8s, terraform, bash",base
+83,Information Science and Engineering,2027,7.3,0,0,0,"test automation, Cad, django",base
+84,Computer Science and Engineering,2025,6.8,1,3,2,"DL, pytorch, mlops",base
+85,Electronics and Communication Engineering,2028,7.9,0,5,1,"Manual Testing, jira",base
+86,Artificial Intelligence and Machine Learning,2027,8.4,0,1,1,"machine learning, pandas, sql",base
+87,Computer Science and Engineering,2026,8.6,1,0,0,"Git, css, etl",base
+88,Mechanical Engineering,2025,6.8,1,2,1,"python3, pandas, Data Visualization, Linux, manual testing",base
+89,Artificial Intelligence and Machine Learning,2028,7.1,0,3,0,"Deep Learning, pytorch, docker, arduino, pandas",base
+90,Information Science and Engineering,2027,7.6,1,1,0,"python, sql, Django, git, Manual Testing, Airflow",base
+91,Mechanical Engineering,2027,6.4,1,3,1,"cad, six sigma, html",base
+92,Electronics and Communication Engineering,2027,7.8,1,2,0,"Selenium, Java, api testing",base
+93,Information Science and Engineering,2028,7.0,0,3,1,"JavaScript, react, Typescript, Ui Design, docker",base
+94,Mechanical Engineering,2025,5.0,1,4,2,"cad, Manufacturing, Six Sigma",base
+95,Electronics and Communication Engineering,2026,6.5,0,4,1,"embedded-c, microcontrollers, Rtos, Arduino, manual testing, machine-learning",base
+96,Electronics and Communication Engineering,2026,7.6,1,1,1,"Embedded C, microcontrollers, Pcb Design, Arduino",base
+97,Information Science and Engineering,2025,6.9,0,2,3,"sql, spring boot, System Design, html",base
+98,Electronics and Communication Engineering,2026,8.7,0,4,1,"Linux, docker, Kubernetes, Amazon Web Services, jira",base
+99,Electronics and Communication Engineering,2028,6.0,1,4,0,"Python, Sql, PySpark, airflow, Embedded C",base
+100,Information Science and Engineering,2026,7.9,1,5,2,"python, Sql, spring boot, Django, git, data warehousing, pcb design",base
+101,Computer Science and Engineering,2026,7.2,1,5,0,"Rest Apis, django, Git, system design",base
+102,Artificial Intelligence and Machine Learning,2028,8.5,0,4,2,Pandas,base
+103,Artificial Intelligence and Machine Learning,2026,6.5,0,1,2,"Spring Boot, django, git, System Design, Ui Design, css",base
+104,Information Science and Engineering,2027,5.9,0,0,0,"Api Testing, Java, Manual Testing",base
+105,Artificial Intelligence and Machine Learning,2025,7.5,0,0,0,"sql, rest api, Spring Boot, django, Git",base
+106,Mechanical Engineering,2026,9.1,1,2,0,"solidworks, manufacturing, Six Sigma",base
+107,Electronics and Communication Engineering,2027,8.7,0,1,0,"Py, machine learning, mlops, Etl, Langchain, LLMs",base
+108,Artificial Intelligence and Machine Learning,2027,5.4,0,2,0,"Deep Learning, java, Python",base
+109,Mechanical Engineering,2026,8.1,0,2,3,"ansys, rag, langchain, vector databases",base
+110,Information Science and Engineering,2025,5.8,0,1,2,"machine learning, Python, Bash, six sigma",base
+111,Computer Science and Engineering,2025,6.5,0,3,0,"manual testing, Jira, linux",base
+112,Electronics and Communication Engineering,2028,6.5,0,3,1,"microcontrollers, pcb design, Linux",base
+113,Mechanical Engineering,2026,6.9,0,5,0,"Airflow, Etl, Deep Learning",base
+114,Electronics and Communication Engineering,2025,8.6,1,3,2,"java, Python, Rest Apis, system design, jira, Html",base
+115,Information Science and Engineering,2025,,1,3,0,"machine learning, pandas, Sql, React.js, data warehousing",base
+116,Computer Science and Engineering,2028,8.4,1,1,0,"linux, k8s, aws, cicd, Terraform",base
+117,Information Science and Engineering,2028,7.4,1,0,0,"sql, apache spark, etl, Data Warehousing, aws",base
+118,Electronics and Communication Engineering,2028,6.0,1,2,3,"python, airflow, Etl, Aws, django, Arduino",base
+119,Electronics and Communication Engineering,2027,9.7,2,4,1,"Python, git, System Design, solidworks",base
+120,Computer Science and Engineering,2025,7.7,0,5,2,"Python, Docker",base
+121,Computer Science and Engineering,2027,5.8,0,2,0,"manual testing, java, jira, langchain, prompt engineering, llm",base
+122,Computer Science and Engineering,2027,6.5,1,2,2,"React, html, Git, solidworks, Linux",base
+123,Information Science and Engineering,2028,6.6,1,4,2,"React.js, html, Css, Typescript, Git",base
+124,Artificial Intelligence and Machine Learning,2027,7.0,1,1,1,"python, Statistics, machine learning, microcontrollers",base
+125,Information Science and Engineering,2027,8.5,1,5,0,"linux, Docker, Aws, ci/cd",base
+126,Information Science and Engineering,2026,6.8,1,1,1,"Selenium, Java, Api Testing",base
+127,Artificial Intelligence and Machine Learning,2025,6.4,2,1,1,"Manual Testing, Test Automation, api testing, Jira, Docker",base
+128,Information Science and Engineering,2026,8.3,2,5,2,"Java, Sql, system design",base
+129,Electronics and Communication Engineering,2026,6.7,0,4,1,"iot, arduino, Git",base
+130,Mechanical Engineering,2028,,0,1,1,"Python, etl, machine-learning",base
+131,Computer Science and Engineering,2025,,0,4,1,"Python, pytorch, manual testing",base
+132,Computer Science and Engineering,2025,8.1,0,4,0,"html, Css, typescript",base
+133,Mechanical Engineering,2028,6.5,1,0,0,"Python, Data Visualization, pandas, etl",base
+134,Electronics and Communication Engineering,2025,8.5,1,1,1,"microcontrollers, react",base
+135,Computer Science and Engineering,2025,7.1,0,3,1,"Java, python, Spring Boot, django, System Design",base
+136,Artificial Intelligence and Machine Learning,2025,7.8,0,1,0,"java, Sql, Spring Boot, django",base
+137,Information Science and Engineering,2025,,0,4,1,"java, sql, spring boot, Git, Iot",base
+138,Computer Science and Engineering,2025,8.5,1,3,0,"sql, Data Warehousing, Amazon Web Services, terraform, api testing",base
+139,Computer Science and Engineering,2025,,1,0,2,"html, Typescript, Manufacturing, Django",base
+140,Artificial Intelligence and Machine Learning,2025,8.6,1,1,0,"Py, statistics, machine learning, Data Visualization",base
+141,Computer Science and Engineering,2025,8.5,0,2,1,"Manual Testing, test automation, java, api testing, Docker, selenium",base
+142,Artificial Intelligence and Machine Learning,2028,6.3,0,3,2,"Pandas, sql, Airflow",base
+143,Electronics and Communication Engineering,2027,6.7,0,0,0,"Py, Deep Learning, data visualization",base
+144,Information Science and Engineering,2025,6.6,0,5,3,"docker, CI-CD, terraform, api testing",base
+145,Information Science and Engineering,2026,6.7,0,4,2,aws,base
+146,Electronics and Communication Engineering,2025,6.8,1,3,1,"Linux, aws, Terraform",base
+147,Electronics and Communication Engineering,2027,6.3,1,0,1,"Javascript, css, Typescript, ui design, Git, data warehousing, etl",base
+148,Mechanical Engineering,2028,7.1,2,5,2,"Manual Testing, Java, Jira",base
+149,Computer Science and Engineering,2028,7.1,0,3,1,"Docker, Aws, terraform, spring boot, Pcb Design",base
+150,Electronics and Communication Engineering,2025,8.0,0,4,1,"embedded c, Microcontrollers, Iot, Rtos, etl",base
+151,Artificial Intelligence and Machine Learning,2026,,0,1,0,Sql,base
+152,Artificial Intelligence and Machine Learning,2026,8.6,0,5,1,"python, pytorch",base
+153,Electronics and Communication Engineering,2025,6.6,2,4,2,"Embedded C, iot, pcb design, arduino, java, solidworks",base
+154,Computer Science and Engineering,2028,6.9,1,2,1,"machine-learning, pytorch, docker, Javascript",base
+155,Computer Science and Engineering,2026,7.4,0,2,3,"Py, statistics, sql, manufacturing",base
+156,Artificial Intelligence and Machine Learning,2027,6.5,1,0,2,"Manual Testing, java, Api Testing, Jira",base
+157,Information Science and Engineering,2026,6.5,0,2,0,"statistics, Machine Learning, test automation",base
+158,Information Science and Engineering,2026,7.0,0,3,2,"manual testing, test automation",base
+159,Mechanical Engineering,2025,7.1,2,2,3,"java, Sql, git",base
+160,Computer Science and Engineering,2028,7.5,0,5,1,"data warehousing, aws",base
+161,Electronics and Communication Engineering,2025,5.5,1,3,1,"CI-CD, aws, Kubernetes",base
+162,Information Science and Engineering,2027,7.1,0,4,0,"Linux, docker, ci/cd, html, apache spark",base
+163,Artificial Intelligence and Machine Learning,2026,6.2,0,5,2,"DL, docker",base
+164,Artificial Intelligence and Machine Learning,2026,7.8,0,0,3,"Python, Statistics, machine-learning, data visualization, Ci/Cd",base
+165,Computer Science and Engineering,2027,7.8,0,4,0,"Python, statistics, Pandas, sql, data visualization, terraform",base
+166,Artificial Intelligence and Machine Learning,2026,8.5,0,1,1,"mlops, docker, Cad, Pcb Design",base
+167,Computer Science and Engineering,2027,9.4,1,0,2,"Python, Apache Spark, airflow, Data Warehousing, Aws, Jira",base
+168,Computer Science and Engineering,2027,7.1,1,1,1,"Aws, Ci/Cd, Terraform, bash, java",base
+169,Information Science and Engineering,2026,6.9,0,0,2,"python, sql, Etl, AWS, Java, Arduino",base
+170,Computer Science and Engineering,2028,7.7,1,3,1,"Manual Testing, api testing, jira, Apache Spark",base
+171,Information Science and Engineering,2027,7.6,0,0,0,"rest api, django, Html, ansys",base
+172,Artificial Intelligence and Machine Learning,2026,6.6,0,3,3,"machine-learning, docker, spring boot, Kubernetes",base
+173,Electronics and Communication Engineering,2026,7.0,0,3,2,"microcontrollers, rtos, Iot",base
+174,Information Science and Engineering,2025,6.3,2,4,1,"k8s, Typescript",base
+175,Information Science and Engineering,2026,7.5,0,1,0,"Python, Mlops, docker, Etl, bash",base
+176,Electronics and Communication Engineering,2026,7.2,0,0,0,"Java, spring boot",base
+177,Electronics and Communication Engineering,2025,7.1,2,5,0,"Iot, Rtos, Arduino, Manufacturing, Java",base
+178,Computer Science and Engineering,2026,6.5,0,4,1,"javascript, Html, css, typescript, Ui Design",base
+179,Computer Science and Engineering,2025,6.2,2,0,2,pandas,base
+180,Computer Science and Engineering,2025,7.9,1,2,0,"manual testing, Java, spring boot",base
+181,Mechanical Engineering,2026,6.1,0,3,0,"Solidworks, manufacturing, Api Testing",base
+182,Electronics and Communication Engineering,2025,8.4,0,3,0,"rtos, pcb design, arduino, Linux",base
+183,Mechanical Engineering,2025,6.5,2,5,2,"Solidworks, Manufacturing",base
+184,Mechanical Engineering,2027,8.6,0,4,0,"pandas, Sql, Git",base
+185,Information Science and Engineering,2027,8.1,0,5,2,"python3, sql, system design, Linux, bash",base
+186,Artificial Intelligence and Machine Learning,2028,8.7,0,3,0,"Python, sql, Data Visualization, six sigma, Langchain, prompt engineering, Retrieval Augmented Generation",base
+187,Computer Science and Engineering,2027,8.1,0,5,2,"Machine Learning, Mlops, docker, Deep Learning",base
+188,Electronics and Communication Engineering,2025,7.2,0,5,1,"Docker, aws, ci/cd, Terraform, bash, spring boot, Pcb Design",base
+189,Information Science and Engineering,2027,6.7,0,0,1,"docker, ci/cd, terraform, bash, ansys",base
+190,Artificial Intelligence and Machine Learning,2026,7.9,1,3,3,"sql, Cad",base
+191,Information Science and Engineering,2025,7.2,1,3,0,"Sql, rest apis, Django",base
+192,Computer Science and Engineering,2028,6.9,2,5,3,"Git, System Design, jira",base
+193,Artificial Intelligence and Machine Learning,2026,5.9,1,5,2,"deep learning, pytorch",base
+194,Information Science and Engineering,2028,8.4,0,3,0,"Python, deep learning, Docker",base
+195,Electronics and Communication Engineering,2025,8.2,2,0,1,"Machine Learning, Deep Learning, pytorch, aws, Pcb Design",base
+196,Mechanical Engineering,2027,7.4,0,3,0,"Sql, Arduino",base
+197,Computer Science and Engineering,2027,7.1,0,2,1,"machine learning, pytorch",base
+198,Computer Science and Engineering,2025,8.1,1,1,0,"Py, Sql, Apache Spark, etl, AWS",base
+199,Computer Science and Engineering,2026,7.0,1,0,0,"Java, sql, django, System Design",base
+200,Computer Science and Engineering,2028,8.4,0,3,0,"rest apis, Git, System Design, cad",base
+201,Artificial Intelligence and Machine Learning,2026,8.0,1,3,1,"Python, deep learning, mlops, docker, Pcb Design",base
+202,Electronics and Communication Engineering,2026,6.1,0,5,0,"css, Git, terraform, api testing",base
+203,Electronics and Communication Engineering,2026,6.8,0,3,0,"Embedded C, Rtos, pcb design, html, six sigma",base
+204,Information Science and Engineering,2026,7.4,0,3,0,Data Visualization,base
+205,Artificial Intelligence and Machine Learning,2026,,0,5,1,"Statistics, machine-learning",base
+206,Mechanical Engineering,2026,7.7,0,5,1,"sql, Apache Spark, Airflow, Data Warehousing, linux",base
+207,Electronics and Communication Engineering,2027,6.7,1,0,0,"Embedded C, Pcb Design, Cad",base
+208,Information Science and Engineering,2025,7.3,0,0,1,"Python, Mlops, Docker, RAG, Prompt Engineering, Vector Databases",base
+209,Electronics and Communication Engineering,2027,6.9,0,4,0,Git,base
+210,Artificial Intelligence and Machine Learning,2026,8.0,0,0,3,"javascript, Css",base
+211,Artificial Intelligence and Machine Learning,2027,7.9,0,5,1,"Sql, Airflow, data warehousing, data visualization",base
+212,Computer Science and Engineering,2026,9.6,0,5,1,"Python, sql, Spring Boot, System Design",base
+213,Electronics and Communication Engineering,2025,7.2,0,5,3,"Apache Spark, airflow, Amazon Web Services, Python, terraform",base
+214,Information Science and Engineering,2026,6.2,0,3,1,"Python, Sql, System Design",base
+215,Mechanical Engineering,2028,6.9,2,2,1,"Cad, solidworks",base
+216,Information Science and Engineering,2028,7.2,0,3,0,"mlops, docker, Deep Learning, Arduino",base
+217,Information Science and Engineering,2028,8.0,0,0,0,"Javascript, html, Typescript",base
+218,Mechanical Engineering,2025,8.5,0,4,3,"manual testing, test automation, api testing, Sql, ci/cd",base
+219,Electronics and Communication Engineering,2028,8.1,0,3,0,"apache spark, airflow, data warehousing, html",base
+220,Electronics and Communication Engineering,2026,5.5,0,1,0,"javascript, react, Ui Design, airflow",base
+221,Computer Science and Engineering,2026,5.6,2,0,2,"Python, machine-learning, pytorch, mlops, Docker",base
+222,Artificial Intelligence and Machine Learning,2028,6.1,0,0,0,"Statistics, Data Visualization, Manual Testing, Kubernetes",base
+223,Computer Science and Engineering,2025,8.6,0,4,1,"git, Solidworks",base
+224,Mechanical Engineering,2028,6.3,0,0,0,"cad, ansys",base
+225,Computer Science and Engineering,2027,7.4,0,5,1,"iot, Pcb Design, Bash, Spark",base
+226,Electronics and Communication Engineering,2025,7.3,2,2,0,java,base
+227,Artificial Intelligence and Machine Learning,2026,6.9,0,1,0,"docker, Aws, terraform, Pandas",base
+228,Electronics and Communication Engineering,2026,6.7,0,0,0,"Airflow, ui design",base
+229,Artificial Intelligence and Machine Learning,2026,6.4,0,1,2,"python, Sql, django, system design, React",base
+230,Artificial Intelligence and Machine Learning,2026,8.1,2,1,0,"ML, Docker, css",base
+231,Artificial Intelligence and Machine Learning,2028,8.4,0,2,0,ML,base
+232,Electronics and Communication Engineering,2028,8.2,0,1,2,"Microcontrollers, embedded c, Six Sigma",base
+233,Electronics and Communication Engineering,2028,8.9,1,4,0,microcontrollers,base
+234,Information Science and Engineering,2028,7.0,0,2,3,"airflow, Amazon Web Services, data visualization, Pandas",base
+235,Computer Science and Engineering,2025,7.4,1,0,3,"Html, Css, typescript, Data Visualization",base
+236,Computer Science and Engineering,2025,7.9,1,1,0,"Python, sql, Etl",base
+237,Electronics and Communication Engineering,2027,7.3,1,3,0,"embedded-c, Microcontrollers, arduino, React, iot",base
+238,Information Science and Engineering,2027,7.5,2,2,2,"Sql, Airflow, AWS, Manual Testing, java",base
+239,Computer Science and Engineering,2025,6.4,1,3,0,"JavaScript, ReactJS, html, git, langchain, vector databases, prompt engineering",base
+240,Electronics and Communication Engineering,2028,8.1,0,1,0,"python, Sql, Spring Boot, git, embedded-c",base
+241,Electronics and Communication Engineering,2027,6.5,0,2,1,"embedded-c, iot, rtos",base
+242,Computer Science and Engineering,2025,6.6,2,0,1,"python3, Statistics, Pandas, sql, etl, Typescript",base
+243,Artificial Intelligence and Machine Learning,2027,7.1,0,2,0,"Docker, Ci/Cd, terraform, Bash",base
+244,Artificial Intelligence and Machine Learning,2027,6.9,0,5,2,"sql, REST, git, ansys, spring boot",base
+245,Computer Science and Engineering,2027,5.0,1,2,0,"React, html, Git, selenium, terraform",base
+246,Mechanical Engineering,2025,7.8,0,0,0,"Manufacturing, Six Sigma, Iot, terraform",base
+247,Computer Science and Engineering,2027,6.5,0,0,0,"linux, Terraform, Data Warehousing",base
+248,Mechanical Engineering,2026,7.4,0,1,1,"Cad, Manufacturing, Ansys",base
+249,Computer Science and Engineering,2028,6.3,1,5,0,"Java, Django, spring boot, typescript",base
+250,Computer Science and Engineering,2027,6.3,1,0,0,"React, ui design, git, Django, cad",base
+251,Mechanical Engineering,2025,7.1,1,1,2,"Solidworks, cad, Data Warehousing, ansys",base
+252,Artificial Intelligence and Machine Learning,2028,8.0,0,3,0,"django, git, System Design, aws, etl",base
+253,Computer Science and Engineering,2028,,1,4,2,"pytorch, Docker, api testing",base
+254,Artificial Intelligence and Machine Learning,2025,8.4,2,2,1,mlops,base
+255,Information Science and Engineering,2028,8.1,1,4,3,"Manual Testing, Java, Api Testing, aws",base
+256,Computer Science and Engineering,2026,8.1,0,2,1,"Java, Git, system design",base
+257,Computer Science and Engineering,2025,8.2,2,3,0,"aws, Ci/Cd, terraform, Apache Spark",base
+258,Information Science and Engineering,2028,5.9,2,5,3,"test automation, java, Api Testing, Jira, arduino",base
+259,Computer Science and Engineering,2025,8.6,0,4,1,"docker, aws, terraform, k8s, Arduino",base
+260,Computer Science and Engineering,2026,7.6,1,4,3,"Css, ui design, Git, Etl, test automation",base
+261,Artificial Intelligence and Machine Learning,2028,7.5,1,2,1,"Python, Statistics, machine-learning, pandas",base
+262,Mechanical Engineering,2027,8.0,0,1,0,"rest apis, git, system design, iot, Machine Learning",base
+263,Mechanical Engineering,2025,7.0,1,4,0,"Cad, Manufacturing, six sigma, jira",base
+264,Information Science and Engineering,2027,6.7,0,4,0,"statistics, pandas, Data Visualization",base
+265,Computer Science and Engineering,2028,8.6,0,0,0,"linux, Terraform, Selenium, Html",base
+266,Computer Science and Engineering,2025,8.3,2,1,0,"python, Deep Learning, pytorch, solidworks",base
+267,Information Science and Engineering,2028,6.9,0,3,1,"Python, Machine Learning, Deep Learning, typescript",base
+268,Computer Science and Engineering,2028,7.5,0,1,0,"data visualization, Python, sql",base
+269,Electronics and Communication Engineering,2028,7.9,0,1,0,"python, Statistics, Pandas, Data Visualization, linux",base
+270,Computer Science and Engineering,2025,5.5,0,4,3,"python, Django, System Design, statistics, Microcontrollers",base
+271,Mechanical Engineering,2025,8.7,0,0,1,"solidworks, Six Sigma, data visualization, Pcb Design",base
+272,Artificial Intelligence and Machine Learning,2026,8.0,2,5,2,"python, machine learning, pytorch, Mlops, Docker",base
+273,Computer Science and Engineering,2025,6.7,1,0,1,"java, python, sql, Django, Manufacturing, six sigma",base
+274,Artificial Intelligence and Machine Learning,2028,8.0,0,0,2,"Docker, kubernetes, ci/cd, Bash, Microcontrollers, sql",base
+275,Mechanical Engineering,2028,6.4,0,2,0,"statistics, machine learning, Prompt Engineering",base
+276,Artificial Intelligence and Machine Learning,2026,7.3,2,5,1,"etl, python, Css, system design",base
+277,Artificial Intelligence and Machine Learning,2025,7.2,0,3,1,"python, machine learning, pytorch, Docker",base
+278,Electronics and Communication Engineering,2027,6.3,0,4,1,"Python, django, Prompt Engineering, vector databases",base
+279,Artificial Intelligence and Machine Learning,2028,7.4,1,3,1,"Machine Learning, Manufacturing, ansys",base
+280,Information Science and Engineering,2025,9.8,0,3,1,"python, Statistics, Sql",base
+281,Computer Science and Engineering,2026,7.4,1,3,3,"Python, Spark, data warehousing, html, django",base
+282,Artificial Intelligence and Machine Learning,2028,7.3,1,3,1,"PySpark, airflow",base
+283,Information Science and Engineering,2025,6.4,0,3,1,"javascript, Typescript, ui design, Sql, Kubernetes",base
+284,Computer Science and Engineering,2026,7.7,0,5,3,"Kubernetes, aws, cicd, Bash, Api Testing",base
+285,Computer Science and Engineering,2028,6.5,0,2,1,"Mlops, docker, ui design, Spark",base
+286,Mechanical Engineering,2025,8.5,0,3,2,"solidworks, six sigma, Python, pandas",base
+287,Computer Science and Engineering,2027,7.5,0,0,2,"sql, Data Warehousing, Spring Boot",base
+288,Electronics and Communication Engineering,2026,7.6,0,4,2,"python, Machine Learning, mlops, docker, manual testing",base
+289,Electronics and Communication Engineering,2028,8.7,1,2,2,"embedded c, Microcontrollers, iot, rtos, Pcb Design, Arduino",base
+290,Artificial Intelligence and Machine Learning,2027,6.2,0,5,2,"deep learning, pytorch, docker, ansys, Test Automation",base
+291,Artificial Intelligence and Machine Learning,2025,7.8,0,4,2,"rest apis, spring boot, Django, git",base
+292,Artificial Intelligence and Machine Learning,2026,8.1,0,4,0,"Java, Spring Boot, django, system design",base
+293,Computer Science and Engineering,2025,8.9,0,5,2,"Machine Learning, Mlops, Docker",base
+294,Information Science and Engineering,2027,7.5,2,1,1,"Statistics, machine learning, aws",base
+295,Computer Science and Engineering,2025,6.4,0,3,0,"JS, Html, git, Cad",base
+296,Mechanical Engineering,2025,6.8,0,3,1,"Manual Testing, selenium, test automation, java, api testing",base
+297,Artificial Intelligence and Machine Learning,2028,6.8,0,2,0,"Python, sql, PySpark, airflow, AWS",base
+298,Electronics and Communication Engineering,2027,7.4,2,1,1,Pcb Design,base
+299,Information Science and Engineering,2026,7.4,1,1,0,"Python, Apache Spark, Amazon Web Services, Typescript",base
+300,Computer Science and Engineering,2026,8.7,0,1,3,"Manual Testing, Selenium, api testing, Jira",base
+301,Electronics and Communication Engineering,2028,8.0,0,1,0,"microcontrollers, rtos, arduino, embedded-c",base
+302,Mechanical Engineering,2025,5.3,1,4,1,"python, bash",base
+303,Computer Science and Engineering,2028,8.3,0,3,0,"Python, Statistics, Sql, Java",base
+304,Mechanical Engineering,2027,7.6,0,2,0,"python, sql, apache spark, Etl, Aws",base
+305,Computer Science and Engineering,2027,6.9,1,5,0,"Python, Deep Learning",base
+306,Electronics and Communication Engineering,2026,8.4,0,0,1,"PySpark, data warehousing, AWS, Microcontrollers",base
+307,Information Science and Engineering,2026,7.7,1,5,1,"python, machine-learning, pytorch, Mlops, Selenium",base
+308,Computer Science and Engineering,2028,7.8,0,2,1,"python3, Machine Learning, sql, html, Data Warehousing",base
+309,Information Science and Engineering,2025,7.5,2,2,2,"javascript, css, Spring Boot, pytorch",base
+310,Mechanical Engineering,2025,8.1,0,3,0,"python, pandas, sql",base
+311,Information Science and Engineering,2026,7.5,2,1,1,"JS, typescript, Ui Design, six sigma, pytorch",base
+312,Electronics and Communication Engineering,2028,7.8,0,5,0,"docker, kubernetes, Aws, ci/cd, terraform, bash, Api Testing, react",base
+313,Computer Science and Engineering,2027,9.2,0,0,1,"python, Machine Learning, docker, Pytorch",base
+314,Electronics and Communication Engineering,2025,8.0,0,4,0,"Java, python, Spring Boot, System Design",base
+315,Computer Science and Engineering,2027,7.5,1,3,1,"JS, pandas, django",base
+316,Mechanical Engineering,2027,8.3,1,0,0,"Six Sigma, Microcontrollers",base
+317,Electronics and Communication Engineering,2028,7.9,0,0,0,"javascript, Ui Design, api testing",base
+318,Information Science and Engineering,2026,8.1,0,3,0,"python, Deep Learning, pytorch, Test Automation",base
+319,Computer Science and Engineering,2026,8.5,2,5,1,"Html, css, Ui Design, git, Ansys",base
+320,Computer Science and Engineering,2026,7.8,0,5,2,"Linux, Amazon Web Services",base
+321,Computer Science and Engineering,2025,5.8,0,3,3,"Spark, airflow, Typescript",base
+322,Electronics and Communication Engineering,2025,8.1,0,4,2,"python, Machine Learning, Pandas, data visualization, microcontrollers",base
+323,Electronics and Communication Engineering,2026,7.6,0,0,0,"Py, Data Visualization",base
+324,Artificial Intelligence and Machine Learning,2026,8.6,1,5,1,"Java, python, Sql, Rest Apis, Git, Api Testing, PySpark",base
+325,Computer Science and Engineering,2025,7.8,1,1,1,"statistics, Pandas, sql, Data Visualization",base
+326,Electronics and Communication Engineering,2027,6.9,0,4,1,"Statistics, sql, ML, bash",base
+327,Artificial Intelligence and Machine Learning,2025,8.3,2,4,2,"java, Django, System Design",base
+328,Information Science and Engineering,2026,6.3,0,5,0,"Apache Spark, Data Warehousing, aws, kubernetes",base
+329,Information Science and Engineering,2025,7.3,2,3,1,"Javascript, react, html, Css, Typescript, Ui Design, git",base
+330,Computer Science and Engineering,2028,,0,5,1,"python, machine learning, DL, Pytorch, mlops, Docker, Iot, Manual Testing",base
+331,Mechanical Engineering,2025,7.9,1,5,0,"Solidworks, six sigma",base
+332,Artificial Intelligence and Machine Learning,2025,8.7,0,0,0,"manual testing, test automation, Java, rag",base
+333,Computer Science and Engineering,2028,8.2,0,2,1,"Java, Rest Apis, django, Pandas",base
+334,Mechanical Engineering,2025,6.5,0,4,1,"Cad, Solidworks, Six Sigma, Amazon Web Services",base
+335,Electronics and Communication Engineering,2026,6.9,0,1,0,"Iot, Arduino, Solidworks, Deep Learning",base
+336,Computer Science and Engineering,2026,7.8,0,2,1,"machine-learning, docker",base
+337,Artificial Intelligence and Machine Learning,2025,8.9,1,4,0,"python, Etl",base
+338,Computer Science and Engineering,2027,6.9,1,3,0,"sql, rest apis, spring boot, django, Test Automation, manufacturing",base
+339,Information Science and Engineering,2025,7.1,0,4,2,machine learning,base
+340,Information Science and Engineering,2027,6.0,2,5,0,"Html, Typescript, Terraform",base
+341,Electronics and Communication Engineering,2026,6.7,0,0,2,"microcontrollers, iot, Pcb Design, Arduino, Sql",base
+342,Computer Science and Engineering,2025,7.4,1,0,0,"Sql, rest apis, Spring Boot, Git, microcontrollers",base
+343,Computer Science and Engineering,2027,6.9,1,1,0,"Sql, Airflow, aws",base
+344,Computer Science and Engineering,2026,7.0,1,5,2,"python, rest api, Spring Boot, git",base
+345,Electronics and Communication Engineering,2028,7.5,2,0,1,"microcontrollers, pcb design, Arduino, rest api",base
+346,Computer Science and Engineering,2026,6.7,1,4,1,"Python, Sql, Rest Apis, django, Git, system design, Typescript, rtos",base
+347,Electronics and Communication Engineering,2027,8.2,0,1,2,"bash, React, Airflow",base
+348,Information Science and Engineering,2026,7.7,2,2,1,"Py, Apache Spark, react, solidworks",base
+349,Artificial Intelligence and Machine Learning,2028,8.2,1,3,0,"Python, Rest Apis, Bash, Ui Design",base
+350,Information Science and Engineering,2026,7.5,0,3,1,"linux, Docker, aws, terraform, Bash",base
+351,Mechanical Engineering,2027,6.5,1,4,3,"Solidworks, Ansys, six sigma, REST API",base
+352,Computer Science and Engineering,2026,8.7,0,0,2,"Python, Sql, git",base
+353,Information Science and Engineering,2025,6.3,0,1,1,"Terraform, rtos, AWS",base
+354,Artificial Intelligence and Machine Learning,2026,5.8,0,3,1,"Deep Learning, Docker",base
+355,Electronics and Communication Engineering,2026,8.4,0,3,0,"Embedded C, Rtos, Pcb Design, arduino",base
+356,Electronics and Communication Engineering,2027,6.5,0,1,0,"embedded c, Microcontrollers, iot, Arduino, Mlops",base
+357,Computer Science and Engineering,2025,8.0,0,0,1,"Java, rest apis, system design, html, python",base
+358,Artificial Intelligence and Machine Learning,2026,7.4,1,1,0,"python, Deep Learning, Mlops, Docker",base
+359,Mechanical Engineering,2026,,0,3,1,"PySpark, Airflow, Data Warehousing, Solidworks",base
+360,Computer Science and Engineering,2028,8.0,0,4,2,"linux, Mlops",base
+361,Computer Science and Engineering,2027,8.3,0,0,0,"Java, rest api, System Design, Solidworks",base
+362,Computer Science and Engineering,2028,6.7,1,1,0,"Docker, Kubernetes, ci/cd, bash",base
+363,Artificial Intelligence and Machine Learning,2026,6.9,0,2,2,"Statistics, machine-learning, Data Visualization, Pandas",base
+364,Artificial Intelligence and Machine Learning,2028,5.9,1,0,0,"Python, Sql, airflow, Amazon Web Services, Embedded C",base
+365,Computer Science and Engineering,2025,8.2,1,0,0,"statistics, Data Warehousing, system design",base
+366,Mechanical Engineering,2026,7.7,0,1,3,"solidworks, Six Sigma",base
+367,Information Science and Engineering,2028,6.6,2,1,2,"git, Test Automation",base
+368,Artificial Intelligence and Machine Learning,2026,6.8,1,5,0,"statistics, iot",base
+369,Computer Science and Engineering,2025,7.4,1,5,0,"java, sql, Rest Apis, Spring Boot, Django, system design, Ci/Cd, pcb design",base
+370,Information Science and Engineering,2028,8.5,0,3,2,"python, Machine Learning, Airflow",base
+371,Mechanical Engineering,2028,,0,3,1,"solidworks, six sigma, Kubernetes, Deep Learning",base
+372,Mechanical Engineering,2028,7.9,0,2,3,"Cad, Manufacturing, six sigma, Sql, Bash",base
+373,Computer Science and Engineering,2027,,0,0,2,"pytorch, Mlops, docker, data visualization, manual testing",base
+374,Computer Science and Engineering,2025,8.6,0,2,1,"data visualization, Machine Learning",base
+375,Information Science and Engineering,2028,6.7,0,3,0,"python, apache spark, Airflow, Etl, AWS",base
+376,Mechanical Engineering,2026,6.0,2,3,0,"rtos, Pcb Design, Arduino, Linux",base
+377,Electronics and Communication Engineering,2026,7.2,2,0,0,"manual testing, Api Testing",base
+378,Artificial Intelligence and Machine Learning,2026,7.7,1,4,0,"java, Django, git, manufacturing",base
+379,Artificial Intelligence and Machine Learning,2028,5.7,1,1,0,"React, typescript, Ui Design, git",base
+380,Computer Science and Engineering,2027,7.1,0,5,2,python,base
+381,Information Science and Engineering,2025,6.7,0,1,0,"Java, Sql, REST API, spring boot, django, System Design, Pandas",base
+382,Computer Science and Engineering,2025,6.8,1,0,1,"java, Python, sql, REST, spring boot, django, system design, Kubernetes",base
+383,Mechanical Engineering,2025,8.4,0,0,0,solidworks,base
+384,Computer Science and Engineering,2027,7.3,0,4,1,"python, sql, REST API, System Design, ansys, apache spark",base
+385,Computer Science and Engineering,2028,6.9,0,1,0,"python, Sql, PySpark, etl, Aws, deep learning, Rtos",base
+386,Electronics and Communication Engineering,2027,5.6,0,0,2,docker,base
+387,Mechanical Engineering,2027,6.3,1,4,0,"Solidworks, manufacturing",base
+388,Electronics and Communication Engineering,2025,7.2,0,4,2,"Selenium, Java, api testing",base
+389,Computer Science and Engineering,2025,,0,0,3,"Py, Sql, Apache Spark, Etl",base
+390,Computer Science and Engineering,2026,7.9,0,5,0,"machine learning, Sql",base
+391,Information Science and Engineering,2026,7.9,0,5,1,"react, ui design, git, prompt engineering, Retrieval Augmented Generation, Llm",base
+392,Mechanical Engineering,2028,7.8,2,1,1,"cad, Solidworks, Ansys, Six Sigma, CI-CD",base
+393,Artificial Intelligence and Machine Learning,2025,6.7,0,1,0,"Py, Airflow, Aws, typescript, manual testing, prompt engineering, Llm, Vector Databases",base
+394,Mechanical Engineering,2026,7.6,1,1,1,"python, Sql, Data Visualization, Mlops",base
+395,Computer Science and Engineering,2027,5.8,1,5,1,"Manual Testing, api testing",base
+396,Computer Science and Engineering,2025,6.8,0,4,1,"embedded c, Microcontrollers, arduino, Api Testing",base
+397,Electronics and Communication Engineering,2027,8.9,2,3,1,"embedded c, microcontrollers, iot, pcb design",base
+398,Information Science and Engineering,2025,5.3,0,5,2,"Statistics, machine learning, Sql",base
+399,Artificial Intelligence and Machine Learning,2028,5.1,0,1,0,"Spring Boot, Git",base
+400,Artificial Intelligence and Machine Learning,2025,7.4,1,5,1,etl,base
+401,Computer Science and Engineering,2028,7.3,0,3,0,"Python, Deep Learning, docker, rest apis, ui design",base
+402,Computer Science and Engineering,2027,8.3,1,2,1,"Docker, Aws, bash, React",base
+403,Mechanical Engineering,2027,8.8,0,1,1,"Manual Testing, selenium, ReactJS, rtos",base
+404,Electronics and Communication Engineering,2026,8.5,1,5,2,"Python, machine learning, docker",base
+405,Electronics and Communication Engineering,2025,7.4,0,1,3,"Selenium, test automation, python, ui design",base
+406,Electronics and Communication Engineering,2026,7.1,0,2,0,"Linux, Docker, kubernetes, Aws, terraform",base
+407,Artificial Intelligence and Machine Learning,2025,7.0,0,0,1,"python, machine learning, Sql, terraform, Iot",base
+408,Mechanical Engineering,2025,7.8,2,1,1,"Ansys, machine learning",base
+409,Information Science and Engineering,2027,8.2,0,1,3,"airflow, Data Warehousing",base
+410,Computer Science and Engineering,2026,7.2,0,4,0,"Sql, rest apis, git, data visualization",base
+411,Computer Science and Engineering,2028,6.7,0,4,2,"apache spark, airflow, Aws, Python",base
+412,Electronics and Communication Engineering,2028,6.9,2,0,0,"Manual Testing, Test Automation, Api Testing, Jira, git",base
+413,Computer Science and Engineering,2025,6.6,1,5,0,"react, css, typescript, Pcb Design",base
+414,Computer Science and Engineering,2027,6.6,1,0,0,"sql, etl, Spring Boot",base
+415,Mechanical Engineering,2026,7.9,1,1,3,"Solidworks, six sigma",base
+416,Computer Science and Engineering,2025,7.3,1,3,3,"Py, machine-learning, pandas, Sql, Docker, ci/cd",base
+417,Mechanical Engineering,2026,7.4,1,5,0,"cad, solidworks, manufacturing, Six Sigma, Rest Apis",base
+418,Mechanical Engineering,2028,7.3,0,4,1,"cad, manufacturing, Ansys, Rest Apis, Data Warehousing",base
+419,Mechanical Engineering,2025,7.3,0,3,1,"Ansys, Python",base
+420,Electronics and Communication Engineering,2027,7.9,0,0,0,"docker, System Design, REST API",base
+421,Electronics and Communication Engineering,2028,,1,5,3,"Deep Learning, Pytorch, mlops, docker, spring boot, Etl",base
+422,Mechanical Engineering,2027,8.6,0,2,3,"solidworks, cad, Git, Api Testing",base
+423,Mechanical Engineering,2025,7.7,1,5,1,"manufacturing, pcb design",base
+424,Electronics and Communication Engineering,2026,8.7,0,3,0,"machine learning, docker, linux",base
+425,Information Science and Engineering,2026,7.0,1,3,2,"Python, Apache Spark",base
+426,Artificial Intelligence and Machine Learning,2026,7.6,1,5,0,"java, Python, sql, Django, Git, system design, Spring Boot, Manual Testing",base
+427,Electronics and Communication Engineering,2025,6.6,2,1,0,"Statistics, machine learning, pandas, Sql, data visualization, Bash",base
+428,Computer Science and Engineering,2027,7.0,0,1,1,"Machine Learning, Mlops, Docker, Terraform",base
+429,Information Science and Engineering,2028,8.1,2,4,0,"Python, sql",base
+430,Information Science and Engineering,2028,9.0,1,5,0,"Py, statistics, Machine Learning, pandas, sql, Data Visualization",base
+431,Information Science and Engineering,2027,7.0,1,5,0,"Statistics, pandas, data visualization",base
+432,Computer Science and Engineering,2027,6.6,0,4,0,System Design,base
+433,Information Science and Engineering,2028,6.5,1,4,0,sql,base
+434,Computer Science and Engineering,2028,7.4,2,1,1,"python, Machine Learning, ci/cd",base
+435,Mechanical Engineering,2027,7.9,1,4,0,"Cad, solidworks, Etl, system design",base
+436,Computer Science and Engineering,2025,6.7,1,1,1,"Java, Sql, django, system design, api testing",base
+437,Electronics and Communication Engineering,2028,6.8,0,3,2,"aws, CI-CD, terraform, manufacturing, Pcb Design",base
+438,Electronics and Communication Engineering,2025,7.9,0,3,3,"Linux, k8s, bash, Prompt Engineering, Vector Databases, Rag",base
+439,Electronics and Communication Engineering,2027,7.8,0,4,2,"Embedded C, Microcontrollers, Iot, Rtos, pcb design, typescript",base
+440,Mechanical Engineering,2028,7.4,1,1,0,"Solidworks, ansys, jira",base
+441,Electronics and Communication Engineering,2026,8.4,0,1,0,"microcontrollers, Pcb Design, arduino",base
+442,Computer Science and Engineering,2028,5.0,0,4,2,"html, css, git",base
+443,Mechanical Engineering,2026,6.6,1,4,1,"Embedded C, Arduino, Solidworks",base
+444,Artificial Intelligence and Machine Learning,2027,8.3,1,4,1,"python, Machine Learning, pandas, Sql",base
+445,Mechanical Engineering,2026,5.5,0,1,2,"Apache Spark, airflow, data warehousing, typescript",base
+446,Information Science and Engineering,2028,6.9,0,5,2,Python,base
+447,Computer Science and Engineering,2025,7.1,0,5,0,"Py, apache spark, Airflow, etl, aws, django, Javascript",base
+448,Artificial Intelligence and Machine Learning,2026,7.4,1,1,1,"Statistics, Machine Learning, pandas, sql, DL, Etl",base
+449,Electronics and Communication Engineering,2027,6.8,0,5,2,"Embedded C, iot, Terraform, pandas",base
+450,Electronics and Communication Engineering,2026,9.2,0,3,1,"Mlops, Docker",base
+451,Computer Science and Engineering,2027,8.0,0,0,0,"sql, spring boot, django, git, ansys",base
+452,Computer Science and Engineering,2026,7.6,1,0,0,"Aws, Terraform",base
+453,Artificial Intelligence and Machine Learning,2028,6.6,1,4,0,etl,base
+454,Mechanical Engineering,2027,8.9,1,4,1,"Apache Spark, Airflow, linux, Git",base
+455,Artificial Intelligence and Machine Learning,2026,,0,0,0,"machine learning, Pytorch",base
+456,Computer Science and Engineering,2025,,1,2,0,"docker, Langchain, prompt engineering",base
+457,Computer Science and Engineering,2028,8.1,0,4,3,"python, deep learning, Pytorch, Docker, embedded-c, langchain",base
+458,Information Science and Engineering,2027,8.2,0,0,2,"Docker, Amazon Web Services, Ci/Cd, terraform, machine learning",base
+459,Computer Science and Engineering,2027,,1,2,0,"Manual Testing, Test Automation, api testing",base
+460,Electronics and Communication Engineering,2026,7.7,0,0,0,"Django, System Design, pandas, apache spark",base
+461,Electronics and Communication Engineering,2028,6.8,0,5,3,"Embedded C, rtos, Arduino, React.js, Terraform",base
+462,Information Science and Engineering,2027,7.2,1,1,1,"typescript, ui design, Git, Ci/Cd",base
+463,Computer Science and Engineering,2025,8.0,0,5,3,"Java, Python, Rest Apis, Spring Boot, git, iot, Large Language Models, prompt engineering, rag",base
+464,Mechanical Engineering,2027,8.3,1,1,0,"python, django, git, Linux",base
+465,Mechanical Engineering,2028,6.4,1,5,1,"Solidworks, Six Sigma, Java, css",base
+466,Electronics and Communication Engineering,2025,7.9,1,3,1,"Statistics, data visualization, Typescript, microcontrollers",base
+467,Computer Science and Engineering,2028,7.4,0,5,2,"python3, Airflow, etl, Typescript",base
+468,Electronics and Communication Engineering,2026,7.0,0,5,0,"linux, k8s, Ci/Cd, terraform, Test Automation",base
+469,Electronics and Communication Engineering,2027,7.8,0,5,0,"embedded c, microcontrollers, iot, Pcb Design, System Design, Cad",base
+470,Mechanical Engineering,2026,9.5,0,1,1,"Cad, Six Sigma, deep learning, Html",base
+471,Mechanical Engineering,2026,7.2,2,5,1,"cad, solidworks",base
+472,Computer Science and Engineering,2025,7.9,0,0,1,"python, pytorch, mlops, Docker, machine learning, airflow",base
+473,Computer Science and Engineering,2028,7.3,0,4,3,"Java, python, Typescript",base
+474,Computer Science and Engineering,2028,7.0,1,4,1,"python3, machine learning, Pytorch",base
+475,Electronics and Communication Engineering,2028,7.4,0,3,2,"python, sql, apache spark, etl, Amazon Web Services",base
+476,Electronics and Communication Engineering,2025,6.4,0,0,1,"embedded c, Iot, Arduino, javascript, Test Automation, RAG, Vector Databases, Prompt Engineering",base
+477,Computer Science and Engineering,2027,6.7,1,4,2,"Py, ML",base
+478,Mechanical Engineering,2025,9.6,1,4,1,"cad, Solidworks, Manufacturing, Six Sigma, bash",base
+479,Electronics and Communication Engineering,2028,6.6,2,1,1,"Python, DL, pytorch, Mlops, cad",base
+480,Electronics and Communication Engineering,2026,6.8,2,2,3,"pcb design, iot, Solidworks",base
+481,Computer Science and Engineering,2026,7.8,0,3,3,"Python, pandas, data visualization",base
+482,Information Science and Engineering,2028,8.2,0,5,2,"Sql, data visualization, Kubernetes",base
+483,Artificial Intelligence and Machine Learning,2027,6.4,0,2,1,"python, Machine Learning, sql, data visualization, Manufacturing, Django",base
+484,Mechanical Engineering,2025,7.9,1,0,0,"selenium, Test Automation, Java, jira",base
+485,Information Science and Engineering,2028,8.1,1,3,0,"Py, Rest Apis, spring boot, Django, git",base
+486,Artificial Intelligence and Machine Learning,2028,7.1,1,1,0,"Javascript, react, css, Ui Design, selenium",base
+487,Artificial Intelligence and Machine Learning,2027,7.8,1,5,0,"django, system design, Kubernetes",base
+488,Electronics and Communication Engineering,2027,6.7,1,0,2,"Sql, data visualization",base
+489,Computer Science and Engineering,2025,7.7,0,2,2,"python, REST, django, Css, git",base
+490,Information Science and Engineering,2026,8.1,0,4,2,"python, Statistics, pandas, Solidworks, Cad",base
+491,Computer Science and Engineering,2026,6.4,0,4,2,"Java, django, Git, System Design",base
+492,Electronics and Communication Engineering,2027,7.6,0,1,0,"embedded c, microcontrollers, Rtos, Arduino",base
+493,Mechanical Engineering,2027,7.4,0,5,1,"airflow, etl",base
+494,Mechanical Engineering,2027,7.4,0,5,3,"cad, manufacturing, Jira",base
+495,Information Science and Engineering,2028,7.7,0,0,0,"Python, pandas",base
+496,Electronics and Communication Engineering,2028,7.3,0,0,1,"Java, sql, spring boot, git, system design",base
+497,Computer Science and Engineering,2025,7.3,0,3,0,"statistics, machine learning, Pandas, Sql, Data Visualization, spring boot, Ansys",base
+498,Electronics and Communication Engineering,2027,6.4,0,4,3,"Microcontrollers, Arduino",base
+499,Computer Science and Engineering,2026,8.7,1,5,2,"Python, rest api, Spring Boot, System Design, mlops",base
+500,Information Science and Engineering,2026,6.9,0,0,2,"spring boot, Django, Git, Deep Learning",base

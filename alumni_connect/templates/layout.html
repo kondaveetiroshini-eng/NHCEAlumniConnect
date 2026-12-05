@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% from "components/avatar.html" import avatar %}
+{% block title %}{{ title }} | NHCE Alumni Connect{% endblock %}
+{% block color_scheme %}light{% endblock %}
+{% block styles %}<link rel="stylesheet" href="{{ url_for('static', filename='css/work.css') }}">{% endblock %}
+{% block body_attributes %} class="work-body auth-theme"{% if current_user.is_authenticated and config.get('LIVE_UPDATES_ENABLED', True) %} data-live="1"{% endif %}{% endblock %}
+{% macro nav_link(endpoint, label) %}<a href="{{ url_for(endpoint) }}"{% if request.endpoint == endpoint %} aria-current="page"{% endif %}>{{ label }}</a>{% endmacro %}
+{% macro section_link(blueprint, label) %}<a href="{{ url_for(blueprint ~ '.index') }}"{% if request.blueprint == blueprint %} aria-current="page"{% endif %}>{{ label }}</a>{% endmacro %}
+{% block content %}
+<header class="work-header">
+  <a class="work-brand" href="{{ url_for('main.landing') }}"><span>NHCE Alumni Connect</span></a>
+  <nav class="account-nav" aria-label="Account">
+    {% if current_user.is_authenticated %}
+      <a class="bell" href="{{ url_for('notifications.index') }}" aria-label="Notifications: {{ unread_notifications }} unread"{% if request.blueprint == 'notifications' %} aria-current="page"{% endif %}>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2a6 6 0 0 0-6 6v3.6l-1.7 3.4A1 1 0 0 0 5.2 16.5h13.6a1 1 0 0 0 .9-1.5L18 11.6V8a6 6 0 0 0-6-6Zm0 21a3 3 0 0 0 2.8-2H9.2A3 3 0 0 0 12 23Z" fill="currentColor"/></svg>
+        <span class="bell-count"{% if not unread_notifications %} hidden{% endif %}>{{ unread_notifications }}</span>
+      </a>
+      <span class="muted account-name">{% if current_user.profile %}{{ avatar(current_user, 'xs') }}{% endif %}{{ current_user.name }} &middot; {{ current_user.role | title }}</span>
+      <form method="post" action="{{ url_for('auth.logout') }}" class="logout-form">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <button class="work-button secondary" type="submit">Sign out</button>
+      </form>
+    {% else %}
+      {{ nav_link('main.landing', 'Home') }}
+      <a href="{{ url_for('auth.login', role='alumni') }}">Alumni sign in</a>
+      <a href="{{ url_for('auth.login', role='student') }}">Student sign in</a>
+    {% endif %}
+  </nav>
+</header>
+{% if current_user.is_authenticated %}
+<nav class="work-nav" aria-label="Main">
+  {% if current_user.role == 'admin' %}
+    {{ nav_link('admin.dashboard', 'Dashboard') }}{{ nav_link('admin.members', 'Members') }}
+    {{ nav_link('admin.departments', 'Departments') }}{{ nav_link('forum.index', 'Forum') }}
+    {{ nav_link('directory.index', 'Find alumni') }}{{ section_link('jobs', 'Jobs') }}{{ section_link('events', 'Events') }}
+    {{ nav_link('admin.ml_health', 'ML health') }}
+  {% elif current_user.is_approved %}
+    {{ section_link('feed', 'Home') }}
+    {{ nav_link('forum.index', 'Forum') }}
+    {% if current_user.role == 'student' %}{{ nav_link('forum.ask', 'Ask a question') }}{% endif %}
+    {% if current_user.role == 'student' %}{{ nav_link('directory.index', 'Find alumni') }}{% endif %}
+    {{ section_link('jobs', 'Jobs') }}{{ section_link('events', 'Events') }}{{ section_link('sessions', 'Sessions') }}
+    <a href="{{ url_for('connections.index') }}"{% if request.blueprint == 'connections' %} aria-current="page"{% endif %}>Connections{% if pending_requests %} <span class="tag">{{ pending_requests }} new</span>{% endif %}</a>
+    {{ nav_link('profile.edit', 'My profile') }}
+  {% else %}
+    {{ nav_link('profile.edit', 'My profile') }}
+  {% endif %}
+</nav>
+{% endif %}
+<main id="main" class="work-main {% block main_class %}{% endblock %}" tabindex="-1">
+  {% for message in get_flashed_messages() %}<p class="notice" role="status">{{ message }}</p>{% endfor %}
+  {% block page %}{% endblock %}
+</main>
+<footer class="work-footer"><p>Independent academic prototype. Not an official NHCE service. Records marked "Sample" are fictional.</p></footer>
+{% endblock %}

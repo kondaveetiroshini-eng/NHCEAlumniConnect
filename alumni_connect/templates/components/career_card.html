@@ -1,0 +1,29 @@
+{# Career path card body; rendered inside #career-card on My profile and by /profile/career-preview. #}
+{% if career.state == 'ok' %}
+  <ul class="score-list" aria-label="Likely career paths">
+    {% for item in career.predictions %}
+    {% set percent = (item.probability * 100) | round | int %}
+    <li class="score-item">
+      <span class="score-label">{{ item.role }}</span>
+      <meter min="0" max="100" value="{{ percent }}" aria-label="{{ item.role }} {{ percent }} percent">{{ percent }}%</meter>
+      <span class="score-value">{{ percent }}%</span>
+    </li>
+    {% endfor %}
+  </ul>
+  {% if career.skill_gaps %}
+  <h3 class="score-subheading">Improve your chances for {{ career.target_role }}</h3>
+  <ul class="value-list">
+    {% for gap in career.skill_gaps %}
+    <li>Add <strong>{{ gap.skill }}</strong>: {{ ((gap.new_probability - gap.gain) * 100) | round | int }}% &rarr; {{ (gap.new_probability * 100) | round | int }}%</li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+  <p class="record-action"><a class="work-button secondary" href="{{ url_for('directory.index', role=career.target_role) }}">Find mentors for {{ career.target_role }}</a></p>
+  <p class="field-hint">Predicted from the profiles of alumni with similar skills (model version {{ career.model_version }}). A guide, not a guarantee.</p>
+{% elif career.state == 'needs_skills' %}
+  <p class="muted">Add your skills above to see the careers alumni with similar skills went into.</p>
+{% elif career.state == 'invalid' %}
+  <p class="muted">Fix the highlighted fields above to update your career path.</p>
+{% else %}
+  <p class="muted">Career suggestions are temporarily unavailable. Your profile still saves normally.</p>
+{% endif %}

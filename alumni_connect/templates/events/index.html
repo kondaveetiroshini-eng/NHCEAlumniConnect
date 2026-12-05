@@ -1,0 +1,29 @@
+{% extends "layout.html" %}
+{% set title = "Events" %}
+{% block page %}
+<header class="page-heading">
+  <h1>Events</h1>
+  <p class="page-description">Talks, webinars and meet-ups hosted by alumni. Times are India time.</p>
+  {% if can_host %}<p><a class="work-button" href="{{ url_for('events.create') }}">Host an event</a></p>{% endif %}
+</header>
+<nav class="filter-bar" aria-label="Event lists">
+  <a href="{{ url_for('events.index') }}"{% if not past %} aria-current="page"{% endif %}>Upcoming</a>
+  <a href="{{ url_for('events.index', past=1) }}"{% if past %} aria-current="page"{% endif %}>Past</a>
+</nav>
+<section class="work-section" aria-label="{{ 'Past' if past else 'Upcoming' }} events">
+  {% for event in page.items %}
+    <article class="record">
+      <h2><a href="{{ url_for('events.detail', event_id=event.id) }}">{{ event.title }}</a></h2>
+      <p class="record-meta">
+        <span class="tag">{{ event.starts_at | local('%a %d %b %Y, %H:%M') }}</span>
+        {{ event.location or 'Online' }} &middot; hosted by {{ event.host.name }} &middot; {{ event.rsvps | length }} going{% if event.capacity %} of {{ event.capacity }}{% endif %}
+        {% if event.id in going %}<span class="tag match-strong">You're going</span>{% endif %}
+        {% if event.is_cancelled %}<span class="tag tag-warning">Cancelled</span>{% endif %}
+      </p>
+    </article>
+  {% else %}
+    <div class="empty-state"><h2>No {{ 'past' if past else 'upcoming' }} events</h2><p>{% if can_host and not past %}Host one to share your experience.{% else %}Check back soon.{% endif %}</p></div>
+  {% endfor %}
+</section>
+{% include "components/pagination.html" %}
+{% endblock %}

@@ -1,0 +1,9 @@
+{% extends "layout.html" %}
+{% from "components/forms.html" import render_form with context %}
+{% block page %}
+<header class="page-heading">
+  <h1>{{ title }}</h1>
+  <p class="page-description">Students whose skills fit at least half of what you list are notified automatically.</p>
+</header>
+{{ render_form(form, prefix='job') }}
+{% endblock %}

@@ -1,0 +1,60 @@
+{% extends "layout.html" %}
+{% set title = "Connections" %}
+{% macro respond_button(item, action, label, style) %}
+<form class="inline-form" method="post" action="{{ url_for('connections.' ~ action, connection_id=item.id) }}">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <button class="work-button{{ ' secondary' if style == 'secondary' else '' }}" type="submit">{{ label }}</button>
+</form>
+{% endmacro %}
+{% block page %}
+<header class="page-heading">
+  <h1>Connections</h1>
+  <p class="page-description">{% if current_user.role == 'alumni' %}Students who want to talk with you privately. Accept to open a private message box.{% else %}Alumni you asked to connect with. Once they accept, you can message them privately.{% endif %}</p>
+</header>
+
+<section class="work-section" aria-labelledby="pending-title">
+  <h2 id="pending-title">{{ 'Requests waiting for you' if current_user.role == 'alumni' else 'Waiting for reply' }} ({{ pending | length }})</h2>
+  {% for item in pending %}
+    <article class="record">
+      {% if current_user.role == 'alumni' %}
+        {% set profile = item.student.profile %}
+        <h3>{{ item.student.name }}</h3>
+        <p class="record-meta">Student
+          {% if profile and profile.department %}&middot; {{ profile.department.name }}{% endif %}
+          {% if profile and profile.graduation_year %}&middot; Class of {{ profile.graduation_year }}{% endif %}
+          {% if profile and profile.skills %}&middot; {{ profile.skills }}{% endif %}
+          &middot; Sent {{ item.created_at | local }}</p>
+        <p class="post-body">{{ item.note }}</p>
+        <div class="action-row">{{ respond_button(item, 'accept', 'Accept', 'primary') }}{{ respond_button(item, 'decline', 'Decline', 'secondary') }}</div>
+      {% else %}
+        <h3><a href="{{ url_for('directory.detail', user_id=item.alumni_id) }}">{{ item.alumni.name }}</a></h3>
+        <p class="record-meta">Sent {{ item.created_at | local }} &middot; waiting for the alumni to accept</p>
+      {% endif %}
+    </article>
+  {% else %}
+    <div class="empty-state"><p>{% if current_user.role == 'alumni' %}No new requests.{% else %}No pending requests. Find an alumni and click "Connect".{% endif %}</p></div>
+  {% endfor %}
+</section>
+
+<section class="work-section" aria-labelledby="chats-title">
+  <h2 id="chats-title">Private conversations ({{ accepted | length }})</h2>
+  {% for item in accepted %}
+    {% set other = item.other_person(current_user) %}
+    {% set last = item.messages[-1] if item.messages else none %}
+    <article class="record">
+      <h3><a href="{{ url_for('connections.conversation', connection_id=item.id) }}">{{ other.name }}</a></h3>
+      <p class="record-meta">{% if last %}{{ 'You' if last.sender_id == current_user.id else last.sender.name }}: {{ last.body | truncate(80) }} &middot; {{ last.created_at | local }}{% else %}Connected {{ item.responded_at | local }} &middot; no messages yet{% endif %}</p>
+    </article>
+  {% else %}
+    <div class="empty-state"><p>No private conversations yet.</p></div>
+  {% endfor %}
+</section>
+
+{% if declined and current_user.role == 'student' %}
+<section class="work-section" aria-labelledby="declined-title">
+  <h2 id="declined-title">Not accepted</h2>
+  <p class="muted">These alumni are not available for private messages. You can still ask them in the forum.</p>
+  <ul class="value-list">{% for item in declined %}<li>{{ item.alumni.name }}</li>{% endfor %}</ul>
+</section>
+{% endif %}
+{% endblock %}

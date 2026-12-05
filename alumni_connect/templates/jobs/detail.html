@@ -1,0 +1,50 @@
+{% extends "layout.html" %}
+{% set title = job.title %}
+{% macro post_button(action, label, secondary=true) %}
+<form class="inline-form" method="post" action="{{ action }}">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <button class="work-button{{ ' secondary' if secondary else '' }}" type="submit">{{ label }}</button>
+</form>
+{% endmacro %}
+{% block page %}
+<p><a href="{{ url_for('jobs.index') }}">&larr; Back to jobs</a></p>
+<header class="page-heading">
+  <h1>{{ job.title }}</h1>
+  <p class="page-description">{{ job.company }}{% if job.location %} &middot; {{ job.location }}{% endif %}</p>
+  <p class="record-meta"><span class="tag">{{ job.kind }}</span> Posted by {{ job.poster.name }} on {{ job.created_at | local }}
+    {% if job.deadline %}&middot; apply by {{ job.deadline.strftime('%d %b %Y') }}{% endif %}
+    {% if not job.is_open %}<span class="tag tag-warning">Closed</span>{% endif %}
+    {% if job.is_hidden %}<span class="tag tag-warning">Hidden</span>{% endif %}</p>
+  {% if fit and job.skills %}
+  <div class="notice match-card" role="status">
+    <p><strong>Your fit: {{ (fit[0] * 100) | round | int }}%</strong>{% if fit[1] %} &middot; you have {{ fit[1] | join(', ') }}{% endif %}</p>
+    <p class="muted">Missing skills can be added on <a href="{{ url_for('profile.edit') }}">My profile</a> once you learn them.</p>
+  </div>
+  {% endif %}
+</header>
+<section class="work-section" aria-label="Job details">
+  <dl class="detail-list">
+    <div><dt>Skills wanted</dt><dd>{{ job.skills or 'Not specified' }}</dd></div>
+    <div><dt>Type</dt><dd>{{ job.kind }}</dd></div>
+  </dl>
+  <p class="post-body">{{ job.description }}</p>
+</section>
+<section class="work-section" aria-label="How to apply">
+  <h2>How to apply</h2>
+  {% if not job.is_open %}<p class="muted">This opening is closed.</p>
+  {% elif job.apply_url %}<p><a class="work-button" href="{{ job.apply_url }}" target="_blank" rel="noopener noreferrer nofollow">Apply on the company site</a></p>
+  {% elif job.poster.role == 'alumni' and current_user.role == 'student' %}
+    <p>Contact {{ job.poster.name }} through the site to ask about it.</p>
+    <p><a class="work-button" href="{{ url_for('directory.detail', user_id=job.poster_id) }}">Open {{ job.poster.name }}'s profile</a></p>
+  {% else %}<p class="muted">Ask about this opening in the <a href="{{ url_for('forum.index') }}">forum</a>.</p>{% endif %}
+</section>
+{% if can_manage or current_user.role == 'admin' %}
+<section class="work-section action-row" aria-label="Manage">
+  {% if can_manage %}
+    <a class="work-button secondary" href="{{ url_for('jobs.edit', job_id=job.id) }}">Edit</a>
+    {{ post_button(url_for('jobs.toggle_open', job_id=job.id), 'Reopen' if not job.is_open else 'Close applications') }}
+  {% endif %}
+  {% if current_user.role == 'admin' %}{{ post_button(url_for('jobs.toggle_hidden', job_id=job.id), 'Show again' if job.is_hidden else 'Hide') }}{% endif %}
+</section>
+{% endif %}
+{% endblock %}

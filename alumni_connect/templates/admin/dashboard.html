@@ -1,0 +1,29 @@
+{% extends "layout.html" %}
+{% set title = "Admin dashboard" %}
+{% block page %}
+<header class="page-heading"><h1>Admin dashboard</h1></header>
+<section class="work-section" aria-label="Summary">
+  <dl class="detail-list">{% for label, value in counts.items() %}<div><dt>{{ label }}</dt><dd>{{ value }}</dd></div>{% endfor %}</dl>
+</section>
+<section class="work-section" aria-labelledby="pending-title">
+  <h2 id="pending-title">Waiting for approval ({{ pending | length }})</h2>
+  {% for member in pending %}
+    <article class="record">
+      <h3>{{ member.name }}</h3>
+      <p class="record-meta">{{ member.role | title }} &middot; {{ member.email }} &middot; Registered {{ member.created_at | local }}
+        {% if member.profile and member.profile.department %}&middot; {{ member.profile.department.name }}{% endif %}
+        {% if member.profile and member.profile.graduation_year %}&middot; {{ member.profile.graduation_year }}{% endif %}</p>
+      <div class="action-row">
+        <form class="inline-form" method="post" action="{{ url_for('admin.approve', user_id=member.id) }}">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="work-button" type="submit">Approve</button>
+        </form>
+        <form class="inline-form" method="post" action="{{ url_for('admin.reject', user_id=member.id) }}">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="work-button secondary" type="submit">Reject</button>
+        </form>
+      </div>
+    </article>
+  {% else %}
+    <div class="empty-state"><h2>No registrations waiting</h2><p>New alumni and student sign-ups appear here.</p></div>
+  {% endfor %}
+</section>
+{% endblock %}

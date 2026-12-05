@@ -1,0 +1,102 @@
+{% extends "layout.html" %}
+{% set title = "ML health" %}
+{% macro state_tag(state) -%}
+  {%- set css = {"stable": "match-strong", "watch": "match-moderate", "drift": "match-low", "promoted": "match-strong",
+                 "rejected": "match-moderate"}.get(state, "") -%}
+  <span class="tag {{ css }}">{{ state | replace('_', ' ') }}</span>
+{%- endmacro %}
+{% block page %}
+<header class="page-heading">
+  <h1>ML health</h1>
+  <p class="page-description">Career-path and mentor-match models: which version is live, how much they are used, whether the data has drifted, and retraining history.</p>
+</header>
+
+<section class="work-section" aria-labelledby="models-title">
+  <h2 id="models-title">Live models</h2>
+  {% if service %}
+  <dl class="detail-list">
+    {% for name, info in service.models.items() %}
+    <div><dt>{{ name }}</dt><dd>{% if info.loaded %}Version {{ info.version }} (champion){% else %}Not trained yet{% endif %}</dd></div>
+    {% endfor %}
+  </dl>
+  {% else %}
+  <p class="notice notice-error" role="status">The ML service is not reachable, so students do not see career paths or match % right now. Start it with <code>uvicorn ml_service.main:app --port 8100</code>.</p>
+  {% endif %}
+</section>
+
+<section class="work-section" aria-labelledby="usage-title">
+  <h2 id="usage-title">Usage and feedback</h2>
+  <dl class="detail-list">
+    {% for name, counts in predictions.items() %}
+    <div><dt>{{ name }} predictions</dt><dd>{{ counts.total }} in total, {{ counts.week }} in the last 7 days</dd></div>
+    {% else %}
+    <div><dt>Predictions</dt><dd>None logged yet</dd></div>
+    {% endfor %}
+    <div><dt>Answered connection requests</dt><dd>{{ feedback.answered }}{% if feedback.since_retrain is not none %} ({{ feedback.since_retrain }} since the last retraining){% endif %}</dd></div>
+  </dl>
+  <p class="field-hint">Every accept or decline is real feedback. Retraining exports it from the database and learns from it.</p>
+</section>
+
+<section class="work-section" aria-labelledby="drift-title">
+  <h2 id="drift-title">Data drift</h2>
+  {% for key, result in drift.items() %}
+  <article class="record">
+    <h3>{{ result.model }} {{ state_tag(result.state) }}</h3>
+    <p class="record-meta">Checked {{ result.checked_at | replace('T', ' ') }} &middot; {{ result.current_rows }} recent predictions{% if result.reference_rows %} compared with {{ result.reference_rows }} training-time rows{% endif %}</p>
+    {% if result.message %}<p class="muted">{{ result.message }}</p>{% endif %}
+    {% if result.features %}
+    <table class="data-table">
+      <thead><tr><th>What is compared</th><th>PSI</th><th>Then</th><th>Now</th><th>Status</th></tr></thead>
+      <tbody>
+      {% for row in result.features %}
+        <tr><td>{{ row.feature }}</td><td>{{ row.psi if row.psi is not none else '-' }}</td>
+            <td>{{ row.reference_mean if row.reference_mean is defined else '' }}</td>
+            <td>{{ row.current_mean if row.current_mean is defined else '' }}</td><td>{{ state_tag(row.status) }}</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    {% endif %}
+    {% if result.skill_changes %}
+    <p class="record-meta">Biggest skill changes: {% for item in result.skill_changes %}{{ item.skill }} {{ (item.reference_share * 100) | round | int }}% &rarr; {{ (item.current_share * 100) | round | int }}%{% if not loop.last %} &middot; {% endif %}{% endfor %}</p>
+    {% endif %}
+  </article>
+  {% else %}
+  <div class="empty-state"><h2>No drift check yet</h2><p>Run a drift check to compare recent predictions with the training data.</p></div>
+  {% endfor %}
+  <p class="field-hint">PSI (Population Stability Index) below 0.1 is stable, 0.1&ndash;0.2 is worth watching, above 0.2 means drift.</p>
+</section>
+
+<section class="work-section" aria-labelledby="actions-title">
+  <h2 id="actions-title">Actions</h2>
+  {% if job %}
+  <p class="notice" role="status">{{ job.job }} is running (started {{ job.started_at | replace('T', ' ') }}). Refresh this page in a minute.</p>
+  {% endif %}
+  <div class="action-row">
+    {% for key, (label, _) in jobs.items() %}
+    <form class="inline-form" method="post" action="{{ url_for('admin.ml_run', job=key) }}">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <button class="work-button{% if key == 'drift' %} secondary{% endif %}" type="submit"{% if job %} disabled{% endif %}>{{ 'Check drift' if key == 'drift' else 'Retrain now' }}</button>
+    </form>
+    {% endfor %}
+  </div>
+  <p class="field-hint">Retraining exports the live data, trains new models, tests them against the current ones on the same data and only switches if the new model is better.</p>
+  {% if log_lines %}
+  <h3>Last {{ job_name }} output</h3>
+  <pre class="job-log">{{ log_lines | join('\n') }}</pre>
+  {% endif %}
+</section>
+
+<section class="work-section" aria-labelledby="history-title">
+  <h2 id="history-title">Retraining history</h2>
+  {% for entry in history %}
+  <article class="record">
+    <h3>{{ entry.model }} v{{ entry.challenger_version }} {{ state_tag(entry.decision) }}</h3>
+    <p class="record-meta">{{ entry.time | replace('T', ' ') }} &middot; {{ entry.reason }} &middot; {{ entry.algorithm }} &middot;
+      {{ entry.metric }}: {% if entry.champion_score is not none %}v{{ entry.previous_version }} {{ '%.3f' | format(entry.champion_score) }} &rarr; {% endif %}{{ '%.3f' | format(entry.challenger_score) }}
+      &middot; {{ entry.train_rows }} training rows</p>
+  </article>
+  {% else %}
+  <div class="empty-state"><h2>No retraining yet</h2><p>The models in use were built by the first training run.</p></div>
+  {% endfor %}
+</section>
+{% endblock %}

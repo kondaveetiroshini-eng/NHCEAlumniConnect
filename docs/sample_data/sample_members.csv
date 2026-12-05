@@ -1,0 +1,9 @@
+﻿role,login_email,full_name,department,graduation_year,company,job_title,skills,open_to_mentoring
+alumni,sample.alumni1@example.com,Asha Rao (Sample),Computer Science and Engineering,2016,Sample Software Co.,Senior Software Engineer,"Python, Cloud, System design",yes
+alumni,sample.alumni2@example.com,Vikram Shetty (Sample),Electronics and Communication Engineering,2015,Sample Devices Ltd.,Embedded Systems Lead,"Embedded C, IoT, PCB design",yes
+alumni,sample.alumni3@example.com,Meera Iyer (Sample),Information Science and Engineering,2018,Sample Analytics Pvt. Ltd.,Data Scientist,"Python, Machine learning, SQL",yes
+alumni,sample.alumni4@example.com,Rahul Menon (Sample),Mechanical Engineering,2014,Sample Motors,Design Engineer,"CAD, Manufacturing, Six Sigma",no
+alumni,sample.alumni5@example.com,Divya Nair (Sample),Computer Science and Engineering,2019,Sample Fintech,Product Manager,"Product strategy, Agile, UX",yes
+student,sample.student2@example.com,Karthik Reddy (Sample),Computer Science and Engineering,2027,,,"Python, Web development, Git",no
+student,sample.student3@example.com,Priya Kulkarni (Sample),Information Science and Engineering,2026,,,"SQL, Data analysis, Excel",no
+student,sample.student4@example.com,Sneha Patil (Sample),Electronics and Communication Engineering,2027,,,"Embedded C, Arduino, Circuit design",no

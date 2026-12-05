@@ -1,0 +1,48 @@
+{% extends "layout.html" %}
+{% from "components/avatar.html" import avatar %}
+{% set title = "Mentoring sessions" %}
+{% macro book_form(slot) %}
+<form class="book-form" method="post" action="{{ url_for('sessions.book', slot_id=slot.id) }}">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <label for="topic-{{ slot.id }}">Topic</label>
+  <input id="topic-{{ slot.id }}" name="topic" maxlength="300" required placeholder="e.g. Resume review for data roles">
+  <button class="work-button" type="submit">Book</button>
+</form>
+{% endmacro %}
+{% block page %}
+<header class="page-heading">
+  <h1>Mentoring sessions</h1>
+  <p class="page-description">Book a short 1:1 with an alumnus. Mentors most similar to your profile are listed first. Times are India time.</p>
+</header>
+<section class="work-section" aria-labelledby="mine-title">
+  <h2 id="mine-title">Your bookings</h2>
+  {% for slot in bookings %}
+    <article class="record">
+      <p class="feed-person">{{ avatar(slot.alumni, 'sm') }}<strong>{{ slot.starts_at | local('%a %d %b %Y, %H:%M') }}</strong> &middot; {{ slot.duration_minutes }} min with
+        <a href="{{ url_for('directory.detail', user_id=slot.alumni_id) }}">{{ slot.alumni.name }}</a></p>
+      <p>Topic: &ldquo;{{ slot.topic }}&rdquo; &middot; {{ slot.place or 'Online' }}</p>
+      {% if slot.meet_url %}<p><a class="work-button" href="{{ slot.meet_url }}" target="_blank" rel="noopener noreferrer nofollow">Join meeting</a></p>{% endif %}
+      <form class="inline-form" method="post" action="{{ url_for('sessions.cancel', slot_id=slot.id) }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <button class="work-button secondary" type="submit">Cancel booking</button>
+      </form>
+    </article>
+  {% else %}
+    <div class="empty-state"><p>No sessions booked yet. Pick a time below (up to 3 at once).</p></div>
+  {% endfor %}
+</section>
+<section class="work-section" aria-labelledby="open-title">
+  <h2 id="open-title">Available times</h2>
+  {% for slot in open_slots %}
+    <article class="record">
+      <p class="feed-person">{{ avatar(slot.alumni, 'sm') }}<a href="{{ url_for('directory.detail', user_id=slot.alumni_id) }}">{{ slot.alumni.name }}</a>
+        {% if slot.alumni.profile.job_title %}&middot; {{ slot.alumni.profile.job_title }}{% endif %}
+        {% if scores.get(slot.alumni_id) %}<span class="tag">{{ (scores[slot.alumni_id] * 100) | round | int }}% similar</span>{% endif %}</p>
+      <p><strong>{{ slot.starts_at | local('%a %d %b %Y, %H:%M') }}</strong> &middot; {{ slot.duration_minutes }} min &middot; {{ slot.place or 'Online' }}</p>
+      {{ book_form(slot) }}
+    </article>
+  {% else %}
+    <div class="empty-state"><p>No open times right now. Alumni add new ones regularly; you can also connect with them from Find alumni.</p></div>
+  {% endfor %}
+</section>
+{% endblock %}

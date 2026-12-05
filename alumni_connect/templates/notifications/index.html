@@ -1,0 +1,24 @@
+{% extends "layout.html" %}
+{% set title = "Notifications" %}
+{% block page %}
+<header class="page-heading">
+  <h1>Notifications</h1>
+  <p class="page-description">Replies, connection updates and messages. New ones appear here live.</p>
+  {% if items | selectattr('is_read', 'false') | list %}
+  <form method="post" action="{{ url_for('notifications.read_all') }}">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <button class="work-button secondary" type="submit">Mark all as read</button>
+  </form>
+  {% endif %}
+</header>
+<section class="work-section" aria-label="Your notifications">
+  {% for item in items %}
+    <article class="record notification{{ ' is-unread' if not item.is_read else '' }}">
+      <p><a href="{{ url_for('notifications.open_item', item_id=item.id) }}">{{ item.text }}</a>{% if not item.is_read %} <span class="tag">new</span>{% endif %}</p>
+      <p class="record-meta">{{ item.created_at | local('%d %b %Y, %H:%M') }}</p>
+    </article>
+  {% else %}
+    <div class="empty-state"><h2>All caught up</h2><p>You'll see replies, connection updates and messages here.</p></div>
+  {% endfor %}
+</section>
+{% endblock %}

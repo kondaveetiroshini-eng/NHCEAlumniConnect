@@ -1,0 +1,65 @@
+{% macro render_form(form, action=none, prefix='form', submit_label=none, method='post', password_mode='') %}
+{% set target = action | default('', true) | string %}
+{% set form_method = 'get' if method | lower == 'get' else 'post' %}
+{% if not target or (target.startswith('/') and not target.startswith('//') and '\\' not in target and '\n' not in target and '\r' not in target and '\t' not in target) %}
+<form class="work-form" method="{{ form_method }}"{% if target %} action="{{ target }}"{% endif %}>
+  {% if form_method == 'post' and form.csrf_token is not defined and csrf_token is defined %}
+  <input type="hidden" name="csrf_token" id="{{ prefix }}-csrf_token" value="{{ csrf_token() }}">
+  {% endif %}
+  {% if form.errors %}
+  <div class="form-summary notice notice-error" role="alert" tabindex="-1">
+    <p>There is a problem with your submission.</p>
+    <ul>
+    {% for name, errors in form.errors.items() %}
+      {% set error_field = form[name] if name else none %}
+      {% for error in errors %}<li>{% if error_field and error_field.widget.input_type != 'hidden' %}<a href="#{{ prefix }}-{{ error_field.id }}">{{ error_field.label.text }}: {{ error }}</a>{% else %}{{ error }}{% endif %}</li>{% endfor %}
+    {% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+  {% set controls = namespace(submit=false) %}
+  {% for field in form %}
+    {% set field_id = prefix ~ '-' ~ field.id %}
+    {% set described_by = field_id ~ '-hint ' ~ field_id ~ '-errors' %}
+    {% if field.widget.input_type == 'hidden' %}
+      {% if field.type == 'CSRFTokenField' or field.name == 'csrf_token' %}
+        {% if form_method == 'post' %}{{ field(id=field_id) }}{% endif %}
+      {% else %}
+        <input type="hidden" id="{{ field_id }}" name="{{ field.name }}" value="{{ field._value() }}">
+      {% endif %}
+    {% elif form_method == 'get' and field.type == 'PasswordField' %}
+    {% elif field.type == 'SubmitField' %}
+      {% set controls.submit = true %}
+      <div class="form-actions"><button class="work-button" id="{{ field_id }}" name="{{ field.name }}" value="{{ field.label.text }}" type="submit">{{ submit_label or field.label.text }}</button></div>
+    {% elif field.type == 'RadioField' %}
+      <fieldset class="form-field choice-field" id="{{ field_id }}" aria-describedby="{{ described_by }}" tabindex="-1">
+        <legend>{{ field.label.text }}{% if field.flags.required %} <span class="required-note">(required)</span>{% endif %}</legend>
+        {% for option in field %}
+          {% set option_id = field_id ~ '-' ~ loop.index %}
+          <div class="check-field">{{ option(id=option_id, aria_describedby=described_by, aria_invalid='true' if field.errors else 'false') }}{{ option.label(for=option_id) }}</div>
+        {% endfor %}
+        <p class="field-hint" id="{{ field_id }}-hint">{{ field.description or '' }}</p>
+        <ul class="field-errors" id="{{ field_id }}-errors">{% for error in field.errors %}<li>{{ error }}</li>{% endfor %}</ul>
+      </fieldset>
+    {% else %}
+      <div class="form-field{% if field.type == 'BooleanField' %} check-field{% endif %}">
+        {{ field.label(for=field_id) }}
+        {% if field.flags.required and field.type != 'BooleanField' %}<span class="required-note">Required</span>{% endif %}
+        {% if field.type == 'PasswordField' %}
+          {{ field(id=field_id, value='', autocomplete='current-password' if password_mode == 'login' or field.name == 'current_password' else 'new-password', aria_describedby=described_by, aria_invalid='true' if field.errors else 'false') }}
+        {% elif field.type == 'DateTimeLocalField' and field.data %}
+          {{ field(id=field_id, value=field._value() | replace(' ', 'T', 1), aria_describedby=described_by, aria_invalid='true' if field.errors else 'false') }}
+        {% elif field.widget.input_type == 'number' and field.widget.step is defined and field.widget.step not in (none, 'any') %}
+          {{ field(id=field_id, step='%.15g' | format(field.widget.step | float), aria_describedby=described_by, aria_invalid='true' if field.errors else 'false') }}
+        {% else %}
+          {{ field(id=field_id, aria_describedby=described_by, aria_invalid='true' if field.errors else 'false') }}
+        {% endif %}
+        <p class="field-hint" id="{{ field_id }}-hint">{{ field.description or '' }}</p>
+        <ul class="field-errors" id="{{ field_id }}-errors">{% for error in field.errors %}<li>{{ error }}</li>{% endfor %}</ul>
+      </div>
+    {% endif %}
+  {% endfor %}
+  {% if not controls.submit %}<div class="form-actions"><button class="work-button" type="submit">{{ submit_label or 'Save' }}</button></div>{% endif %}
+</form>
+{% else %}<p class="notice notice-error">This action is currently unavailable.</p>{% endif %}
+{% endmacro %}

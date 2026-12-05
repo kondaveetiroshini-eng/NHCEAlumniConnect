@@ -1,0 +1,9 @@
+{% extends "layout.html" %}
+{% from "components/forms.html" import render_form with context %}
+{% block page %}
+<header class="page-heading">
+  <h1>{{ title }}</h1>
+  <p class="page-description">{{ description }}</p>
+</header>
+{{ render_form(form, prefix='account') }}
+{% endblock %}

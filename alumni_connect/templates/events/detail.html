@@ -1,0 +1,50 @@
+{% extends "layout.html" %}
+{% set title = event.title %}
+{% block page %}
+<p><a href="{{ url_for('events.index') }}">&larr; Back to events</a></p>
+<header class="page-heading">
+  <h1>{{ event.title }}</h1>
+  <p class="page-description">{{ event.starts_at | local('%A %d %B %Y, %H:%M') }} (India time) &middot; {{ event.location or 'Online' }}</p>
+  <p class="record-meta">Hosted by {{ event.host.name }} &middot; {{ event.rsvps | length }} going{% if event.capacity %} of {{ event.capacity }} seats{% endif %}
+    {% if event.is_cancelled %}<span class="tag tag-warning">Cancelled</span>{% endif %}</p>
+</header>
+<section class="work-section" aria-label="About this event">
+  <p class="post-body">{{ event.description }}</p>
+</section>
+<section class="work-section" aria-labelledby="rsvp-title">
+  <h2 id="rsvp-title">Attend</h2>
+  {% if event.is_cancelled %}<p class="muted">This event was cancelled.</p>
+  {% elif is_past %}<p class="muted">This event has already started or finished.</p>
+  {% elif current_user.role == 'admin' %}<p class="muted">Members RSVP here.</p>
+  {% else %}
+    {% if rsvp %}<p class="notice" role="status">You're going. We'll notify you if anything changes.</p>
+    {% elif full %}<p class="notice notice-error">This event is full.</p>{% endif %}
+    {% if rsvp or not full %}
+    <form method="post" action="{{ url_for('events.rsvp', event_id=event.id) }}">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <button class="work-button{{ ' secondary' if rsvp else '' }}" type="submit">{{ "Can't make it any more" if rsvp else "I'm going" }}</button>
+    </form>
+    {% endif %}
+  {% endif %}
+  {% if event.join_url and (rsvp or can_manage) and not event.is_cancelled %}
+    <p><a class="work-button" href="{{ event.join_url }}" target="_blank" rel="noopener noreferrer nofollow">Join online</a></p>
+  {% endif %}
+</section>
+{% if can_manage %}
+<section class="work-section" aria-labelledby="manage-title">
+  <h2 id="manage-title">Manage</h2>
+  <h3>Who's coming ({{ event.rsvps | length }})</h3>
+  {% if event.rsvps %}<ul class="value-list">{% for item in event.rsvps %}<li>{{ item.user.name }} ({{ item.user.role }})</li>{% endfor %}</ul>
+  {% else %}<p class="muted">No RSVPs yet.</p>{% endif %}
+  {% if not event.is_cancelled %}
+  <div class="action-row">
+    <a class="work-button secondary" href="{{ url_for('events.edit', event_id=event.id) }}">Edit</a>
+    <form class="inline-form" method="post" action="{{ url_for('events.cancel', event_id=event.id) }}">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <button class="work-button secondary" type="submit">Cancel event</button>
+    </form>
+  </div>
+  {% endif %}
+</section>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,11 @@
+{% extends "layout.html" %}
+{% from "components/forms.html" import render_form with context %}
+{% set title = "Edit record" %}
+{% block page %}
+<p><a href="{{ url_for('admin.members', role=member.role) }}">&larr; Back to members</a></p>
+<header class="page-heading">
+  <h1>Edit {{ member.role }} record</h1>
+  <p class="page-description">{{ member.email }}</p>
+</header>
+{{ render_form(form, prefix='member') }}
+{% endblock %}

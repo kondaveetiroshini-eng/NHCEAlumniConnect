@@ -1,0 +1,64 @@
+{% extends "layout.html" %}
+{% from "components/forms.html" import render_form with context %}
+{% from "components/avatar.html" import avatar %}
+{% set title = profile.full_name %}
+{% block page %}
+<p><a href="{{ url_for('directory.index') }}">&larr; Back to alumni</a></p>
+<header class="page-heading">
+  <div class="feed-hello">{{ avatar(profile.user, 'lg') }}<h1>{{ profile.full_name }}</h1></div>
+  <p class="page-description">{{ profile.job_title or 'Role not added' }}{% if profile.company %} at {{ profile.company }}{% endif %}</p>
+  {% if profile.open_to_mentoring %}<p><span class="tag">Open to mentoring</span></p>{% endif %}
+  {% if profile.linkedin_for_students %}
+    <p><a class="work-button" href="{{ profile.linkedin_for_students }}" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a></p>
+  {% else %}
+    <p class="muted">This alumni has not shared a LinkedIn profile. You can still ask them in the forum.</p>
+  {% endif %}
+</header>
+<section class="work-section" aria-label="Profile details">
+  <dl class="detail-list">
+    <div><dt>Department</dt><dd>{{ profile.department.name if profile.department else 'Not added' }}</dd></div>
+    <div><dt>Graduation year</dt><dd>{{ profile.graduation_year or 'Not added' }}</dd></div>
+    <div><dt>Skills</dt><dd>{{ profile.skills or 'Not added' }}</dd></div>
+    <div><dt>Forum answers</dt><dd>{{ answer_count }}</dd></div>
+    <div><dt>About</dt><dd class="post-body">{{ profile.bio or 'Not added' }}</dd></div>
+  </dl>
+</section>
+{% if current_user.role == 'student' %}
+{% if slots %}
+<section class="work-section" aria-labelledby="slots-title">
+  <h2 id="slots-title">Book a mentoring session</h2>
+  {% for slot in slots %}
+  <div class="record">
+    <p><strong>{{ slot.starts_at | local('%a %d %b %Y, %H:%M') }}</strong> &middot; {{ slot.duration_minutes }} min &middot; {{ slot.place or 'Online' }}</p>
+    <form class="book-form" method="post" action="{{ url_for('sessions.book', slot_id=slot.id) }}">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <label for="topic-{{ slot.id }}">Topic</label>
+      <input id="topic-{{ slot.id }}" name="topic" maxlength="300" required placeholder="What would you like to talk about?">
+      <button class="work-button" type="submit">Book</button>
+    </form>
+  </div>
+  {% endfor %}
+</section>
+{% endif %}
+<section class="work-section" aria-labelledby="connect-title">
+  <h2 id="connect-title">Connect with {{ profile.full_name }}</h2>
+  {% if match %}
+  <div class="notice match-card" role="status">
+    <p><span class="tag {{ match.level[1] }}">Mentor match: {{ (match.probability * 100) | round | int }}% &middot; {{ match.level[0] }}</span></p>
+    <ul class="value-list">{% for reason in match.reasons %}<li>{{ reason }}</li>{% endfor %}</ul>
+    {% if connection is none and match.probability < 0.5 %}<p class="muted">Tip: mention a shared interest in your note, or see <a href="{{ url_for('directory.index') }}">recommended mentors</a>.</p>{% endif %}
+  </div>
+  {% endif %}
+  {% if connection is none %}
+    <p class="muted">Send a request. If {{ profile.full_name }} accepts, you can message each other privately here.</p>
+    {{ render_form(connect_form, action=url_for('connections.request_connection', alumni_id=profile.user_id), prefix='connect') }}
+  {% elif connection.status == 'pending' %}
+    <p class="notice" role="status">Request sent on {{ connection.created_at | local }}. Waiting for {{ profile.full_name }} to accept.</p>
+  {% elif connection.status == 'accepted' %}
+    <p><a class="work-button" href="{{ url_for('connections.conversation', connection_id=connection.id) }}">Open private messages</a></p>
+  {% else %}
+    <p class="muted">{{ profile.full_name }} is not available for private messages. You can still ask in the forum.</p>
+  {% endif %}
+</section>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,5 @@
+request_id,student_id,alumni_id,note,status,created_at,responded_at,batch
+app-1,app-21,app-16,"Hello, I read your forum answer about interviews. Could you guide me on my resume?",accepted,2026-10-17T13:04:52,2026-10-17T15:04:52,app
+app-2,app-23,app-17,"Hello sir, I am interested in IoT. Could you suggest a first project for my resume?",pending,2026-10-20T08:04:52,,app
+app-3,app-22,app-18,"Hello, I am a final-year student interested in data science. Could you review my project idea?",accepted,2026-10-20T13:05:49,2026-10-20T13:05:50,app
+app-4,app-29,app-18,hi,accepted,2026-11-16T16:25:49,2026-11-16T16:30:03,app

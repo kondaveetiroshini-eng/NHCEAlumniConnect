@@ -1,0 +1,40 @@
+{% extends "layout.html" %}
+{% set title = "Forum" %}
+{% block page %}
+<header class="page-heading">
+  <h1>Forum</h1>
+  <p class="page-description">{% if current_user.role == 'alumni' %}Students' questions that need your experience.{% else %}Ask alumni about careers, studies and projects.{% endif %}</p>
+  {% if current_user.role == 'student' %}<p><a class="work-button" href="{{ url_for('forum.ask') }}">Ask a question</a></p>{% endif %}
+</header>
+<form class="filter-bar" method="get" action="{{ url_for('forum.index') }}">
+  <label for="show">Show</label>
+  <select id="show" name="show">
+    <option value="all"{% if show == 'all' %} selected{% endif %}>All questions</option>
+    <option value="unanswered"{% if show == 'unanswered' %} selected{% endif %}>Unanswered</option>
+  </select>
+  <label for="topic">Topic</label>
+  <select id="topic" name="topic">
+    <option value="">All topics</option>
+    {% for item in topics %}<option value="{{ item }}"{% if item == topic %} selected{% endif %}>{{ item }}</option>{% endfor %}
+  </select>
+  <button class="work-button secondary" type="submit">Apply</button>
+</form>
+<section class="work-section" aria-label="Questions">
+  {% for question in page.items %}
+    {% set count = question.visible_answers() | length %}
+    <article class="record">
+      <h2><a href="{{ url_for('forum.question', question_id=question.id) }}">{{ question.title }}</a></h2>
+      <p class="record-meta">
+        <span class="tag">{{ question.topic }}</span>
+        Asked by {{ question.author.name }} &middot; {{ question.created_at | local }} &middot;
+        {{ count }} repl{{ 'y' if count == 1 else 'ies' }}
+        {% if question.answers | selectattr('is_accepted') | list %}<span class="tag match-strong">&#10003; Answered</span>{% endif %}
+        {% if question.is_hidden %}<span class="tag tag-warning">Hidden</span>{% endif %}
+      </p>
+    </article>
+  {% else %}
+    <div class="empty-state"><h2>No questions here yet</h2><p>{% if current_user.role == 'student' %}Be the first to ask.{% else %}Try showing all questions or another topic.{% endif %}</p></div>
+  {% endfor %}
+</section>
+{% include "components/pagination.html" %}
+{% endblock %}

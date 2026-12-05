@@ -1,0 +1,8 @@
+{% if page.pages > 1 %}
+{% set args = request.args.to_dict() %}
+<nav class="pagination" aria-label="Pagination">
+  {% if page.has_prev %}<a href="{{ url_for(request.endpoint, **dict(args, page=page.prev_num)) }}">Previous page</a>{% else %}<span aria-disabled="true">Previous page</span>{% endif %}
+  <span aria-current="page">Page {{ page.page }} of {{ page.pages }}</span>
+  {% if page.has_next %}<a href="{{ url_for(request.endpoint, **dict(args, page=page.next_num)) }}">Next page</a>{% else %}<span aria-disabled="true">Next page</span>{% endif %}
+</nav>
+{% endif %}

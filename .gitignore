@@ -1,0 +1,43 @@
+.env
+.env.*
+!.env.example
+
+.venv/
+.venv_old/
+venv/
+__pycache__/
+*.py[cod]
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+instance/
+*.db
+*.sqlite
+*.sqlite3
+
+.DS_Store
+# Database backups
+backups/
+
+# Logs
+*.log
+
+# Email files
+*.eml
+
+# Local deployment secrets
+deploy/*.env
+deploy/Caddyfile
+# Viva and report materials
+viva_qa.html
+scripts/make_viva_pdf.py
+scripts/make_report.py
+scripts/report_screenshots.py
+report_sample.txt
+
+instance/viva_qa.html
+ml/mlartifacts/
+ml/reports/
+docs/Viva_QA_NHCE_Alumni_Connect.pdf

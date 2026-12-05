@@ -1,0 +1,7 @@
+alumni_id,department,graduation_year,cgpa,internships,projects,certifications,skills,job_title,open_to_mentoring,forum_answers,batch
+app-16,Computer Science and Engineering,2016,,0,0,0,"Python, Cloud, System design",Senior Software Engineer,1,2,app
+app-17,Electronics and Communication Engineering,2015,,0,0,0,"Embedded C, IoT, PCB design",Embedded Systems Lead,1,2,app
+app-18,Information Science and Engineering,2018,,0,0,0,"Python, Machine learning, SQL",Data Scientist,1,2,app
+app-19,Mechanical Engineering,2014,,0,0,0,"CAD, Manufacturing, Six Sigma",Design Engineer,0,0,app
+app-25,Computer Science and Engineering,2026,,0,0,0,"Data Science, Python, Machine Learning,SQL,Data visualization",project manager,1,0,app
+app-28,Aritificial intelligence and Machine Learning,2026,,0,0,0,"Python,Machine Learning, SQL",,0,0,app

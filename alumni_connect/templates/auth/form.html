@@ -1,0 +1,33 @@
+{% extends "layout.html" %}
+{% from "components/forms.html" import render_form with context %}
+{% block main_class %}auth-main{% endblock %}
+{% block page %}
+<div class="auth-layout">
+  <aside class="auth-brand" aria-label="NHCE Alumni Connect">
+    {% set photos = {'alumni': ('alumni.jpg', 'Graduates in gowns throwing their caps in the air'),
+                     'student': ('students.jpg', 'Two students working together on a laptop'),
+                     'admin': ('admin.jpg', 'A white chess king standing in the middle of the board between rows of pawns')} %}
+    {% set photo = photos[role] %}
+    <img class="auth-photo" src="{{ url_for('static', filename='images/' ~ photo[0]) }}" alt="{{ photo[1] }}" width="900" height="600">
+    <p class="eyebrow">A SHARED CHAPTER</p>
+    <p class="auth-wordmark">NHCE Alumni<br><em>Connect.</em></p>
+    <p>A shared chapter. A lasting connection.</p>
+    <a href="{{ url_for('main.landing') }}">Back to welcome</a>
+  </aside>
+  <section class="auth-fields" aria-labelledby="page-title">
+    <p class="eyebrow">{{ role | title }} account</p>
+    <h1 id="page-title">{{ title }}</h1>
+    {{ render_form(form, prefix='account', password_mode=mode) }}
+    {% if role != 'admin' %}
+    <nav class="auth-links" aria-label="Account options">
+      {% if mode == 'login' %}<a href="{{ url_for('auth.register', role=role) }}">Create {{ 'an alumni' if role == 'alumni' else 'a student' }} account</a>
+      <a href="{{ url_for('auth.forgot_password') }}">Forgot password?</a>
+      <a href="{{ url_for('auth.resend_verification') }}">Resend confirmation email</a>
+      {% else %}<a href="{{ url_for('auth.login', role=role) }}">Already registered? Sign in</a>{% endif %}
+    </nav>
+    {% else %}
+    <nav class="auth-links" aria-label="Account options"><a href="{{ url_for('auth.forgot_password') }}">Forgot password?</a></nav>
+    {% endif %}
+  </section>
+</div>
+{% endblock %}

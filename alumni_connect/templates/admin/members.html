@@ -1,0 +1,37 @@
+{% extends "layout.html" %}
+{% set title = "Members" %}
+{% block page %}
+<header class="page-heading">
+  <h1>Members</h1>
+  <nav class="page-links" aria-label="Member type">
+    <a href="{{ url_for('admin.members', role='alumni') }}"{% if role == 'alumni' %} aria-current="page"{% endif %}>Alumni</a>
+    <a href="{{ url_for('admin.members', role='student') }}"{% if role == 'student' %} aria-current="page"{% endif %}>Students</a>
+  </nav>
+</header>
+<div class="table-scroll" role="region" aria-label="{{ role | title }} records" tabindex="0">
+  <table class="work-table">
+    <thead><tr><th scope="col">Name</th><th scope="col">Email</th><th scope="col">Department</th><th scope="col">Year</th><th scope="col">Status</th><th scope="col">Actions</th></tr></thead>
+    <tbody>
+    {% for member in page.items %}
+      <tr>
+        <td>{{ member.name }}</td>
+        <td>{{ member.email }}</td>
+        <td>{{ member.profile.department.name if member.profile and member.profile.department else '-' }}</td>
+        <td>{{ member.profile.graduation_year if member.profile and member.profile.graduation_year else '-' }}</td>
+        <td>{% if not member.is_active %}Deactivated{% elif member.is_approved %}Approved{% else %}Waiting{% endif %}</td>
+        <td class="action-row">
+          <a href="{{ url_for('admin.edit_member', user_id=member.id) }}">Edit</a>
+          <form class="inline-form" method="post" action="{{ url_for('admin.toggle_active', user_id=member.id) }}">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <button class="work-button secondary" type="submit">{{ 'Deactivate' if member.is_active else 'Activate' }}</button>
+          </form>
+        </td>
+      </tr>
+    {% else %}
+      <tr><td colspan="6">No {{ role }} records yet.</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% include "components/pagination.html" %}
+{% endblock %}

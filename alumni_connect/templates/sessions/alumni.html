@@ -1,0 +1,29 @@
+{% extends "layout.html" %}
+{% from "components/forms.html" import render_form with context %}
+{% set title = "Mentoring sessions" %}
+{% block page %}
+<header class="page-heading">
+  <h1>Mentoring sessions</h1>
+  <p class="page-description">Offer short time slots. A student books one with a topic, and you both get a calendar invite by email. Times are India time.</p>
+</header>
+<section class="work-section" aria-labelledby="offer-title">
+  <h2 id="offer-title">Offer a time</h2>
+  {{ render_form(form, action=url_for('sessions.create_slot'), prefix='slot') }}
+</section>
+<section class="work-section" aria-labelledby="mine-title">
+  <h2 id="mine-title">Your upcoming times</h2>
+  {% for slot in slots %}
+    <article class="record">
+      <p><strong>{{ slot.starts_at | local('%a %d %b %Y, %H:%M') }}</strong> &middot; {{ slot.duration_minutes }} min &middot; {{ slot.place or 'Online' }}
+        {% if slot.status == 'booked' %}<span class="tag match-strong">Booked</span>{% else %}<span class="tag">Open</span>{% endif %}</p>
+      {% if slot.status == 'booked' %}<p>With <strong>{{ slot.student.name }}</strong>: &ldquo;{{ slot.topic }}&rdquo;</p>{% endif %}
+      <form class="inline-form" method="post" action="{{ url_for('sessions.cancel', slot_id=slot.id) }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <button class="work-button secondary" type="submit">{{ 'Cancel session' if slot.status == 'booked' else 'Remove time' }}</button>
+      </form>
+    </article>
+  {% else %}
+    <div class="empty-state"><p>No upcoming times yet. Offer one above; students who match your profile see it first.</p></div>
+  {% endfor %}
+</section>
+{% endblock %}

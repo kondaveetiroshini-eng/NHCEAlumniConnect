@@ -1,0 +1,301 @@
+student_id,department,graduation_year,cgpa,internships,projects,certifications,skills,batch
+501,Computer Science and Engineering,2026,6.9,2,1,0,"sql, data warehousing, Amazon Web Services, embedded-c",drift
+502,Computer Science and Engineering,2026,7.0,0,0,3,"linux, Aws, ci/cd",drift
+503,Artificial Intelligence and Machine Learning,2027,7.0,1,5,0,"python, Machine Learning, pytorch, mlops",drift
+504,Computer Science and Engineering,2026,7.1,1,5,1,"python3, Pytorch, mlops, Prompt Engineering, RAG, vector databases",drift
+505,Computer Science and Engineering,2029,7.6,1,5,0,"Aws, Retrieval Augmented Generation, Vector Databases",drift
+506,Artificial Intelligence and Machine Learning,2029,6.9,0,4,0,"Machine Learning, Deep Learning, Mlops, manufacturing",drift
+507,Information Science and Engineering,2029,8.1,1,4,0,"sql, manufacturing, Embedded C, vector databases, Large Language Models",drift
+508,Electronics and Communication Engineering,2028,6.5,1,0,2,"deep learning, Pytorch, mlops, six sigma, rtos",drift
+509,Electronics and Communication Engineering,2028,8.4,1,5,3,"python3, pytorch, docker, Api Testing, Ui Design",drift
+510,Mechanical Engineering,2027,9.0,0,0,2,"Statistics, machine learning, Data Visualization, etl, system design, Langchain, Llm",drift
+511,Computer Science and Engineering,2029,6.9,0,2,0,"kubernetes, Terraform, bash, python",drift
+512,Computer Science and Engineering,2026,8.3,0,0,1,"Ui Design, Git, pytorch",drift
+513,Artificial Intelligence and Machine Learning,2026,6.9,0,5,1,"Pandas, Sql, Ci/Cd, embedded c",drift
+514,Information Science and Engineering,2027,7.8,1,2,0,"spring boot, django, git",drift
+515,Information Science and Engineering,2028,8.0,1,3,0,"Python, pandas, sql, Data Visualization, django, llm, prompt engineering",drift
+516,Electronics and Communication Engineering,2029,8.5,1,1,0,"Microcontrollers, pcb design",drift
+517,Information Science and Engineering,2029,7.3,2,1,0,"Pytorch, Vector Databases",drift
+518,Computer Science and Engineering,2028,6.7,0,1,0,"Python, Sql, data visualization, Django, prompt engineering, Llm",drift
+519,Artificial Intelligence and Machine Learning,2028,8.0,1,5,0,"machine learning, pytorch, docker, Llm",drift
+520,Electronics and Communication Engineering,2026,6.4,1,3,3,"python3, statistics, Pandas, sql, llm, Langchain",drift
+521,Information Science and Engineering,2029,8.6,2,0,0,"data visualization, Aws, langchain, Prompt Engineering",drift
+522,Electronics and Communication Engineering,2028,5.7,1,5,1,"Kubernetes, Bash, system design, Langchain",drift
+523,Artificial Intelligence and Machine Learning,2029,8.4,2,3,1,"pytorch, Mlops, Large Language Models, langchain, Prompt Engineering",drift
+524,Computer Science and Engineering,2029,7.2,1,0,1,"python3, Sql, Spark, Data Warehousing, Pcb Design, api testing",drift
+525,Electronics and Communication Engineering,2029,5.6,1,0,1,"embedded c, Arduino",drift
+526,Computer Science and Engineering,2029,7.2,0,0,1,"mlops, arduino",drift
+527,Information Science and Engineering,2028,8.9,2,1,3,"Linux, Terraform, Bash",drift
+528,Artificial Intelligence and Machine Learning,2026,7.6,1,4,2,"DL, pytorch",drift
+529,Information Science and Engineering,2029,6.3,1,1,0,"java, Python, rest apis, spring boot, Django, git, prompt engineering",drift
+530,Information Science and Engineering,2029,5.0,1,5,0,"Linux, docker, kubernetes, test automation, Retrieval Augmented Generation, prompt engineering, Llm",drift
+531,Artificial Intelligence and Machine Learning,2029,8.5,0,0,0,"Python, Machine Learning, Deep Learning, pytorch, Mlops, Docker, vector databases",drift
+532,Information Science and Engineering,2026,6.7,0,0,2,"Etl, aws, terraform, pcb design, Rag, Vector Databases",drift
+533,Information Science and Engineering,2026,6.9,0,2,0,"Linux, Aws, CI-CD, Terraform, Bash",drift
+534,Information Science and Engineering,2026,6.8,2,5,0,"Html, typescript, ui design",drift
+535,Mechanical Engineering,2027,7.3,0,3,2,"Python, Spark, Data Warehousing, AWS, Six Sigma",drift
+536,Artificial Intelligence and Machine Learning,2026,8.1,0,3,0,"Python, rest api, django, Pandas",drift
+537,Computer Science and Engineering,2027,8.3,0,0,0,"JS, html, Typescript, ui design, Git",drift
+538,Mechanical Engineering,2029,8.0,0,5,3,"Ansys, typescript, Iot",drift
+539,Computer Science and Engineering,2028,7.5,1,2,1,"python, machine learning, mlops, docker, manufacturing, langchain, Rag, LLMs",drift
+540,Electronics and Communication Engineering,2026,7.4,0,0,1,"machine learning, pandas, Sql, Data Visualization, ci/cd, Langchain, prompt engineering",drift
+541,Electronics and Communication Engineering,2027,8.2,2,3,0,"sql, spring boot, Git, System Design, Prompt Engineering",drift
+542,Computer Science and Engineering,2029,7.6,0,5,2,"Spring Boot, Git, React, Rag, Vector Databases",drift
+543,Artificial Intelligence and Machine Learning,2029,,1,1,0,"machine learning, Mlops, aws, Ansys",drift
+544,Artificial Intelligence and Machine Learning,2026,8.5,0,2,0,"Deep Learning, Mlops, Docker, Manual Testing, vector databases",drift
+545,Information Science and Engineering,2028,8.6,1,0,1,"Python, machine-learning, Typescript, pcb design",drift
+546,Computer Science and Engineering,2026,7.8,0,5,0,"python3, Pytorch, Mlops, Llm",drift
+547,Information Science and Engineering,2026,7.8,1,0,0,"Embedded C, Microcontrollers, docker, rag",drift
+548,Artificial Intelligence and Machine Learning,2029,6.7,1,5,0,"machine learning, mlops, docker",drift
+549,Information Science and Engineering,2028,7.6,0,3,1,"Python, machine-learning, pytorch, Mlops",drift
+550,Computer Science and Engineering,2028,5.8,1,1,0,"Apache Spark, Airflow, aws, Terraform",drift
+551,Computer Science and Engineering,2027,7.2,0,2,3,"Python, Sql, PySpark, Aws, Terraform, Iot, RAG",drift
+552,Electronics and Communication Engineering,2028,8.8,0,2,2,"django, Git, System Design",drift
+553,Electronics and Communication Engineering,2027,7.5,0,5,3,"Py, Sql, airflow, Etl, Data Warehousing, AWS, Test Automation, prompt engineering, Rag, Vector Databases",drift
+554,Electronics and Communication Engineering,2027,8.0,0,0,3,"microcontrollers, Iot, test automation, typescript, Vector Databases, llm",drift
+555,Mechanical Engineering,2027,7.1,1,3,3,"cad, manufacturing, Six Sigma, Html, terraform, Vector Databases",drift
+556,Mechanical Engineering,2028,7.8,2,2,1,"Python, statistics, Machine Learning, Pandas, Sql, Git, Iot",drift
+557,Information Science and Engineering,2026,7.2,0,0,0,"selenium, Api Testing, Jira, system design",drift
+558,Electronics and Communication Engineering,2029,7.4,0,0,1,"Iot, pcb design",drift
+559,Computer Science and Engineering,2028,7.6,1,5,0,"python, statistics, RAG, Langchain, llm",drift
+560,Computer Science and Engineering,2028,6.8,0,4,2,"Pandas, Sql, Data Visualization, Ansys",drift
+561,Information Science and Engineering,2026,7.5,0,5,2,"Java, Python, sql, django, System Design, RAG",drift
+562,Electronics and Communication Engineering,2026,7.1,0,2,2,"embedded c, microcontrollers, React.js",drift
+563,Artificial Intelligence and Machine Learning,2029,8.3,1,5,0,"Python, Machine Learning, deep learning, Pytorch, docker",drift
+564,Mechanical Engineering,2029,9.9,0,5,2,"Solidworks, six sigma, data warehousing",drift
+565,Computer Science and Engineering,2028,6.8,0,3,0,html,drift
+566,Electronics and Communication Engineering,2028,6.8,1,2,2,"Python, Pytorch",drift
+567,Electronics and Communication Engineering,2029,6.9,0,0,0,"Embedded C, microcontrollers, Iot, rtos, arduino, vector databases, langchain, Retrieval Augmented Generation",drift
+568,Artificial Intelligence and Machine Learning,2028,6.1,1,1,1,"data warehousing, Amazon Web Services, etl, java",drift
+569,Information Science and Engineering,2029,6.1,0,2,3,"Python, Sql, Data Visualization, prompt engineering",drift
+570,Mechanical Engineering,2027,7.8,1,3,1,"statistics, Test Automation, kubernetes",drift
+571,Computer Science and Engineering,2027,6.3,0,4,1,"Java, prompt engineering, langchain, Vector Databases",drift
+572,Information Science and Engineering,2028,8.0,1,3,1,"Sql, rest apis, system design",drift
+573,Computer Science and Engineering,2029,7.7,0,2,2,"linux, Docker, Aws, Bash, rest api",drift
+574,Electronics and Communication Engineering,2029,,0,0,2,Spark,drift
+575,Artificial Intelligence and Machine Learning,2026,6.9,0,0,3,"sql, Pcb Design, Ansys, Prompt Engineering, llm, vector databases",drift
+576,Computer Science and Engineering,2026,8.6,0,1,2,"typescript, ui design",drift
+577,Computer Science and Engineering,2029,7.6,0,3,0,"Python, sql, django, System Design, Six Sigma, Langchain, rag",drift
+578,Electronics and Communication Engineering,2029,7.6,0,4,2,"machine learning, data visualization",drift
+579,Electronics and Communication Engineering,2027,7.7,1,4,0,"Microcontrollers, Iot, pcb design, Java",drift
+580,Mechanical Engineering,2028,7.1,1,4,0,"Cad, Ansys, Six Sigma, vector databases",drift
+581,Computer Science and Engineering,2029,7.7,1,0,0,"python, machine-learning, Pytorch, Mlops, Docker, llm, Vector Databases",drift
+582,Information Science and Engineering,2029,8.3,1,1,3,"ML, Pytorch, Mlops, Retrieval Augmented Generation, langchain",drift
+583,Computer Science and Engineering,2026,7.6,2,0,0,"sql, api testing, Data Warehousing, vector databases, Prompt Engineering",drift
+584,Computer Science and Engineering,2026,7.5,0,0,0,"Embedded C, microcontrollers, Iot, arduino, Git, rest apis, Llm",drift
+585,Computer Science and Engineering,2028,7.7,0,0,1,"Java, python, System Design, pytorch, api testing",drift
+586,Mechanical Engineering,2026,7.4,1,5,1,"python, sql, embedded-c, prompt engineering, langchain",drift
+587,Computer Science and Engineering,2027,8.4,2,5,2,"Pytorch, Docker, prompt engineering",drift
+588,Computer Science and Engineering,2027,6.6,0,3,3,"linux, docker, bash, Solidworks, llm",drift
+589,Computer Science and Engineering,2026,7.1,0,4,3,"Java, django, Langchain",drift
+590,Computer Science and Engineering,2029,8.0,0,4,0,"javascript, ReactJS, Css, ui design",drift
+591,Artificial Intelligence and Machine Learning,2028,8.3,0,0,3,"Java, Python, sql, Git, system design, Prompt Engineering, langchain",drift
+592,Artificial Intelligence and Machine Learning,2026,8.1,1,4,0,"Sql, PySpark, Data Warehousing, Manufacturing, vector databases, Prompt Engineering, Llm",drift
+593,Information Science and Engineering,2027,6.4,0,2,2,"python3, git, rtos, Html",drift
+594,Artificial Intelligence and Machine Learning,2026,7.9,1,0,2,"deep learning, pytorch, Large Language Models, vector databases, rag",drift
+595,Mechanical Engineering,2027,8.6,1,3,0,"statistics, Data Visualization",drift
+596,Information Science and Engineering,2027,7.1,0,5,0,Kubernetes,drift
+597,Computer Science and Engineering,2026,8.1,0,5,0,"React, Css, typescript, Ui Design, sql, Docker",drift
+598,Mechanical Engineering,2028,5.4,0,4,0,"python, Machine Learning, sql, Large Language Models",drift
+599,Artificial Intelligence and Machine Learning,2027,6.9,0,4,1,"Python, Deep Learning, kubernetes, Langchain, vector databases, Retrieval Augmented Generation",drift
+600,Information Science and Engineering,2027,5.5,0,2,0,"Rest Apis, spring boot, django, System Design, python, prompt engineering",drift
+601,Artificial Intelligence and Machine Learning,2029,8.1,0,2,0,"statistics, Pandas, sql, Bash",drift
+602,Artificial Intelligence and Machine Learning,2028,8.8,0,4,0,"Python, Machine Learning, Pytorch, mlops, Docker, selenium, Manual Testing",drift
+603,Computer Science and Engineering,2028,7.9,1,0,1,"react, html, Css, typescript, sql, deep learning, Langchain, Llm, Prompt Engineering",drift
+604,Mechanical Engineering,2026,7.4,0,5,0,"python, Statistics, machine learning, data visualization, cad, solidworks",drift
+605,Information Science and Engineering,2027,,1,4,0,"ReactJS, Css, Ui Design, six sigma, iot",drift
+606,Computer Science and Engineering,2028,7.3,1,3,2,"JavaScript, Html, css, Typescript, ui design, Git, Ansys, test automation",drift
+607,Mechanical Engineering,2026,6.9,1,3,3,"Java, REST API, Git, System Design",drift
+608,Information Science and Engineering,2027,7.0,0,1,0,"Python, Airflow, etl, Data Warehousing, docker, Html",drift
+609,Computer Science and Engineering,2026,8.9,0,5,0,"Html, Css, Typescript, Ui Design",drift
+610,Computer Science and Engineering,2026,7.7,0,2,1,"Manual Testing, Java, linux, LLMs, RAG, Vector Databases",drift
+611,Computer Science and Engineering,2028,7.1,2,3,0,"React, html, css, Typescript",drift
+612,Computer Science and Engineering,2027,6.9,1,1,2,"Python, sql, etl, data warehousing, aws, Iot",drift
+613,Electronics and Communication Engineering,2029,7.6,1,5,3,"embedded c, microcontrollers",drift
+614,Computer Science and Engineering,2026,8.4,0,2,1,"python3, Sql, rest apis, Django, Javascript, vector databases, Langchain",drift
+615,Artificial Intelligence and Machine Learning,2027,8.6,0,5,0,"machine learning, Deep Learning, Pytorch, docker",drift
+616,Mechanical Engineering,2029,8.0,0,1,1,"Selenium, Test Automation, api testing, jira",drift
+617,Information Science and Engineering,2026,6.6,0,1,1,"Python, Statistics, sql, bash, Iot",drift
+618,Computer Science and Engineering,2026,5.5,0,1,0,"Machine Learning, pandas, data visualization, Llm",drift
+619,Mechanical Engineering,2029,6.8,0,1,0,"Python, apache spark, Data Warehousing, Aws",drift
+620,Information Science and Engineering,2026,7.7,0,3,2,"linux, Docker, bash, Jira, Ui Design",drift
+621,Artificial Intelligence and Machine Learning,2029,9.0,0,0,0,"python, statistics, Vector Databases",drift
+622,Electronics and Communication Engineering,2029,7.3,0,2,1,"Python, deep learning, pytorch, Docker, ci/cd, Llm",drift
+623,Information Science and Engineering,2029,7.3,0,3,3,"Javascript, Css, Git, AWS",drift
+624,Information Science and Engineering,2028,6.5,0,2,1,"Python, deep learning, Pytorch, bash, Langchain, Large Language Models",drift
+625,Information Science and Engineering,2029,6.9,0,0,0,python,drift
+626,Information Science and Engineering,2029,6.7,0,3,0,"etl, data warehousing, aws",drift
+627,Information Science and Engineering,2026,,1,2,0,"Python, langchain, llm, Prompt Engineering",drift
+628,Information Science and Engineering,2026,6.8,2,3,0,"java, Python, System Design, React, Etl, langchain, prompt engineering, Large Language Models",drift
+629,Information Science and Engineering,2027,6.7,0,4,1,"Python, spring boot, django, data visualization, Deep Learning, Vector Databases, Llm",drift
+630,Artificial Intelligence and Machine Learning,2028,5.6,0,0,1,"pytorch, Mlops",drift
+631,Artificial Intelligence and Machine Learning,2028,7.6,0,3,0,"python, Pytorch, prompt engineering, vector databases, Rag",drift
+632,Artificial Intelligence and Machine Learning,2026,7.0,2,2,2,"python3, sql, airflow, etl, data warehousing, rtos, apache spark, prompt engineering, Vector Databases, Langchain",drift
+633,Mechanical Engineering,2027,6.6,0,1,1,"Cad, Manufacturing, Ansys, data visualization, Data Warehousing",drift
+634,Information Science and Engineering,2029,,0,4,0,"python3, Machine Learning, deep learning, Mlops, system design, Prompt Engineering",drift
+635,Artificial Intelligence and Machine Learning,2026,8.3,0,3,2,"Manual Testing, selenium, java, jira, mlops",drift
+636,Artificial Intelligence and Machine Learning,2029,5.9,0,3,2,"Sql, Aws, Rag, LLMs, Prompt Engineering",drift
+637,Information Science and Engineering,2028,8.5,0,3,2,"Deep Learning, Six Sigma",drift
+638,Information Science and Engineering,2029,7.8,1,4,1,"Python, etl, Data Warehousing, Linux",drift
+639,Mechanical Engineering,2027,8.0,0,4,3,"Solidworks, manufacturing, html",drift
+640,Electronics and Communication Engineering,2027,8.4,1,0,1,"Django, git, system design, linux, rag, Large Language Models",drift
+641,Electronics and Communication Engineering,2026,6.6,0,5,0,"embedded c, microcontrollers, Rtos",drift
+642,Computer Science and Engineering,2028,6.9,0,4,1,"Python, docker, Six Sigma, Vector Databases, Prompt Engineering",drift
+643,Artificial Intelligence and Machine Learning,2026,7.2,1,5,0,"Python, rtos, Large Language Models, rag",drift
+644,Mechanical Engineering,2027,7.8,0,0,1,"cad, manufacturing, six sigma",drift
+645,Electronics and Communication Engineering,2026,7.4,0,1,2,"python, statistics, prompt engineering, LLMs",drift
+646,Artificial Intelligence and Machine Learning,2028,8.6,1,5,1,"Python, Machine Learning, Deep Learning, mlops, System Design, selenium",drift
+647,Information Science and Engineering,2027,8.1,0,0,0,"python, Pandas, sql, Spring Boot, Ci/Cd, Langchain, Large Language Models",drift
+648,Computer Science and Engineering,2026,7.7,0,4,3,"Spark, Llm, Langchain, Rag",drift
+649,Mechanical Engineering,2026,6.6,1,3,1,"Cad, six sigma, Arduino, git",drift
+650,Artificial Intelligence and Machine Learning,2026,8.6,1,1,0,"Python, Machine Learning, deep learning, Docker, Sql, Retrieval Augmented Generation, Langchain, LLMs",drift
+651,Artificial Intelligence and Machine Learning,2026,7.5,1,4,2,"statistics, data visualization, Html, Rest Apis",drift
+652,Mechanical Engineering,2026,7.8,0,3,1,"Python, arduino",drift
+653,Electronics and Communication Engineering,2027,9.1,1,4,0,"microcontrollers, arduino",drift
+654,Information Science and Engineering,2027,7.1,0,0,1,"python3, ML, vector databases, Llm",drift
+655,Information Science and Engineering,2027,7.5,0,1,1,"selenium, test automation, java, Api Testing, Jira, ui design",drift
+656,Artificial Intelligence and Machine Learning,2027,7.0,0,1,0,"python, Pytorch, Deep Learning, langchain",drift
+657,Computer Science and Engineering,2029,6.1,2,3,1,"Python, sql, Apache Spark, airflow, aws, linux",drift
+658,Mechanical Engineering,2029,7.9,1,3,3,Six Sigma,drift
+659,Artificial Intelligence and Machine Learning,2028,7.1,1,1,2,"Python, Machine Learning, mlops, docker, spring boot, aws, Vector Databases, llm",drift
+660,Information Science and Engineering,2026,7.7,1,3,2,"sql, aws",drift
+661,Artificial Intelligence and Machine Learning,2027,7.5,0,0,3,"mlops, docker, Javascript, prompt engineering, langchain, LLMs",drift
+662,Artificial Intelligence and Machine Learning,2028,7.8,0,3,3,"statistics, ML, rag, prompt engineering, langchain",drift
+663,Artificial Intelligence and Machine Learning,2027,5.8,1,4,0,"python, machine-learning, DL, pytorch, Mlops, Docker",drift
+664,Information Science and Engineering,2027,9.0,0,1,0,"Javascript, css",drift
+665,Information Science and Engineering,2028,6.4,1,4,0,"Selenium, Test Automation, Java, jira, langchain, Prompt Engineering",drift
+666,Artificial Intelligence and Machine Learning,2027,5.8,1,5,3,"Pytorch, docker",drift
+667,Information Science and Engineering,2029,6.9,2,0,0,"statistics, machine learning, Data Visualization, solidworks, html",drift
+668,Electronics and Communication Engineering,2028,7.0,2,3,0,"sql, data visualization, arduino",drift
+669,Computer Science and Engineering,2026,8.4,1,1,2,"statistics, ML, Pandas, Docker, Langchain, Llm, Rag",drift
+670,Mechanical Engineering,2028,7.6,2,2,0,"python, Sql",drift
+671,Information Science and Engineering,2026,8.5,0,5,0,"react, Html, ui design, Git",drift
+672,Electronics and Communication Engineering,2029,8.4,0,5,1,"Embedded C, Microcontrollers, arduino, Python, Vector Databases, LLMs",drift
+673,Artificial Intelligence and Machine Learning,2027,8.6,0,1,2,"Machine Learning, pandas, data visualization, Solidworks, Api Testing, Prompt Engineering",drift
+674,Computer Science and Engineering,2029,9.3,1,1,0,"linux, Docker, aws, bash, System Design, LLMs, Rag",drift
+675,Mechanical Engineering,2028,8.6,1,3,1,"Cad, Manufacturing, Six Sigma",drift
+676,Computer Science and Engineering,2026,7.7,0,5,0,"javascript, Css, typescript, Selenium, prompt engineering",drift
+677,Mechanical Engineering,2029,8.8,2,2,0,"Cad, Ansys, Amazon Web Services, bash",drift
+678,Information Science and Engineering,2026,8.0,0,4,1,"apache spark, airflow",drift
+679,Information Science and Engineering,2029,6.5,0,5,0,"test automation, Api Testing, Microcontrollers, sql",drift
+680,Mechanical Engineering,2027,,2,3,0,Selenium,drift
+681,Electronics and Communication Engineering,2027,7.2,1,4,2,"pandas, Data Visualization, Html, langchain",drift
+682,Computer Science and Engineering,2028,6.4,0,5,2,"ReactJS, Css, ui design, ansys",drift
+683,Mechanical Engineering,2028,9.2,1,0,0,"Manufacturing, ansys, solidworks, AWS",drift
+684,Computer Science and Engineering,2026,7.1,1,3,0,"Data Visualization, Machine Learning, Prompt Engineering, rag, Llm",drift
+685,Electronics and Communication Engineering,2028,6.4,1,1,2,"embedded c, Microcontrollers, Rtos, api testing",drift
+686,Information Science and Engineering,2028,7.5,1,4,0,"Css, git, Terraform, Rag, langchain, Large Language Models",drift
+687,Information Science and Engineering,2029,7.2,2,3,1,"Data Warehousing, Aws, deep learning",drift
+688,Information Science and Engineering,2029,7.0,0,4,3,"python, machine learning, Pandas, sql, java, Prompt Engineering",drift
+689,Artificial Intelligence and Machine Learning,2026,8.8,0,2,0,"statistics, data visualization, bash, ansys, langchain",drift
+690,Artificial Intelligence and Machine Learning,2026,7.6,1,2,1,"java, REST API, django, Git, System Design, Arduino",drift
+691,Electronics and Communication Engineering,2026,6.6,0,4,1,"Test Automation, Jira, pandas",drift
+692,Electronics and Communication Engineering,2027,6.0,0,3,1,"Java, Sql, Rest Apis, spring boot, django",drift
+693,Computer Science and Engineering,2028,8.2,0,1,2,"Python, Machine Learning, Deep Learning, pytorch, Mlops, manual testing, prompt engineering",drift
+694,Artificial Intelligence and Machine Learning,2027,,1,3,2,"Python, Sql, etl, Data Warehousing, Large Language Models, vector databases",drift
+695,Electronics and Communication Engineering,2026,5.8,0,5,3,"Sql, apache spark, Data Warehousing, Aws",drift
+696,Electronics and Communication Engineering,2029,7.5,0,0,0,"Iot, Pcb Design, arduino",drift
+697,Computer Science and Engineering,2026,7.0,1,0,2,"python, machine learning, Pandas, data visualization, Mlops, React, llm, langchain, Prompt Engineering",drift
+698,Mechanical Engineering,2028,7.2,0,1,0,"manufacturing, six sigma",drift
+699,Artificial Intelligence and Machine Learning,2026,8.3,1,2,2,"Python, machine learning, Data Visualization, Statistics, html",drift
+700,Computer Science and Engineering,2029,7.2,1,1,0,"Python, Pandas, jira",drift
+701,Information Science and Engineering,2029,7.2,0,4,2,"python, airflow, etl, React, Linux, Large Language Models, Vector Databases",drift
+702,Mechanical Engineering,2027,6.4,1,0,1,"aws, mlops, Ci/Cd",drift
+703,Artificial Intelligence and Machine Learning,2027,6.2,0,4,3,"Python, statistics, Machine Learning, pandas, Sql, Javascript, Langchain, Prompt Engineering",drift
+704,Mechanical Engineering,2026,8.6,0,4,0,"cad, Solidworks, Ansys, selenium",drift
+705,Mechanical Engineering,2028,6.1,0,3,1,"etl, aws, Rest Apis",drift
+706,Electronics and Communication Engineering,2029,8.4,0,4,0,"embedded-c, iot, Arduino, Machine Learning, Terraform, Large Language Models, Rag, langchain",drift
+707,Electronics and Communication Engineering,2028,7.8,0,1,1,"python3, Machine Learning, docker, Bash, langchain, Llm, Rag",drift
+708,Computer Science and Engineering,2027,5.9,0,1,2,"rest apis, System Design, Rag, Prompt Engineering",drift
+709,Computer Science and Engineering,2027,8.5,1,2,1,"sql, Rest Apis, Django, System Design",drift
+710,Artificial Intelligence and Machine Learning,2027,7.5,1,5,1,"python3, docker, langchain, Large Language Models, prompt engineering",drift
+711,Electronics and Communication Engineering,2028,6.7,1,1,0,"Py, pytorch, mlops, docker, rest apis, prompt engineering, Llm, vector databases",drift
+712,Electronics and Communication Engineering,2029,8.3,0,4,0,"statistics, machine learning, pandas, Data Visualization, Python, llm",drift
+713,Artificial Intelligence and Machine Learning,2027,5.9,0,5,2,"statistics, Machine Learning, sql, Html",drift
+714,Artificial Intelligence and Machine Learning,2028,9.2,0,0,0,"Machine Learning, pytorch, mlops, microcontrollers, linux, Llm, prompt engineering",drift
+715,Electronics and Communication Engineering,2027,8.2,0,3,2,"ML, deep learning, docker",drift
+716,Electronics and Communication Engineering,2029,7.6,0,4,3,"Kubernetes, Aws, CI/CD, Terraform, bash",drift
+717,Information Science and Engineering,2027,7.4,1,1,0,"Python, Data Visualization, cad",drift
+718,Computer Science and Engineering,2029,7.0,0,4,1,"sql, rest apis, Spring Boot, Git, System Design, Rag, langchain",drift
+719,Electronics and Communication Engineering,2028,7.6,2,4,0,"pandas, sql, Data Visualization, Jira, Django, Vector Databases, Llm, prompt engineering",drift
+720,Mechanical Engineering,2029,7.1,0,5,0,"solidworks, Microcontrollers, Vector Databases, prompt engineering, llm",drift
+721,Computer Science and Engineering,2026,7.4,1,0,1,"python, Airflow, ci/cd, JS, vector databases, LLMs",drift
+722,Mechanical Engineering,2028,6.9,0,2,0,"Cad, Manufacturing, React, manual testing",drift
+723,Electronics and Communication Engineering,2029,6.8,1,2,0,"system design, Rest Apis, test automation, llm, Rag, Langchain",drift
+724,Artificial Intelligence and Machine Learning,2028,,0,2,2,"python, statistics, ML, data visualization, Jira",drift
+725,Electronics and Communication Engineering,2026,7.6,0,5,2,"manual testing, test automation, Java, Api Testing, jira",drift
+726,Mechanical Engineering,2029,6.5,0,4,0,"etl, aws",drift
+727,Computer Science and Engineering,2029,6.6,0,5,2,"Statistics, Pandas",drift
+728,Electronics and Communication Engineering,2029,8.4,0,3,1,"Manual Testing, selenium, Test Automation, java, jira, Pcb Design, rest apis",drift
+729,Electronics and Communication Engineering,2027,7.1,0,4,1,"apache spark, Airflow, Data Warehousing",drift
+730,Computer Science and Engineering,2028,8.5,0,2,1,"Linux, docker, ci/cd, pcb design",drift
+731,Information Science and Engineering,2029,8.0,1,1,0,"Java, Langchain",drift
+732,Electronics and Communication Engineering,2026,7.0,0,4,2,"Embedded C, Rtos, arduino, java",drift
+733,Information Science and Engineering,2028,7.1,0,1,2,"manual testing, selenium, React, Typescript",drift
+734,Computer Science and Engineering,2026,,1,1,0,"Python, apache spark, airflow, css, Ansys",drift
+735,Information Science and Engineering,2026,7.4,2,1,3,"embedded c, microcontrollers, pcb design, arduino, Django, Javascript",drift
+736,Artificial Intelligence and Machine Learning,2028,,0,2,3,"Machine Learning, jira, REST API",drift
+737,Mechanical Engineering,2026,7.9,0,5,0,"Ansys, Solidworks",drift
+738,Electronics and Communication Engineering,2029,6.6,0,0,1,"Javascript, React, typescript, Ui Design",drift
+739,Electronics and Communication Engineering,2027,7.4,1,4,0,"linux, Docker, k8s, Bash, Cad, Prompt Engineering, langchain",drift
+740,Computer Science and Engineering,2027,6.9,2,3,0,"docker, Terraform, mlops, Bash",drift
+741,Electronics and Communication Engineering,2026,7.2,1,0,0,"deep learning, mlops, Docker, rag",drift
+742,Artificial Intelligence and Machine Learning,2026,7.2,2,2,1,"pytorch, Mlops, docker, prompt engineering, Llm, Retrieval Augmented Generation",drift
+743,Mechanical Engineering,2027,7.2,0,4,2,"Solidworks, Manufacturing, Six Sigma, pandas, jira",drift
+744,Electronics and Communication Engineering,2029,7.6,0,0,0,"Py, Sql, Apache Spark, Jira, git",drift
+745,Computer Science and Engineering,2029,5.4,0,4,2,"python3, Sql, Rest Apis, Spring Boot, django, system design",drift
+746,Artificial Intelligence and Machine Learning,2029,9.1,1,0,1,"java, Python, Sql, rest apis, spring boot, django, Git, Ci/Cd, cad, Langchain, Vector Databases, Large Language Models",drift
+747,Information Science and Engineering,2028,7.2,0,0,0,"statistics, machine learning, pandas, Sql, prompt engineering, rag, Vector Databases",drift
+748,Computer Science and Engineering,2027,7.2,1,0,0,"Embedded C, iot, Llm, Prompt Engineering",drift
+749,Computer Science and Engineering,2029,7.9,2,1,1,"python, data warehousing, AWS, rag, Vector Databases",drift
+750,Information Science and Engineering,2026,6.7,2,3,0,"REST, django, System Design, typescript",drift
+751,Computer Science and Engineering,2026,8.9,0,4,2,"Python, Sql, rest apis, spring boot, system design",drift
+752,Electronics and Communication Engineering,2026,6.3,1,5,0,"pandas, Data Visualization, statistics, jira",drift
+753,Information Science and Engineering,2026,8.2,1,3,2,"Python, sql, Spring Boot, Django, Git",drift
+754,Artificial Intelligence and Machine Learning,2028,7.6,1,5,0,"python, machine learning, Pytorch, Mlops, Docker, Langchain, Vector Databases, Prompt Engineering",drift
+755,Computer Science and Engineering,2026,7.1,0,4,2,"python, statistics, Machine Learning, Pandas, Sql, spring boot",drift
+756,Information Science and Engineering,2029,,0,3,1,"Docker, kubernetes, cicd, Css, sql",drift
+757,Information Science and Engineering,2028,7.8,0,1,3,"python, Machine Learning, Mlops, Docker, Langchain, Prompt Engineering",drift
+758,Artificial Intelligence and Machine Learning,2027,8.6,1,5,0,"Py, apache spark, airflow, Etl, data warehousing, aws",drift
+759,Artificial Intelligence and Machine Learning,2029,7.6,0,2,2,"java, Python, REST, Git, system design, Data Warehousing",drift
+760,Mechanical Engineering,2028,6.7,0,2,0,"Embedded C, Iot, java, Spring Boot",drift
+761,Electronics and Communication Engineering,2029,8.6,1,2,2,"Python, Statistics, machine-learning, sql, data visualization, Ci/Cd",drift
+762,Electronics and Communication Engineering,2026,8.2,0,0,0,"Kubernetes, Ci/Cd, terraform, bash, Six Sigma",drift
+763,Mechanical Engineering,2029,8.5,1,0,0,"jira, java",drift
+764,Information Science and Engineering,2028,6.7,0,5,1,"Python, statistics, Machine Learning, pandas, sql, Etl, Llm",drift
+765,Mechanical Engineering,2027,7.9,0,0,2,"Solidworks, manufacturing, Prompt Engineering",drift
+766,Computer Science and Engineering,2027,6.3,2,2,1,"java, rest apis, spring boot, Django, System Design, Bash, arduino, Large Language Models, Langchain, rag",drift
+767,Information Science and Engineering,2028,6.0,1,1,0,"Py, Statistics, Machine Learning",drift
+768,Mechanical Engineering,2029,7.2,2,1,2,"manual testing, selenium, java, api testing",drift
+769,Artificial Intelligence and Machine Learning,2028,6.7,1,4,2,"kubernetes, Aws, bash, jira",drift
+770,Artificial Intelligence and Machine Learning,2026,7.2,1,0,1,"Python, Data Warehousing, Pandas",drift
+771,Computer Science and Engineering,2028,8.4,2,4,0,"Docker, kubernetes, cicd, Terraform, python, microcontrollers",drift
+772,Artificial Intelligence and Machine Learning,2029,8.4,0,3,1,"Py, Machine Learning, deep learning, Pytorch, mlops, Docker, spring boot, Ansys, Rag",drift
+773,Electronics and Communication Engineering,2029,5.9,0,2,2,"html, Typescript, ui design",drift
+774,Mechanical Engineering,2027,6.7,1,5,1,"Sql, Aws",drift
+775,Information Science and Engineering,2026,9.2,1,0,2,"Machine Learning, DL, pytorch, Mlops, Data Visualization, Vector Databases, Prompt Engineering",drift
+776,Information Science and Engineering,2026,7.2,0,0,0,"Html, Typescript, Git",drift
+777,Electronics and Communication Engineering,2028,7.2,2,1,1,"Selenium, Test Automation, Api Testing, jira, system design",drift
+778,Computer Science and Engineering,2026,7.5,1,1,0,Css,drift
+779,Mechanical Engineering,2027,,2,5,0,"pandas, sql, Rtos, Amazon Web Services, LLMs, prompt engineering, rag",drift
+780,Mechanical Engineering,2028,6.7,2,3,2,"Microcontrollers, Iot, Pcb Design, etl",drift
+781,Artificial Intelligence and Machine Learning,2027,8.9,0,4,0,"k8s, bash",drift
+782,Information Science and Engineering,2026,8.0,0,1,0,"Airflow, Data Warehousing, Aws, Etl, microcontrollers",drift
+783,Electronics and Communication Engineering,2027,5.9,1,3,1,"python3, sql, REST API, Spring Boot, system design, Vector Databases, Large Language Models, rag",drift
+784,Artificial Intelligence and Machine Learning,2027,8.3,1,1,1,"DL, mlops, Docker, java, terraform, Retrieval Augmented Generation, vector databases, Prompt Engineering",drift
+785,Information Science and Engineering,2028,6.5,0,2,1,"Machine Learning, deep learning, mlops, Docker, sql, prompt engineering, RAG",drift
+786,Electronics and Communication Engineering,2027,6.7,2,3,1,"embedded c, microcontrollers, Pcb Design, six sigma",drift
+787,Mechanical Engineering,2027,6.1,1,0,2,"manufacturing, Six Sigma, Vector Databases, Llm",drift
+788,Computer Science and Engineering,2026,7.7,1,0,0,"selenium, Test Automation, java, api testing",drift
+789,Mechanical Engineering,2028,7.4,1,5,2,"Ansys, Bash, java",drift
+790,Artificial Intelligence and Machine Learning,2026,7.3,1,4,2,"python, machine learning, DL, Pytorch, Docker, api testing",drift
+791,Artificial Intelligence and Machine Learning,2029,6.8,1,1,2,"deep learning, Pytorch, mlops, docker, machine learning, React, llm, RAG",drift
+792,Electronics and Communication Engineering,2028,7.8,0,4,0,"react, Html, Css, selenium, System Design",drift
+793,Mechanical Engineering,2027,7.3,0,5,3,"Solidworks, manufacturing, Six Sigma, javascript, Data Visualization",drift
+794,Electronics and Communication Engineering,2026,6.7,0,1,2,"Deep Learning, JavaScript",drift
+795,Information Science and Engineering,2028,8.1,1,5,1,"sql, Etl, aws",drift
+796,Mechanical Engineering,2028,6.3,1,5,0,"Iot, Rtos, pcb design, arduino, data visualization, prompt engineering, Llm, RAG",drift
+797,Computer Science and Engineering,2026,7.0,0,0,0,"sql, airflow, etl, Prompt Engineering, Vector Databases",drift
+798,Electronics and Communication Engineering,2029,7.4,0,0,2,"Docker, Aws, Bash, system design",drift
+799,Mechanical Engineering,2027,6.8,1,2,0,"Solidworks, ansys, Six Sigma, test automation, Typescript, Vector Databases, rag",drift
+800,Computer Science and Engineering,2027,6.6,1,4,0,"Java, Py, Rtos, statistics",drift

@@ -1,0 +1,123 @@
+services:
+  mysql:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: ${DB_NAME:?Set DB_NAME in .env}
+      MYSQL_USER: ${DB_USER:?Set DB_USER in .env}
+      MYSQL_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in .env}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Set MYSQL_ROOT_PASSWORD in .env}
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - mysqladmin ping -h 127.0.0.1 -u root -p"$${MYSQL_ROOT_PASSWORD}" --silent
+      interval: 10s
+      timeout: 5s
+      retries: 12
+
+  ml:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DB_HOST: mysql
+      DB_PORT: "3306"
+      MLFLOW_TRACKING_URI: sqlite:////app/ml/mlflow-data/mlflow.db
+      ML_REPORTS_DIR: /app/ml/reports
+      MLFLOW_DISABLE_AGENT_HINT: "1"
+    command:
+      - python
+      - -m
+      - uvicorn
+      - ml_service.main:app
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8100"
+    volumes:
+      - mlflow-data:/app/ml/mlflow-data
+      - ml-artifacts:/app/ml/mlartifacts
+      - training-data:/app/ml/data
+      - ml-reports:/app/ml/reports
+    depends_on:
+      mysql:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import os, urllib.request; r=urllib.request.Request('http://127.0.0.1:8100/health', headers={'X-API-Key': os.environ.get('ML_SERVICE_API_KEY', '')}); urllib.request.urlopen(r, timeout=4)"
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  web:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DB_HOST: mysql
+      DB_PORT: "3306"
+      ML_SERVICE_URL: http://ml:8100
+      BEHIND_PROXY: "1"
+      SESSION_COOKIE_SECURE: "1"
+      MLFLOW_TRACKING_URI: sqlite:////app/ml/mlflow-data/mlflow.db
+      ML_REPORTS_DIR: /app/ml/reports
+      SITE_URL: https://${SITE_DOMAIN:?Set SITE_DOMAIN in .env}
+    command:
+      - sh
+      - -c
+      - >-
+        python -m flask --app alumni_connect:create_app db upgrade &&
+        exec gunicorn --worker-class gevent --workers 1 --bind 0.0.0.0:5000
+        --access-logfile - --error-logfile - --timeout 120
+        'alumni_connect:create_app()'
+    volumes:
+      - ./instance/uploads:/app/instance/uploads
+      - ./instance/outbox:/app/instance/outbox
+      - mlflow-data:/app/ml/mlflow-data
+      - ml-artifacts:/app/ml/mlartifacts
+      - training-data:/app/ml/data
+      - ml-reports:/app/ml/reports
+    depends_on:
+      mysql:
+        condition: service_healthy
+      ml:
+        condition: service_started
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:5000/', timeout=4)"
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    environment:
+      SITE_DOMAIN: ${SITE_DOMAIN:?Set SITE_DOMAIN in .env}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      web:
+        condition: service_healthy
+
+volumes:
+  mysql-data:
+  mlflow-data:
+  ml-artifacts:
+  training-data:
+  ml-reports:
+  caddy-data:
+  caddy-config:
